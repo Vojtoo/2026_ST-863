@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,33 @@ fm_reserved2: ""
 
 # Reportings
 
-Sekcia **Reportings** – vyplňte obsah podľa potreby.
+Stavové správy – najnovšia hore.
+
+## 📅 Stav k 1. 12. 2026
+
+### ✅ Hotovo
+
+- návrh v4 s plochými podložkami, testovacia sada, kolízny test
+  ([K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md)),
+- prvý vytlačený prototyp a test tesnosti
+  ([K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) – závit tesní,
+  stena pri krátkom teste nepresakuje, bajonetový spoj bez tesnenia
+  presakuje,
+- 7Ds D1–D7, Project Summary, Pitch, Knowledge Contribution.
+
+### 🔄 Prebieha
+
+- aktualizácia D3, D4, D5 a študentských výstupov z v3 na v4.
+
+### ⚠️ Problémy
+
+- kolíky bajonetu mali defekt z tlače bez podpier – orezané, funkčné,
+- časť dokumentácie stále opisuje v3 s O-krúžkami.
+
+### ⏭️ Ďalej
+
+- testovacia sada v4 v mierke 1:1 s podložkou a testy T11–T13 –
+  [Next Steps](../../07.D7-LessonLearned/05.NextSteps/index.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

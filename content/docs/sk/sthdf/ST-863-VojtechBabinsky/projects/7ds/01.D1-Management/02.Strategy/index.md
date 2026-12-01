@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,35 @@ fm_reserved2: ""
 
 # Strategy
 
-Sekcia **Strategy** – vyplňte obsah podľa potreby.
+Ako projekt postupuje k cieľu – dokumentácii, ktorá je launchpadom na
+prototyp a výrobu.
+
+## 🧭 Princíp postupu
+
+1. **Iteratívny návrh.** Každá nová požiadavka alebo spätná väzba
+   znamená novú verziu (v1 → v4). Dôvod každej zmeny sa zapíše do
+   [Decisions](../04.Decisions/index.md).
+2. **Overovanie od najlacnejšieho.** Kontroly v modeli → kolízny test
+   → zmenšený prototyp → testovacia sada 1:1 → celá váza
+   ([D6](../../06.D6-Verification-Testing/index.md)).
+3. **Poznanie ako KNIFE.** Každý väčší krok sa zapíše ako samostatný
+   KNIFE – [Knife Management](./Knife_Management/index.md).
+4. **7Ds ako mapa.** KNIFE nesú detail, 7Ds ho sumarizuje a prepája
+   (ciele, rozhodnutia, testy, poučenia).
+
+## 🛠️ Nástroje
+
+| Nástroj | Úloha |
+| ------- | ----- |
+| OpenSCAD | parametrický model, kontroly `assert` |
+| PrusaSlicer | príprava tlače |
+| FDM 3D tlačiareň | prototypy a finálne diely |
+| Docusaurus + Git | dokumentácia – [Docusaurus Guide](./Docusaurus-Guide/index.md) |
+
+## 📂 Podsekcie
+
+- [Knife Management](./Knife_Management/index.md)
+- [Docusaurus Guide](./Docusaurus-Guide/index.md)
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

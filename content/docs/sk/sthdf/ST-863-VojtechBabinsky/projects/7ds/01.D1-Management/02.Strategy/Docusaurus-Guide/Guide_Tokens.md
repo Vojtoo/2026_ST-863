@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,4 +135,25 @@ fm_reserved2: ""
 
 # Docusaurus Guide – Tokens
 
-Konvencie pre tagy, značky a metadáta.
+## 🧾 Front matter – polia, ktoré dopĺňa človek
+
+| Pole | Príklad | Poznámka |
+| ---- | ------- | -------- |
+| `title` | „K863005 – Prvý vytlačený prototyp spoja – test tesnosti“ | pri KNIFE vrátane ID |
+| `description` | jedna-dve vety o obsahu | zobrazí sa v prehľadoch |
+| `category` | `fablab` | |
+| `type` | `case-study` | guide, tutorial, case-study… |
+| `tags` | `knife`, `3d-tlac`, `vodotesnost` | 2–6 tagov |
+| `status` | `backlog` → `in-progress` | |
+| `modified` | `2026-12-01 12:00` | pri každej väčšej úprave |
+
+Ostatné polia (`id`, `guid`, `created`, `fm_build`…) generuje skript.
+
+## 🏷️ Tagy
+
+| Typ | Používané v projekte |
+| --- | -------------------- |
+| rámec | `knife` |
+| účel | `case-study` |
+| téma | `3d-tlac`, `cad`, `vodotesnost`, `prototyp`, `fablab` |
+| úroveň | `beginner`, `intermediate` |

@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,4 +135,22 @@ fm_reserved2: ""
 
 # Docusaurus Guide – Intro
 
-Krátky prehľad, ako písať dokumentáciu v Docusauruse.
+## 📁 Kde je obsah
+
+| Priečinok | Čo obsahuje | Upravovať? |
+| --------- | ----------- | ---------- |
+| `content/docs/sk/` | zdroj dokumentácie (KNIFE, STHDF, 7Ds) | ✅ áno |
+| `content/docs/assets/` | modely, STL, šablóny | ✅ áno |
+| `publishing/docusaurus/docs/` | kópia pre Docusaurus, prepisuje sa pri syncu | ❌ nie |
+
+Každá stránka je priečinok so súborom `index.md`. Front matter
+(hlavička medzi `---`) generuje skript.
+
+## 🔄 Zobrazenie zmien
+
+```bash
+make SY01-sync-content   # content/docs → publishing/docusaurus/docs
+make dev                 # http://localhost:3000
+```
+
+`make dev` sám nič nekopíruje – bez syncu ukazuje starý obsah.

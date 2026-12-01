@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-11-23 18:30"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -410,6 +410,9 @@ z prečisťovania.
 
 **Ďalšie kroky:** vytlačiť a otestovať prototyp spoja, zapísať výsledky
 testu tesnosti, doladiť parametre, vytlačiť celú vázu a natrieť srdiečka.
+
+Výsledky prvého vytlačeného prototypu:
+[K863005 – Prvý vytlačený prototyp spoja](../K863005-prvy-prototyp-spoja/index.md).
 
 <!-- body:start -->
 

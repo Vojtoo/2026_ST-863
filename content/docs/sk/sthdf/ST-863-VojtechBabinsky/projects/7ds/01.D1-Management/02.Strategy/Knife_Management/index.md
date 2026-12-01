@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,39 @@ fm_reserved2: ""
 
 # Knife Management
 
-Sekcia **Knife Management** – vyplňte obsah podľa potreby.
+Poznatky z projektu sa zapisujú ako **KNIFE** – samostatné, opakovane
+použiteľné príspevky. 7Ds na ne odkazuje.
+
+## 📚 KNIFE projektu
+
+| ID | Názov | Čo prináša projektu |
+| -- | ----- | ------------------- |
+| [K863001](../../../../../../../knifes/K863001-projekt/index.md) | Teleskopická váza | požiadavky, návrhy v1–v3 |
+| [K863002](../../../../../../../knifes/K863002-drone-lab/index.md) | Drone lab | návšteva Drone Labu FEI a FCHPT STU |
+| [K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) | Vodotesnosť 3D tlače | možnosti utesnenia steny |
+| [K863004](../../../../../../../knifes/K863004-vaza-prototyp/index.md) | Od nápadu k prototypu spoja | návrh v4, testovacia sada, kolízny test |
+| [K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md) | Prvý vytlačený prototyp spoja | výsledky prvého testu tesnosti |
+
+## 📏 Pravidlá
+
+- ID v tvare **K863xxx** (číslo projektu 863), čísluje sa postupne.
+- Titulok v tvare „K863xxx – Názov“.
+- Neosobný štýl písania.
+- Štruktúra podľa šablóny: Čo rieši → Ako to rieši → Ako to použiť →
+  Rýchly návod → Detailný článok → Tipy → Hodnota.
+- Obrázky v priečinku `img/`, číslované (`01-nazov.jpg`); fotky
+  zmenšené a bez metadát.
+- Stav vo front matter `in-progress`, kým projekt pokračuje.
+
+## ⚙️ Postup
+
+```bash
+make knifes-new id=K863006 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
+make SY01-sync-content   # pregeneruje prehľady KNIFE a skopíruje obsah
+make dev
+```
+
+Do `title` stačí zadať len názov – generátor pred neho doplní ID sám.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

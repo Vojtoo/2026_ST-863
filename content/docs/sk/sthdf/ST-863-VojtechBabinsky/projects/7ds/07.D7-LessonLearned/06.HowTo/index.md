@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,52 @@ fm_reserved2: ""
 
 # How To
 
-Sekcia **How To** – vyplňte obsah podľa potreby.
+Krátke návody na úlohy, ktoré sa v projekte opakujú.
+
+## 💧 Otestovať tesnosť spoja
+
+Dvojkrokový postup (najprv závit a stena, potom bajonetový spoj) je
+v [D6 – Verification & Testing](../../06.D6-Verification-Testing/index.md).
+
+## ⚫ Vyrezať gumenú podložku
+
+1. Namerať hrúbku gumy a prepísať `gasket_t` v `teleskopicka_vaza.scad`
+   – hĺbka lôžka sa prepočíta (stlačenie vždy 25 %).
+2. Vytlačiť šablónu `podlozky.svg` v mierke 100 %.
+3. Priložiť na gumu a vyrezať nožom. Tolerancia je ±1,5 mm – podložka
+   tesní tlakom zhora, nie presným obvodom.
+4. Na laseri vo FabLabe rezať len gumu alebo silikón, **nie neoprén ani
+   PVC** (pri rezaní uvoľňujú chlór).
+
+## 🧱 Vyexportovať diel z modelu
+
+V OpenSCAD nastaviť parameter `part` (napr. `test_lower`), F6 (render),
+F7 (export STL). Pri `print_ready = true` sú diely otočené rovno do
+polohy na tlač.
+
+Z príkazového riadku:
+
+```bash
+openscad -o test_lower.stl -D 'part="test_lower"' teleskopicka_vaza.scad
+```
+
+## 📝 Pridať KNIFE a zobraziť ho lokálne
+
+```bash
+make knifes-new id=K863006 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
+make SY01-sync-content   # skopíruje content/docs do Docusaurusu, pregeneruje prehľady
+make dev                 # http://localhost:3000
+```
+
+Do `title` stačí zadať len názov – generátor pred neho doplní ID sám.
+
+## 📷 Pripraviť fotku do dokumentácie
+
+Zmenšiť a odstrániť metadáta (EXIF, GPS z mobilu):
+
+```bash
+ffmpeg -i foto.jpg -vf "scale=1200:-2" -map_metadata -1 -q:v 3 img/01-nazov.jpg
+```
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

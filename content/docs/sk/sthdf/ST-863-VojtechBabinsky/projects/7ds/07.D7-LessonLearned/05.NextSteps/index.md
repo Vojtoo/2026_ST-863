@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,19 @@ fm_reserved2: ""
 
 # Next Steps
 
-Sekcia **Next Steps** – vyplňte obsah podľa potreby.
+| # | Krok | Výstup | Stav |
+| - | ---- | ------ | ---- |
+| 1 | Vytlačiť testovaciu sadu v4 v mierke 1:1, krúžok s podperami pod kolíkmi | `test_lower`, `ring_bottom`, `test_upper` | ⏳ |
+| 2 | Vyrezať podložku podľa šablóny, testy T11–T13 | výsledky v [D6](../../06.D6-Verification-Testing/index.md) | ⏳ |
+| 3 | Podľa testu doladiť `clr` a `gasket_t` | upravený `teleskopicka_vaza.scad` | ⏳ |
+| 4 | Exportovať STL všetkých dielov v4 | `prototyp-v4/stl/` | ⏳ |
+| 5 | Vytlačiť celú vázu, natrieť srdiečka, prelakovať | hotová váza, test T14 | ⏳ |
+| 6 | Aktualizovať D3, D4, D5 a študentské výstupy na v4 | dokumentácia | ⏳ |
+| 7 | Prejsť dokumentáciu očami niekoho, kto vázu nevidel | spätná väzba | ⏳ |
+| 8 | Project Outcomes, Final Presentation, Reflexia | študentské výstupy | ⏳ |
+| 9 | Prezentácia | do januára | ⏳ |
+
+Plán v čase: [Plans & Roadmaps](../../01.D1-Management/03.Plans-Roadmaps/index.md)
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

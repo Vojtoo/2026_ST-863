@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,17 @@ fm_reserved2: ""
 
 # Bad Practice
 
-Sekcia **Bad Practice** – vyplňte obsah podľa potreby.
+Chyby a slepé uličky, ktorým sa dalo vyhnúť. Každá z nich posunula
+návrh – zapísané sú preto, aby sa neopakovali.
+
+| Čo sa stalo | Dôsledok | Ako sa tomu vyhnúť |
+| ----------- | -------- | ------------------ |
+| Tesnenie navrhnuté pre pohyb (O-krúžok trúci o stenu), hoci tesnosť treba len po zamknutí | od konceptu po v3 sa riešili O-krúžky, v4 prepísala celý spoj | na začiatku si ujasniť, **kedy** má spoj tesniť |
+| Diel, ktorý sa nedá vyrobiť dostupnými prostriedkami | druhá podložka pod krúžkom (šírka 2,3 mm) sa nedala vyrezať rukou | myslieť aj na výrobu mimo tlačiarne – nahradená teflónovou páskou |
+| Kontrola modelu len pohľadom | dve chyby v4 (poistka, previs) by sa ukázali až na výtlačku | kolízny test a `assert` v modeli |
+| Kolíky tlačené bez podpier | defekt na kolíkoch, nutné orezávanie nožíkom | podpery pod kolíkmi alebo tvar, ktorý sa vytlačí bez nich |
+| Prototyp bez drážky na tesnenie v bajonetovom spoji | tesnosť spoja sa nedala overiť, len potvrdiť, že bez tesnenia presakuje | testovaciu sadu tlačiť z aktuálnej verzie vrátane tesnenia |
+| Dokumentácia nestíhala návrh | časť 7Ds (D3, [D4](../../04.D4-Design/index.md), [D5](../../05.D5-Implementation/index.md)) a študentských výstupov opisuje v3 s O-krúžkami | pri každej novej verzii aktualizovať D4, D5 a Decisions |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

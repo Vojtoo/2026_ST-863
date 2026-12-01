@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,22 @@ fm_reserved2: ""
 
 # Principles
 
-Sekcia **Principles** – vyplňte obsah podľa potreby.
+Zásady, z ktorých vychádzajú rozhodnutia v návrhu.
+
+1. **Tesnosť len po zamknutí.** Pri vysúvaní sa golier posúva s vôľou,
+   tesnosť vznikne až stlačením podložky pri zamknutí.
+2. **Tesniť tam, kde netreba presnosť.** Plochá podložka stlačená zhora
+   znesie chybu rezu 1–2 mm, O-krúžok v drážke nie.
+3. **Rozoberateľnosť a opraviteľnosť.** Nič sa nelepí – tesnenie
+   aj diely sa dajú vymeniť, váza sa dá umyť.
+4. **Najprv lacný test, potom drahý výrobok.** Model → kolízny test →
+   zmenšený prototyp → testovacia sada → celá váza.
+5. **Navrhovať pre tlač.** Funkčná plocha nesmie byť previs, orientácia
+   dielu sa rieši už pri návrhu.
+6. **Všetko ako parameter.** Rozmery sú od seba odvodené, zmena jedného
+   čísla prepočíta zvyšok.
+7. **Dokumentácia je produkt.** Cieľom nie je jeden kus vázy, ale návod,
+   podľa ktorého ju vyrobí ktokoľvek.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

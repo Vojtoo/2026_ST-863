@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,29 @@ fm_reserved2: ""
 
 # Publishing
 
-Sekcia **Publishing** – vyplňte obsah podľa potreby.
+Ako sa dokumentácia dostane z repozitára do Docusaurusu.
+
+```
+content/docs/  →  make SY01-sync-content  →  publishing/docusaurus/docs/  →  make dev / make build
+```
+
+| Krok | Príkaz | Čo robí |
+| ---- | ------ | ------- |
+| Úprava obsahu | – | len v `content/docs/sk/…` |
+| Synchronizácia | `make SY01-sync-content` | pregeneruje prehľady KNIFE (SK aj EN) a skopíruje obsah (`rsync --delete`) |
+| Assety | `make SY02-sync-assets` | skopíruje `content/docs/assets` do `static/assets` |
+| Lokálny náhľad | `make dev` | dev server na http://localhost:3000 |
+| Produkčný build | `make build` | sync + build stránky |
+| Zverejnenie zdroja | `git add` → `git commit` → `git push` | zmeny na GitHub |
+
+## 📏 Pravidlá
+
+- `publishing/docusaurus/docs/` needitovať – je v `.gitignore`
+  a pri syncu sa prepíše.
+- Pred pushom skontrolovať v `make dev`, že sa stránka zobrazí
+  a obrázky sa načítajú.
+- Fotky zmenšiť a odstrániť metadáta – postup v
+  [How To](../../07.D7-LessonLearned/06.HowTo/index.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

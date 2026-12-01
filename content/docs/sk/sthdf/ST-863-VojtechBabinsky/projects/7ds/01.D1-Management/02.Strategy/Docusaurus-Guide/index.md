@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,14 @@ fm_reserved2: ""
 
 # Docusaurus Guide
 
-Sekcia **Docusaurus Guide** – vyplňte obsah podľa potreby.
+Ako sa v projekte píše a publikuje dokumentácia.
+
+| Stránka | Obsah |
+| ------- | ----- |
+| [Intro](./Guide_Intro.md) | kde je obsah a ako sa dostane do Docusaurusu |
+| [Formatting](./Guide_Formatting.md) | nadpisy, tabuľky, obrázky, odkazy |
+| [Tokens](./Guide_Tokens.md) | front matter, tagy, stavy |
+| [Project Guide](./ProjectGuide.md) | od nápadu po publikovanie |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

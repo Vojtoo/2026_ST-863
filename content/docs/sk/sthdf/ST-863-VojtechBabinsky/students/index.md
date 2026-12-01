@@ -151,7 +151,7 @@ Toto je rozcestník k tvojim povinným výstupom pre tento predmet.
 > procesom) — podľa pokynov kurzu.
 
 ## Rýchly checklist
-- [ ] About Me vyplnené
+- [x] About Me vyplnené
 - [x] Knowledge Contribution (KNIFE) publikované / referencované
 - [ ] Project Summary schválené vyučujúcim
 - [ ] Project Outcomes doplnené o odkazy (repo, video, demo)

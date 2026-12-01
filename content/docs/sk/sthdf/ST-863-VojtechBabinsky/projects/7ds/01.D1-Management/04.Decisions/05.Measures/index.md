@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,31 @@ fm_reserved2: ""
 
 # Measures
 
-Sekcia **Measures** – vyplňte obsah podľa potreby.
+Merateľné kritériá, podľa ktorých sa posudzuje, či návrh a dokumentácia
+spĺňajú cieľ.
+
+## 📏 Produkt
+
+| Metrika | Cieľ | Aktuálne | Stav |
+| ------- | ---- | -------- | ---- |
+| Výška vysunutá | najviac 200 mm | 192 mm | ✅ |
+| Vnútorný priemer vrchu | najviac 100 mm | 98,8 mm | ✅ |
+| Výška zložená | menej ako polovica vysunutej | 86 mm (45 %) | ✅ |
+| Dekorácia | presne 9 srdiečok | 9 | ✅ |
+| Stlačenie podložky | 25 % | 25 % (v modeli) | ✅ návrh |
+| Tesnosť závitu | suchá utierka | prototyp 1: bez presaku (krátkodobo) | ✅ |
+| Tesnosť bajonetového spoja | suchá utierka po teste cez noc | prototyp 1 bez tesnenia presakuje | ⏳ T11 |
+| Tesnosť steny | suchá utierka po teste cez noc | prototyp 1: bez presaku (krátkodobo) | ⏳ T12 |
+| Zamknutie bajonetu | rukou, bez náradia | po orezaní kolíkov funkčné | ⚠️ T10 |
+
+## 📝 Dokumentácia
+
+| Kritérium ([Goals](../../01.Goals-Expectation/index.md)) | Stav |
+| --------- | ---- |
+| Podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez otázok na autora | ⏳ overí kontrola niekým, kto vázu nevidel |
+| Všetky súbory na tlač a kompletný kusovník | 🔄 v4 má STL len testovacej sady, kusovník v D5 je pre v3 |
+| Postup testovania tesnosti a bajonetu | ✅ [D6](../../../06.D6-Verification-Testing/index.md) |
+| Riziká a možnosti utesnenia | ✅ [Risks](../04.Risks/index.md), [K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

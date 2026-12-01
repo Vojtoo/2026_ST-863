@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,35 @@ fm_reserved2: ""
 
 # D7 – Lessons Learned
 
-Získané poznatky a odporúčania.
+Poznatky z návrhu (v1 → v4) a z prvého vytlačeného prototypu
+([K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)).
+
+## 🔑 Päť hlavných poučení
+
+1. **Tesniť len tam a vtedy, kde treba.** Tesnosť je potrebná až po
+   zamknutí, nie počas vysúvania – táto zmena (v4) zjednodušila celý spoj.
+2. **Lacný prototyp overí princíp, nie vôle.** Zmenšená sada ukázala,
+   čo tesní a čo nie, ale vôle a závity treba overiť v mierke 1:1.
+3. **Kontrolovať model geometricky, nie len pohľadom.** Obe chyby v4
+   boli na obrázkoch neviditeľné.
+4. **Na tlač myslieť už pri návrhu.** Previs na funkčnej ploche alebo
+   kolík bez podpier znamená defekt na výtlačku.
+5. **Dokumentáciu meniť spolu s návrhom.** Inak časť dokumentácie opisuje
+   starú verziu.
+
+## 📂 Sekcie
+
+| Sekcia | Obsah |
+| ------ | ----- |
+| [Best Practice](./01.BestPractice/index.md) | postupy, ktoré sa osvedčili |
+| [Bad Practice](./02.BadPractice/index.md) | chyby a slepé uličky |
+| [Questions](./03.Questions/index.md) | otvorené otázky |
+| [Proposals](./04.Proposals/index.md) | návrhy na zlepšenie |
+| [Next Steps](./05.NextSteps/index.md) | ďalšie kroky |
+| [How To](./06.HowTo/index.md) | krátke návody |
+| [Troubleshooting](./07.TroubleShooting/index.md) | problém → príčina → riešenie |
+
+Výsledky testov: [D6 – Verification & Testing](../06.D6-Verification-Testing/index.md)
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

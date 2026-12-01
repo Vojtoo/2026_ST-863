@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,15 +135,22 @@ fm_reserved2: ""
 
 # D1 – Management
 
-Riadenie projektu **Teleskopická váza** – cieľ, plán, rozhodnutia
-a riziká.
+Riadenie projektu **Teleskopická váza** – cieľ, plán, stratégia,
+rozhodnutia, merania a evidencia práce.
 
 | Sekcia | Obsah |
 | ------ | ----- |
 | [Goals & Expectations](./01.Goals-Expectation/index.md) | cieľ projektu – dokumentácia ako launchpad na prototyp a výrobu |
 | [Plans & Milestones](./02.Plans-Milestones/index.md) | míľniky a ich stav |
-| [Decisions](./04.Decisions/index.md) | kľúčové rozhodnutia v návrhu, [SWOT](./04.Decisions/03.SWOT/index.md), [riziká](./04.Decisions/04.Risks/index.md) |
+| [Strategy](./02.Strategy/index.md) | postup projektu, [Knife Management](./02.Strategy/Knife_Management/index.md), [Docusaurus Guide](./02.Strategy/Docusaurus-Guide/index.md) |
+| [Plans & Roadmaps](./03.Plans-Roadmaps/index.md) | časová os od štartu po odovzdanie |
+| [Decisions](./04.Decisions/index.md) | rozhodnutia v návrhu – [Principles](./04.Decisions/01.Principles/index.md), [Rules](./04.Decisions/02.Rules/index.md), [SWOT](./04.Decisions/03.SWOT/index.md), [Risks](./04.Decisions/04.Risks/index.md), [Measures](./04.Decisions/05.Measures/index.md) |
+| [Work Activities Evidence](./05.WorkActivitiesEvidence/index.md) | záznam vykonanej práce |
+| [Reportings](./06.Reportings/index.md) | stavové správy |
+| [Publishing](./07.Publishing/index.md) | ako sa dokumentácia dostane na web |
 
-Súvisiace: [Project Summary](../../../students/project-summary/index.md)
+Súvisiace: [Project Summary](../../../students/project-summary/index.md) ·
+[D6 – Verification & Testing](../06.D6-Verification-Testing/index.md)
 
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

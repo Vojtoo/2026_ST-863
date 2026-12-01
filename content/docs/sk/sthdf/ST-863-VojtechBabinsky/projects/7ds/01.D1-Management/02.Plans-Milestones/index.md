@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -142,12 +142,18 @@ fm_reserved2: ""
 | 3 | Návrh v2 a testovacia sada | ✅ hotovo | [K863001](../../../../../../knifes/K863001-projekt/index.md) – kapitoly 4–5 |
 | 4 | Návrh v3 – obrátená architektúra, O-krúžky, dekorácia | ✅ hotovo | [K863001](../../../../../../knifes/K863001-projekt/index.md) – kapitola 6 |
 | 5 | Prieskum vodotesnosti | ✅ hotovo | [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |
-| 6 | Doplnenie dokumentácie – kusovník, tlač, montáž | 🔄 prebieha | [D5 – Implementation](../../05.D5-Implementation/index.md) |
-| 7 | Tlač a test testovacej sady | ⏳ čaká | D6 – Verification & Testing |
-| 8 | Kontrola dokumentácie očami niekoho, kto vázu nevidel | ⏳ čaká | – |
-| 9 | Prezentácia | ⏳ čaká | [Pitch](../../../../students/pitch-presentation/index.md) |
+| 6 | Návrh v4 – ploché podložky, kolízny test, 9 srdiečok | ✅ hotovo | [K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md) |
+| 7 | Prvý vytlačený prototyp a test tesnosti | ✅ hotovo | [K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md) |
+| 8 | Testovacia sada v4 v mierke 1:1 a test tesnosti | ⏳ čaká | [D6](../../06.D6-Verification-Testing/index.md) – T11–T13 |
+| 9 | Aktualizácia dokumentácie na v4 (D3, D4, D5, kusovník) | 🔄 prebieha | [D5 – Implementation](../../05.D5-Implementation/index.md) |
+| 10 | Tlač celej vázy | ⏳ čaká | [D6](../../06.D6-Verification-Testing/index.md) – T14 |
+| 11 | Kontrola dokumentácie očami niekoho, kto vázu nevidel | ⏳ čaká | – |
+| 12 | Prezentácia | ⏳ čaká | [Pitch](../../../../students/pitch-presentation/index.md) |
 
 **Do januára:** dokumentácia ako launchpad na prototyp a výrobu, súbory
 na tlač (STL, `.scad`), prezentácia.
 
+Časová os: [Plans & Roadmaps](../03.Plans-Roadmaps/index.md)
+
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

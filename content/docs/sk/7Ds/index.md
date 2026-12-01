@@ -56,5 +56,7 @@ Rýchle odkazy:
 [D2 – Motivation](../sthdf/ST-863-VojtechBabinsky/projects/7ds/02.D2-Motivation/index.md) ·
 [D3 – Analysis](../sthdf/ST-863-VojtechBabinsky/projects/7ds/03.D3-Analysis/index.md) ·
 [D4 – Design](../sthdf/ST-863-VojtechBabinsky/projects/7ds/04.D4-Design/index.md) ·
-[D5 – Implementation](../sthdf/ST-863-VojtechBabinsky/projects/7ds/05.D5-Implementation/index.md)
+[D5 – Implementation](../sthdf/ST-863-VojtechBabinsky/projects/7ds/05.D5-Implementation/index.md) ·
+[D6 – Verification & Testing](../sthdf/ST-863-VojtechBabinsky/projects/7ds/06.D6-Verification-Testing/index.md) ·
+[D7 – Lessons Learned](../sthdf/ST-863-VojtechBabinsky/projects/7ds/07.D7-LessonLearned/index.md)
 

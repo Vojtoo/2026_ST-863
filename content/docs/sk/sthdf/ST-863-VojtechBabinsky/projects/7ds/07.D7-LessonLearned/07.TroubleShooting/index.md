@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,19 @@ fm_reserved2: ""
 
 # Troubleshooting
 
-Sekcia **Troubleshooting** – vyplňte obsah podľa potreby.
+| Problém | Príčina | Riešenie |
+| ------- | ------- | -------- |
+| Bajonetový spoj presakuje | chýba podložka alebo nie je stlačená | podložka do lôžka, zamknúť až za poistku, skontrolovať rez podložky |
+| Presakuje závit krúžku | krúžok nie je dotiahnutý | teflónová páska, dotiahnuť na doraz |
+| Presakuje stena | póry medzi vrstvami a perimetrami | viac perimetrov, vyšší flow a teplota; impregnácia dichtol AM Hydro ([K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) |
+| Defekt na kolíkoch bajonetu | krúžok tlačený bez podpier | orezať nožíkom ([K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)), nabudúce podpery pod kolíkmi |
+| Poistka sa nedá prepnúť | medzera golier/príruba je menšia ako výška poistky | `lock_gap` musí byť väčší ako `bump_h` – model to kontroluje cez `assert` |
+| Bajonet drhne alebo má veľkú vôľu | vôľa `clr` nesedí na tlačiareň | upraviť `clr` podľa testovacej sady |
+| Krúžok sa pri odomykaní odkrúca | odomykanie ťahá v smere povoľovania závitu | dotiahnuť na doraz; ak nestačí, doplniť zarážku |
+| OpenSCAD hlási „Vnutorny priemer vrchu > 100 mm“ | parametre prekročili limit | zmenšiť `R1`, `wall` alebo `clr` |
+| OpenSCAD hlási „Prilis tenka guma pre lozko“ | `gasket_t` je príliš malé | hrubšia guma alebo opraviť nameranú hodnotu |
+| Nový KNIFE sa v `make dev` neukazuje | obsah sa neskopíroval do Docusaurusu | `make SY01-sync-content` |
+| Titulok KNIFE obsahuje ID dvakrát | generátor pridá ID pred `title` | do `title` zadať len názov, alebo opraviť front matter |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

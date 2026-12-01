@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,19 @@ fm_reserved2: ""
 
 # Best Practice
 
-Sekcia **Best Practice** – vyplňte obsah podľa potreby.
+Postupy, ktoré sa v projekte osvedčili a oplatí sa ich opakovať.
+
+| Postup | Prečo funguje | Príklad v projekte |
+| ------ | ------------- | ------------------ |
+| **Testovacia sada** namiesto celej vázy | spoj sa overí za zlomok materiálu a času | `test_lower` + `ring_bottom` + `test_upper` ([K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md)) |
+| **Prvý prototyp zmenšený** a z jedného filamentu | najrýchlejšia odpoveď na otázku, či princíp funguje | závit tesní, spoj bez tesnenia nie ([K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) |
+| **Testovať cesty úniku oddelene** | jeden test povie, čo funguje a čo nie | závit / bajonetový spoj / stena ([D6](../../06.D6-Verification-Testing/index.md)) |
+| **Parametrický model** | nová požiadavka = zmena čísel, nie nové kreslenie | limit 20 cm = zmena dvoch parametrov (v2); hrúbka gumy prepočíta lôžko (v4) |
+| **Kontroly priamo v modeli** (`assert`) | chybu nájde model skôr ako tlačiareň | limit 100 mm, poistka vs. medzera golier/príruba |
+| **Kolízny test geometrie** pred tlačou | nájde chyby neviditeľné na obrázku | 0,1 mm presah poistky, previs v L-drážke (v4) |
+| **Bajonet v samostatnom krúžku** so závitom | drážka neprerušuje tesnenie, spoj sa dá rozobrať; závit tesní | koncept, overené na prototype 1 |
+| **Tesnenie, ktoré znesie nepresnosť** | plochá podložka stlačená zhora znesie chybu rezu 1–2 mm | podložky v4, šablóna `podlozky.svg` |
+| **Zapisovať iterácie a rozhodnutia priebežne** | dôvody zmien sa nestratia | KNIFE K863001, K863004, [Decisions](../../01.D1-Management/04.Decisions/index.md) |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

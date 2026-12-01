@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_BLOG"
 
 # Unikátne UUID – generuje skript
-guid: "18cd34c1-f484-440f-818e-706e910d151e"
+guid: "ba7943ff-75ee-4162-b403-75479afcc5d9"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -69,7 +69,7 @@ locale: "sk"
 # 🕒 LIFECYCLE --------------------------------------------------------
 
 # Dátum vytvorenia – generuje skript
-created: "2026-11-23"
+created: "2026-12-01"
 
 # Dátum poslednej úpravy – dopĺňa človek
 modified: ""
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📰 KNIFE Overview – Blog
 
 <!-- fm-visible: start -->
-> **GUID:** `18cd34c1-f484-440f-818e-706e910d151e`
+> **GUID:** `ba7943ff-75ee-4162-b403-75479afcc5d9`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -146,3 +146,4 @@ fm_reserved2: ""
 - **K863002** — 2026-10-20 16:02 — [K863002 – Drone lab](../K863002-drone-lab/)
 - **K863003** — 2026-11-23 16:09 — [K863003 – Vodotesnosť 3D tlače](../K863003-vodotesnost-3d-tlace/)
 - **K863004** — 2026-11-23 18:30 — [K863004 – Teleskopická váza – od nápadu k prototypu spoja](../K863004-vaza-prototyp/)
+- **K863005** — 2026-12-01 11:24 — [K863005 – Prvý vytlačený prototyp spoja – test tesnosti](../K863005-prvy-prototyp-spoja/)

@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -136,19 +136,29 @@ fm_reserved2: ""
 # Decisions
 
 Kľúčové rozhodnutia v návrhu a ich dôvody. Detail v
-[K863001 – Teleskopická váza](../../../../../../knifes/K863001-projekt/index.md).
+[K863001](../../../../../../knifes/K863001-projekt/index.md) (v1–v3) a
+[K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md) (v4).
 
 | # | Rozhodnutie | Dôvod | Alternatíva, ktorá bola zamietnutá |
 | - | ----------- | ----- | ---------------------------------- |
-| 1 | Bajonetové drážky v **samostatnom krúžku** so závitom | drážka v stene by prerušila tesniacu plochu O-krúžku | drážky priamo v stene, lepenie, odnímateľné dno |
+| 1 | Bajonetové drážky v **samostatnom krúžku** so závitom | drážka v stene by prerušila tesniacu plochu | drážky priamo v stene, lepenie, odnímateľné dno |
 | 2 | Krúžok **zarovno** so segmentom, závit vo vnútri steny (v2) | vzhľad, váza sa zloží úplne až na dno | krúžok obopínajúci segment zvonka (v1) |
 | 3 | **Obrátená architektúra** – najväčší segment hore (v3) | požiadavka, vnútorný priemer max. 10 cm | – |
-| 4 | O-krúžky **NBR 3 mm** (78×3, 90×3) | štandardné rozmery, 3 mm lepšie znáša nepresnosti tlače ako 2 mm | prierez 2 mm |
+| 4 | O-krúžky **NBR 3 mm** (78×3, 90×3) – **vo v4 nahradené rozhodnutím 9** | štandardné rozmery, 3 mm lepšie znáša nepresnosti tlače ako 2 mm | prierez 2 mm |
 | 5 | Materiál **PETG** | lepšie spojenie vrstiev, lepšie znáša vodu | PLA |
 | 6 | **Parametrický model** v OpenSCAD | zmena rozmerov úpravou čísel, model sám kontroluje limity | model bez parametrov |
-| 7 | **Testovacia sada** pred tlačou celej vázy | overenie spoja za cca desatinu materiálu | tlač celej vázy hneď |
-| 8 | **Rozoberateľná** konštrukcia | výmena O-krúžkov, umývanie, oprava | lepené spoje |
+| 7 | **Testovacia sada** pred tlačou celej vázy | overenie spoja za zlomok materiálu | tlač celej vázy hneď |
+| 8 | **Rozoberateľná** konštrukcia | výmena tesnenia, umývanie, oprava | lepené spoje |
+| 9 | **Ploché gumené podložky** stlačené bajonetom (v4) | tesnosť treba len po zamknutí, nie počas vysúvania; podložka znesie chybu rezu | O-krúžok trúci o stenu (v3) |
+| 10 | Závit krúžku utesniť **teflónovou páskou** | druhá podložka (šírka 2,3 mm) sa nedala vyrezať rukou | podložka pod krúžkom |
+| 11 | **9 srdiečok natretých** akrylovou fixkou | viacfarebná tlač = dve výmeny filamentu v každej vrstve, hodiny navyše a odpad | viacfarebná tlač |
+| 12 | Segmenty s golierom tlačiť **hore nohami**, krúžky prírubou dole s podperami pod kolíkmi | strop L-drážky by bol pri tlači 3 mm previs | tlač postojačky |
+| 13 | Medzera golier/príruba **0,4 mm** | poistka (0,3 mm) sa pri 0,2 mm nedala prepnúť | 0,2 mm |
+| 14 | **Prvý prototyp zmenšený** a z jedného filamentu | rýchle overenie princípu za málo materiálu | rovno testovacia sada 1:1 |
 
-Ďalšie: [SWOT](./03.SWOT/index.md) · [Riziká](./04.Risks/index.md)
+Ďalšie: [Principles](./01.Principles/index.md) · [Rules](./02.Rules/index.md) ·
+[SWOT](./03.SWOT/index.md) · [Riziká](./04.Risks/index.md) ·
+[Measures](./05.Measures/index.md)
 
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

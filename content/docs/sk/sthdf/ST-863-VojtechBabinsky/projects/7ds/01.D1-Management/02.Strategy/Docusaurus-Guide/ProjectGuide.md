@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,4 +135,19 @@ fm_reserved2: ""
 
 # Project Guide
 
-Od nápadu po publikovanie – odporúčaný postup.
+Od nápadu po publikovanie – postup, ktorý projekt používa.
+
+1. **Požiadavka alebo nápad** → zapísať do
+   [Goals & Expectations](../../01.Goals-Expectation/index.md).
+2. **Návrh** v `teleskopicka_vaza.scad` – rozmery ako parametre, limity
+   ako `assert`.
+3. **Kontrola** – výpočet vôlí, kolízny test geometrie.
+4. **Prototyp a test** – najprv lacný (zmenšený, testovacia sada), potom
+   1:1. Výsledok do [D6](../../../06.D6-Verification-Testing/index.md).
+5. **KNIFE** – nový poznatok ako samostatný príspevok
+   ([Knife Management](../Knife_Management/index.md)).
+6. **7Ds** – doplniť [Decisions](../../04.Decisions/index.md),
+   [D7 – Lessons Learned](../../../07.D7-LessonLearned/index.md),
+   aktualizovať D4/D5.
+7. **Publikovanie** – sync, kontrola v `make dev`, commit a push
+   ([Publishing](../../07.Publishing/index.md)).

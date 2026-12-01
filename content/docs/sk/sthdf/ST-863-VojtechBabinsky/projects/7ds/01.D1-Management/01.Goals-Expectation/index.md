@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -144,15 +144,18 @@ a následne vyrábať.
 
 ## 📋 Požiadavky na vázu
 
-| Požiadavka | Hodnota |
-| ---------- | ------- |
-| Konštrukcia | teleskopická, 3 segmenty |
-| Zaistenie | bajonetový zámok |
-| Tesnenie | O-krúžky (kúpiteľné rozmery) |
-| Výška vysunutá | najviac 20 cm |
-| Vnútorný priemer najväčšieho segmentu | najviac 10 cm |
-| Architektúra | najväčší segment hore |
-| Dekorácia | na vonkajšej strane |
+| Požiadavka | Hodnota | Stav v návrhu v4 |
+| ---------- | ------- | ---------------- |
+| Konštrukcia | teleskopická, 3 segmenty | ✅ |
+| Zaistenie | bajonetový zámok | ✅ 3 kolíky, pootočenie 30°, poistka |
+| Tesnenie | vymeniteľné, dostupné bez špeciálnych dielov | ✅ ploché gumené podložky stlačené bajonetom, závit teflónová páska |
+| Výška vysunutá | najviac 20 cm | ✅ 192 mm |
+| Vnútorný priemer najväčšieho segmentu | najviac 10 cm | ✅ 98,8 mm |
+| Architektúra | najväčší segment hore | ✅ |
+| Dekorácia | na vonkajšej strane | ✅ 9 srdiečok na vrchnom segmente |
+
+Tesnenie bolo pôvodne navrhnuté s O-krúžkami (v3), vo v4 ho nahradili
+ploché podložky – dôvod v [Decisions](../04.Decisions/index.md).
 
 ## ✅ Kritériá úspechu
 
@@ -160,7 +163,13 @@ a následne vyrábať.
   otázok na autora,
 - [ ] dokumentácia obsahuje všetky súbory na tlač (STL, `.scad`)
   a kompletný kusovník,
-- [ ] je popísaný postup testovania tesnosti a bajonetu,
-- [ ] sú zmapované riziká a možnosti utesnenia pre výrobu.
+- [x] je popísaný postup testovania tesnosti a bajonetu
+  ([D6](../../06.D6-Verification-Testing/index.md)),
+- [x] sú zmapované riziká a možnosti utesnenia pre výrobu
+  ([Risks](../04.Decisions/04.Risks/index.md),
+  [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
 
+Merateľné ciele: [Measures](../04.Decisions/05.Measures/index.md)
+
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

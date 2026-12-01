@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:44"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,35 @@ fm_reserved2: ""
 
 # Proposals
 
-Sekcia **Proposals** – vyplňte obsah podľa potreby.
+Návrhy na zlepšenie – zatiaľ neschválené ani neoverené.
+
+## 🛠️ Návrh
+
+- **Kolíky bez podpier.** Upraviť tvar kolíka tak, aby sa nefunkčná
+  strana dala vytlačiť bez podpier (zošikmenie). Overiť, že úprava
+  neovplyvní zamykanie a poistku.
+- **Zarážka proti odkrúteniu krúžku.** Ak test T13 ukáže, že sa krúžok
+  pri odomykaní povoľuje.
+- **Hrúbka podložky podľa testu.** Po teste 2 mm gumy a 1 mm duše
+  nastaviť `gasket_t` na lepší variant.
+
+## 🖨️ Výroba
+
+- **Testovaciu sadu tlačiť z PETG**, rovnako ako celú vázu – výsledky
+  pre stenu budú prenositeľné.
+- **Exportovať STL všetkých dielov v4.** V repozitári sú zatiaľ len diely
+  testovacej sady (`prototyp-v4/stl/`).
+- **Šablónu podložiek tlačiť v mierke 100 %** a pred rezaním ju
+  premerať.
+
+## 📝 Dokumentácia
+
+- Aktualizovať D3, [D4](../../04.D4-Design/index.md), [D5](../../05.D5-Implementation/index.md)
+  a študentské výstupy z v3 na v4.
+- Výsledky testov zapisovať do [D6](../../06.D6-Verification-Testing/index.md)
+  hneď po teste, aj s fotkou.
+- Fotky pred vložením zmenšiť a odstrániť z nich metadáta (GPS) –
+  postup v [How To](../06.HowTo/index.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

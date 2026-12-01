@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,4 +135,16 @@ fm_reserved2: ""
 
 # Docusaurus Guide – Formatting
 
-Zásady formátovania (nadpisy, obrázky, code blocks).
+- **Jeden nadpis `#`** na stránku, sekcie `##` (v KNIFE s emoji podľa
+  šablóny).
+- **Tabuľky** na porovnania, výsledky a zoznamy s viacerými údajmi.
+- **Obrázky** v `img/` vedľa `index.md`:
+  `![Popis, čo je na obrázku](./img/01-nazov.jpg)`.
+- **Odkazy** relatívne na `index.md` cieľovej stránky, napr.
+  `[K863005](../K863005-prvy-prototyp-spoja/index.md)`.
+- **Kód a príkazy** v bloku s jazykom (`bash`, `scad`).
+- **Pozor na MDX:** Docusaurus číta `.md` ako MDX. Znaky `<` a `{`
+  v bežnom texte rozbijú build – písať „menej ako“, „najviac“, alebo
+  ich dať do `kódu`.
+- **Stav v tabuľkách:** ✅ hotovo · ❌ zlyhalo · ⚠️ s výhradou ·
+  ⏳ čaká · 🔄 prebieha.

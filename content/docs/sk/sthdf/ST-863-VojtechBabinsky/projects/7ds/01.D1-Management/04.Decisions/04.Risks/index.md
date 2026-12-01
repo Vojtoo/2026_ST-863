@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 12:46"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -137,11 +137,16 @@ fm_reserved2: ""
 
 | # | Riziko | Pravdepodobnosť | Dopad | Opatrenie |
 | - | ------ | --------------- | ----- | --------- |
-| 1 | Stena výtlačku presakuje | stredná | váza neudrží vodu | PETG + nastavenia tlače, impregnácia dichtol AM Hydro, dvojstenná stena ([K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) |
-| 2 | Nepresná tlač – zlá vôľa | stredná | bajonet drhne alebo spoj netesní | testovacia sada, doladenie parametra `clr` (0,3 mm) |
-| 3 | Impregnácia zmení tesniacu plochu | nízka | O-krúžok netesní alebo drhne | overiť na testovacej sade pred použitím na celej váze |
-| 4 | O-krúžok presného rozmeru nie je dostupný | nízka | spoj netesní | štandardné rozmery, zmenšenie väčšieho krúžku, krúžok z TPU |
-| 5 | Naplnená váza je ťažká hore | stredná | prevrátenie | pätka 120 mm s výplňou 50–100 % |
-| 6 | Nedostatok zdrojov (tlačiareň, materiál, prípravok) | stredná | oneskorenie prototypu | [Call to action v pitchi](../../../../../students/pitch-presentation/index.md) |
+| 1 | Bajonetový spoj presakuje aj s podložkou | stredná | váza neudrží vodu | lôžko so stlačením 25 %, šablóna podložky, test T11, doladenie `gasket_t` |
+| 2 | Stena výtlačku presakuje | nízka až stredná – krátky test bez presaku | váza neudrží vodu | PETG + nastavenia tlače, dlhý test T12, impregnácia dichtol AM Hydro, dvojstenná stena ([K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) |
+| 3 | Nepresná tlač – zlá vôľa | stredná | bajonet drhne alebo spoj netesní | testovacia sada 1:1, doladenie `clr` (0,3 mm) |
+| 4 | Defekty kolíkov z tlače | stredná – stalo sa na prvom prototype | bajonet nejde zamknúť | podpery pod kolíkmi, orezanie nožíkom |
+| 5 | Zmenšený prototyp nepredpovie správanie v mierke 1:1 | stredná | falošný pocit istoty | testovacia sada 1:1 pred tlačou celej vázy |
+| 6 | Krúžok sa pri odomykaní odkrúca | nízka | spoj sa uvoľní a tečie | dotiahnuť na doraz, test T13, prípadne zarážka |
+| 7 | Naplnená váza je ťažká hore | stredná | prevrátenie | pätka Ø 120 mm s výplňou 50–100 %, test T14 |
+| 8 | Nedostatok zdrojov (tlačiareň, materiál, prípravok) | stredná | oneskorenie prototypu | [Call to action v pitchi](../../../../../students/pitch-presentation/index.md) |
 
+Testy T11–T14: [D6 – Verification & Testing](../../../06.D6-Verification-Testing/index.md)
+
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)
