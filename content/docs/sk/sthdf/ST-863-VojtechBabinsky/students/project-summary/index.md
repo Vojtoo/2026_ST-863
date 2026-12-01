@@ -75,7 +75,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:00"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -146,8 +146,9 @@ fm_reserved2: ""
 - **Názov projektu:** `PRJ_863_TeleskopickaVaza_ST_863`
 - **Stručný popis:** Kompletná **dokumentácia teleskopickej vázy z 3D
   tlačiarne**, ktorá slúži ako **launchpad na prototyp a výrobu**. Váza
-  má tri segmenty, ktoré sa zasúvajú do seba, zaisťujú sa **bajonetovým
-  zámkom** a tesnia **O-krúžkami**. Dokumentácia obsahuje všetko potrebné
+  má tri segmenty, ktoré sa zasúvajú do seba a spájajú sa **závitovými
+  spojmi bez gumy** (v5.1; prvotné riešenie bol bajonetový zámok
+  s O-krúžkami). Dokumentácia obsahuje všetko potrebné
   na to, aby ju ktokoľvek mohol vytlačiť, zložiť, otestovať a vyrábať.
 
 ## 2️⃣ Členovia tímu
@@ -163,7 +164,7 @@ dokumentácia, prezentácia) zastáva jeden človek.
 
 - **Prečo tento projekt:** cieľom bolo vyrobiť na 3D tlačiarni
   **praktický darček** – nie iba dekoráciu, ale predmet, ktorý sa naozaj
-  používa. Váza s reliéfom srdiečok spĺňa obe požiadavky.
+  používa. Váza spĺňa obe požiadavky.
 - **Osobný a profesný zmysel:** projekt pokrýva celý cyklus digitálnej
   výroby – požiadavky, parametrický CAD model, iterácie podľa spätnej
   väzby, prototyp a testovanie.
@@ -184,14 +185,14 @@ a následne vyrábať.
 Dokumentácia má pokryť:
 
 - **návrh a jeho zdôvodnenie** – prečo je konštrukcia taká, aká je
-  (iterácie v1 → v3, rozhodnutia, spätná väzba),
+  (iterácie v1 → v5.1, rozhodnutia, spätná väzba),
 - **parametrický model a súbory na tlač** – `.scad` a STL všetkých dielov
   aj testovacej sady,
-- **kusovník** – diely na tlač, materiál, presné rozmery O-krúžkov a kde
-  ich kúpiť,
+- **kusovník** – diely na tlač a materiál (vo v5 bez gumy, len
+  teflónová páska),
 - **postup tlače a montáže** – nastavenia tlače, poradie dielov, montáž
   krok za krokom,
-- **testovanie** – ako overiť tesnosť a bajonet na testovacej sade,
+- **testovanie** – ako overiť tesnosť a chod spoja na prototype spoja,
 - **vodotesnosť** – možnosti utesnenia steny (nastavenia tlače,
   impregnácia, dvojstenná stena),
 - **riziká a známe problémy** – čo môže zlyhať a ako to riešiť.
@@ -199,7 +200,8 @@ Dokumentácia má pokryť:
 Požiadavky na samotnú vázu, ktoré dokumentácia rieši:
 
 - teleskopická konštrukcia z troch segmentov,
-- zaistenie **bajonetovým zámkom**, tesnenie **O-krúžkami**,
+- pevné spojenie segmentov a tesnosť (pôvodne **bajonetový zámok**
+  a **O-krúžky**, vo v5.1 **závitové spoje** s tesniacim výstupkom),
 - vysunutá výška **najviac 20 cm**,
 - vnútorný priemer najväčšieho segmentu **najviac 10 cm**,
 - dekorácia na vonkajšej strane.
@@ -213,28 +215,29 @@ návrhu.
 
 - [ ] podľa dokumentácie sa dá **vytlačiť a zložiť prototyp** bez
   ďalších otázok na autora,
-- [ ] dokumentácia obsahuje **všetky súbory** na tlač (STL, `.scad`)
+- [x] dokumentácia obsahuje **všetky súbory** na tlač (STL, `.scad`)
   a **kompletný kusovník**,
-- [ ] je popísaný **postup testovania** tesnosti a bajonetu,
-- [ ] sú zmapované **riziká** a možnosti utesnenia pre výrobu.
+- [x] je popísaný **postup testovania** tesnosti a spoja,
+- [x] sú zmapované **riziká** a možnosti utesnenia pre výrobu.
 
 ## 5️⃣ Popis riešenia
 
 | Časť         | Riešenie                                                           |
 | ------------ | ------------------------------------------------------------------ |
 | Konštrukcia  | 3 segmenty (spodok s pätkou, stred, vrch) + 2 krúžky so závitom    |
-| Zámok        | bajonet – 3 kolíky, L-drážka, pootočenie o 30°, poistka 1 mm       |
-| Tesnenie     | O-krúžky NBR 78×3 a 90×3 mm                                         |
+| Spoj         | závit – golier sa naskrutkuje na krúžok, čap krúžku ľavotočivý (v5.1); prvotné riešenie: bajonet s pootočením o 30° |
+| Tesnenie     | tesniaci výstupok pod prírubou, plast na plast, bez gumy (v5.1)   |
+| Zložená poloha | golier sa zaskrutkuje na závitový pás nad pätkou                 |
 | Vodotesnosť  | PETG + nastavenia tlače, prípadne impregnácia (dichtol AM Hydro)   |
-| Rozmery      | 194 mm vysunutá, 85 mm zložená, pätka 120 mm                       |
-| Dekorácia    | reliéf na vrchnom segmente (srdiečka alebo vlastný motív zo SVG)   |
+| Rozmery      | 197 mm vysunutá, 85 mm zložená, pätka 116 mm                       |
+| Dekorácia    | vo v5.1 bez srdiečok (v4–v5: 9 natretých srdiečok), v modeli voliteľné |
 
 **Nástroje a technológie:**
 
 - **OpenSCAD** – parametrický 3D model (všetky rozmery sú premenné),
 - **PrusaSlicer / Cura** – príprava tlače,
 - **FDM 3D tlačiareň**, filament **PETG**,
-- štandardné O-krúžky z obchodu.
+- teflónová páska na čap krúžku – vo v5.1 žiadna guma ani O-krúžky.
 
 ## 6️⃣ Projektový plán
 
@@ -246,8 +249,14 @@ návrhu.
   - [x] Návrh – iterácie v1, v2, v3 a testovacia sada (zdokumentované
     v K863001)
   - [x] Prieskum vodotesnosti 3D tlače (K863003)
-  - [ ] Doplnenie dokumentácie – kusovník, nastavenia tlače, postup
+  - [x] Návrh v4 – ploché podložky (K863004)
+  - [x] Prvý vytlačený prototyp a test tesnosti (K863005)
+  - [x] Návrh v5 – závitové spoje bez gumy, prototyp v plnej veľkosti
+    (K863006)
+  - [x] Návrh v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok (K863007)
+  - [x] Doplnenie dokumentácie – kusovník, nastavenia tlače, postup
     montáže a testovania
+  - [ ] Tlač a test prototypu v5.1
   - [ ] Kontrola – prejsť dokumentáciu očami niekoho, kto vázu nevidel
   - [ ] Prezentácia
 
@@ -265,7 +274,7 @@ návrhu.
 - **Čo im to prinesie:**
   - menej zabratého miesta – zložená váza má menej ako polovicu výšky,
   - jeden predmet, viac použití – váza aj stojan na ceruzky,
-  - opraviteľnosť – O-krúžky aj diely sa dajú vymeniť,
+  - opraviteľnosť – diely sa dajú rozobrať a vymeniť,
   - vlastný motív alebo farba na želanie.
 
 ## 8️⃣ Očakávané výstupy
@@ -273,9 +282,10 @@ návrhu.
 - **Dokumentácia:**
   - [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md) – návrh a iterácie,
   - [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) – prieskum utesnenia,
+  - [K863004](../../../../knifes/K863004-vaza-prototyp/index.md), [K863005](../../../../knifes/K863005-prvy-prototyp-spoja/index.md), [K863006](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), [K863007](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) – návrh v4, prvý prototyp, návrh v5 a v5.1,
   - [Knowledge Contribution](../knowledge-contribution/index.md), [Pitch](../pitch-presentation/index.md).
 - **Artefakty:**
-  - parametrický model `teleskopicka_vaza.scad`,
+  - parametrický model `vaza_v5_zavit.scad` (v5.1, priečinok `prototyp-v5.1`), staršie verzie `teleskopicka_vaza.scad`,
   - STL súbory všetkých dielov a testovacej sady,
   - kusovník a postup tlače, montáže a testovania.
 
@@ -286,6 +296,10 @@ nadväzujú.
 
 - [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md)
 - [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)
+- [K863004 – Od nápadu k prototypu spoja](../../../../knifes/K863004-vaza-prototyp/index.md)
+- [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md)
+- [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
+- [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
 - [K863002 – Drone lab](../../../../knifes/K863002-drone-lab/index.md) – návšteva Drone Labu FEI a FCHPT STU
 
 ## 🧭 Riziká a závislosti
@@ -293,11 +307,12 @@ nadväzujú.
 | Riziko                                   | Dopad                         | Opatrenie                                           |
 | ---------------------------------------- | ----------------------------- | --------------------------------------------------- |
 | Stena výtlačku presakuje                 | váza neudrží vodu             | nastavenia tlače, impregnácia, dvojstenná stena     |
-| Nepresnosť tlače – zlá vôľa              | bajonet drhne alebo netesní   | testovacia sada, doladenie parametra `clr`          |
-| Nedostupné O-krúžky presného rozmeru     | spoj netesní                  | štandardné rozmery, zmenšenie krúžku, TPU krúžok    |
-| Naplnená váza je ťažká hore              | prevrátenie                   | pätka 120 mm s vysokou výplňou                      |
+| Nepresnosť tlače – zlá vôľa              | závit drhne alebo netesní     | prototyp v plnej veľkosti, doladenie parametra `tc` |
+| Tesniaci výstupok netesní                | spoj netesní                  | dotiahnuť rukou, zvýšiť výstupok, záloha: podložka  |
+| Krúžok sa uvoľní pri doťahovaní goliera  | spoj netesní                  | ľavotočivý čap krúžku (v5.1), teflónová páska       |
+| Naplnená váza je ťažká hore              | prevrátenie                   | pätka Ø 116 mm s vysokou výplňou                    |
 
-**Závislosti:** prístup k 3D tlačiarni, filament PETG, kúpa O-krúžkov,
+**Závislosti:** prístup k 3D tlačiarni, filament PETG, teflónová páska,
 prípadne tesniaci prípravok.
 
 ## 9️⃣ Reflexia a ďalšie kroky
@@ -306,7 +321,9 @@ prípadne tesniaci prípravok.
 
 - parametrické modelovanie a navrhovanie podľa meniacich sa požiadaviek,
 - tolerancie a vôle pri 3D tlači,
-- návrh tesnenia s O-krúžkom a bajonetového zámku,
+- návrh tesnenia s O-krúžkom a bajonetového zámku (prvotné riešenie),
+- návrh závitových spojov a tesnenia plast na plast (v5, v5.1),
+- smer závitov podľa smeru momentu (ľavotočivý čap, v5.1),
 - testovanie na malom prototype pred tlačou celého výrobku.
 
 **Ako by sa projekt mohol rozvíjať ďalej:**

@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -146,17 +146,24 @@ fm_reserved2: ""
 | Oblasť | Zistenie | Dôsledok pre návrh |
 | ------ | -------- | ------------------ |
 | Vodotesnosť 3D tlače | FDM výtlačok sám od seba vodotesný nie je | PETG, viac perimetrov, prípadne impregnácia alebo dvojstenná stena – [K863003](../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |
-| Umiestnenie bajonetu | drážka v stene preruší tesnenie | drážky v samostatnom krúžku |
+| Umiestnenie bajonetu (v1–v4) | drážka v stene preruší tesnenie | drážky v samostatnom krúžku |
 | Montáž | pevný krúžok by nedovolil vložiť segment | krúžok musí byť samostatný a zaskrutkovaný |
-| O-krúžky | 78×3 a 90×3 sú štandardné rozmery (Hansa-Flex, Tameson, predajne tesnení) | drážky navrhnuté k reálnym krúžkom |
-| Prierez O-krúžku | 3 mm lepšie znáša nepresnosti tlače ako 2 mm | prierez 3 mm vo v3 |
+| O-krúžky (v3) | 78×3 a 90×3 sú štandardné rozmery (Hansa-Flex, Tameson, predajne tesnení) | drážky navrhnuté k reálnym krúžkom |
+| Prierez O-krúžku (v3) | 3 mm lepšie znáša nepresnosti tlače ako 2 mm | prierez 3 mm vo v3 |
 | Materiál | PETG lepšie spája vrstvy a znáša vodu ako PLA | tlač z PETG |
 | Režim tlače | vázový režim (spiral vase) sa nedá použiť kvôli drážkam a kolíkom | bežná tlač s perimetrami |
-| Stabilita | obrátená váza s vodou je ťažká hore | pätka 120 mm s vysokou výplňou |
+| Stabilita | obrátená váza s vodou je ťažká hore | pätka s vysokou výplňou (v5: Ø 116 mm) |
+| Výsledok prvého prototypu | závit tesnil, bajonetový spoj bez tesnenia presakoval ([K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) | závitové spoje vo v5 ([K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)) |
+| Tesnenie bez gumy | uzáver PET fľaše tesní plast na plast úzkym výstupkom | V-výstupok 0,5 mm pod prírubou (v5) |
+| Tlač závitu | lichobežníkový profil so 45° bokmi sa tlačí bez podpier | závit 45°, stúpanie 3 mm (v5) |
+| Smer závitu čapu | krúžok sa doťahuje zhora, golier zdola – pri rovnakom smere závitov dotiahnutie goliera povoľuje krúžok | ľavotočivý čap krúžku (v5.1, [K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)) |
 
 ## 📚 Zdroje
 
 - [Resources](./01.Resources/index.md)
 - [K863002 – Drone lab](../../../../../knifes/K863002-drone-lab/index.md)
+- [K863005 – Prvý vytlačený prototyp](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)
+- [K863006 – Návrh v5](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
+- [K863007 – Revízia v5.1](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

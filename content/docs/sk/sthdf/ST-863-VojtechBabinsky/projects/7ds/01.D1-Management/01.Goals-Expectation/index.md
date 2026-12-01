@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -144,26 +144,30 @@ a následne vyrábať.
 
 ## 📋 Požiadavky na vázu
 
-| Požiadavka | Hodnota | Stav v návrhu v4 |
+| Požiadavka | Hodnota | Stav v návrhu v5.1 |
 | ---------- | ------- | ---------------- |
 | Konštrukcia | teleskopická, 3 segmenty | ✅ |
-| Zaistenie | bajonetový zámok | ✅ 3 kolíky, pootočenie 30°, poistka |
-| Tesnenie | vymeniteľné, dostupné bez špeciálnych dielov | ✅ ploché gumené podložky stlačené bajonetom, závit teflónová páska |
-| Výška vysunutá | najviac 20 cm | ✅ 192 mm |
-| Vnútorný priemer najväčšieho segmentu | najviac 10 cm | ✅ 98,8 mm |
+| Zaistenie | segmenty pevne spojené vo vysunutej polohe | ✅ závit – golier sa naskrutkuje na krúžok |
+| Tesnenie | spoj nepresakuje | ✅ tesniaci výstupok plast na plast, bez gumy |
+| Výška vysunutá | najviac 20 cm | ✅ 197 mm |
+| Vnútorný priemer najväčšieho segmentu | najviac 10 cm | ✅ 92,8 mm |
 | Architektúra | najväčší segment hore | ✅ |
-| Dekorácia | na vonkajšej strane | ✅ 9 srdiečok na vrchnom segmente |
+| Dekorácia | na vonkajšej strane | ➖ vo v5.1 vrch bez srdiečok (v4–v5: 9 srdiečok), v modeli voliteľné |
 
-Tesnenie bolo pôvodne navrhnuté s O-krúžkami (v3), vo v4 ho nahradili
-ploché podložky – dôvod v [Decisions](../04.Decisions/index.md).
+Pôvodná požiadavka na zaistenie bola **bajonetový zámok** – prvotné
+riešenie vo verziách v1–v4. Vo v5 ho nahradil závit, ktorý drží vázu
+pohromade aj v zloženej polohe. Vo v5.1 má čap krúžku ľavotočivý
+závit, aby ho dotiahnutie goliera nepovoľovalo. Tesnenie sa vyvíjalo od O-krúžkov (v3)
+cez ploché podložky (v4) po tesniaci výstupok (v5). Dôvody sú
+v [Decisions](../04.Decisions/index.md).
 
 ## ✅ Kritériá úspechu
 
 - [ ] podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez ďalších
   otázok na autora,
-- [ ] dokumentácia obsahuje všetky súbory na tlač (STL, `.scad`)
-  a kompletný kusovník,
-- [x] je popísaný postup testovania tesnosti a bajonetu
+- [x] dokumentácia obsahuje všetky súbory na tlač (STL, `.scad`)
+  a kompletný kusovník ([D5](../../05.D5-Implementation/index.md)),
+- [x] je popísaný postup testovania tesnosti a spoja
   ([D6](../../06.D6-Verification-Testing/index.md)),
 - [x] sú zmapované riziká a možnosti utesnenia pre výrobu
   ([Risks](../04.Decisions/04.Risks/index.md),

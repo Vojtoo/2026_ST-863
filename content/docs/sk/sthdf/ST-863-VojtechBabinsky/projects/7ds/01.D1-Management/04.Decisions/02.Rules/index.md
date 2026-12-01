@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -139,29 +139,32 @@ Konkrétne pravidlá, ktoré z princípov vyplývajú.
 
 ## 📐 Model
 
-- Každý rozmer je premenná v `teleskopicka_vaza.scad`, žiadne čísla
-  natvrdo v moduloch.
-- Limity z požiadaviek sú v modeli ako `assert` (vnútorný priemer,
-  poistka vs. medzera, hrúbka gumy, zloženie).
-- Pred tlačou kolízny test v zamknutej polohe a počas celého pootočenia
-  bajonetu.
+- Každý rozmer je premenná v modeli (`vaza_v5_zavit.scad`), žiadne
+  čísla natvrdo v moduloch.
+- Limity z požiadaviek sú v modeli ako `assert` – vnútorný priemer,
+  vysunutá výška, zloženie, dosah goliera k tesniacemu výstupku.
 - STL sa exportujú rovno v polohe na tlač (`print_ready = true`).
 
 ## 🖨️ Tlač a test
 
-- Najprv testovacia sada, celá váza až po úspešnom teste spoja.
-- Kolíky bajonetu sa tlačia s podperami.
-- Vôle a závity sa overujú v mierke 1:1.
-- Tesnosť sa testuje po častiach (závit a stena, potom spoj) na papierovej
-  utierke.
-- Hrúbka gumy sa nameria a prepíše do `gasket_t`.
+- Najprv prototyp spoja v plnej veľkosti, celá váza až po úspešnom teste.
+- Diely sa tlačia v polohe zo STL, **bez podpier**.
+- Vôľa závitu `tc` sa dolaďuje podľa prototypu.
+- Spoj sa dotiahne **rukou**, nie náradím.
+- Na čap krúžku sa pred zaskrutkovaním namotá teflónová páska – čap je
+  vo v5.1 ľavotočivý, pásku navinúť v smere jeho doťahovania.
+- Krúžok sa do segmentu zaskrutkuje **proti smeru hodinových ručičiek**
+  (pohľad zhora, ľavotočivý čap v5.1).
+- Tesnosť sa testuje po častiach (závit čapu a stena, potom spoj) na
+  papierovej utierke.
 
 ## 📝 Dokumentácia
 
-- Nový poznatok = KNIFE (ID K863xxx, neosobný štýl) –
+- Nový poznatok alebo nová verzia = KNIFE (ID K863xxx, neosobný štýl) –
   [Knife Management](../../02.Strategy/Knife_Management/index.md).
 - Každá zmena návrhu = riadok v [Decisions](../index.md), výsledok testu
   = riadok v [D6](../../../06.D6-Verification-Testing/index.md).
+- Prekonané riešenie sa nemaže, ale označí ako predchádzajúci stupeň.
 - Fotky zmenšené a bez metadát (GPS).
 - Pred commitom `make SY01-sync-content` a kontrola v `make dev`.
 

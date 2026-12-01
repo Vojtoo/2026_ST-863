@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,53 +135,67 @@ fm_reserved2: ""
 
 # D4 – Design
 
-Detailný popis návrhu a všetkých iterácií je v
-[K863001 – Teleskopická váza](../../../../../knifes/K863001-projekt/index.md). Tu je zhrnutie finálnej verzie **v3**.
+Zhrnutie aktuálnej verzie **v5.1**. Detail a predchádzajúce verzie:
+[K863001](../../../../../knifes/K863001-projekt/index.md) (v1–v3),
+[K863004](../../../../../knifes/K863004-vaza-prototyp/index.md) (v4),
+[K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) (v5),
+[K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) (v5.1).
 
 ## 🏗️ Architektúra
 
 Tri segmenty (spodok s pätkou, stred, vrch) a dva krúžky so závitom.
 **Najväčší segment je hore** – vyšší segment sa nasúva zvonka na nižší.
 
-![Návrh v3 – rozložené diely zdola nahor](../../../../../knifes/K863001-projekt/img/06-v3-rozlozene-diely.png)
+![Návrh v5 – diely, vysunutá a zložená váza, rezy](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/01-v5-kompletny-navrh.png)
+
+Render zobrazuje v5 so srdiečkami. v5.1 má vrch bez srdiečok a čap
+krúžku s ľavotočivým závitom, rozmery sú rovnaké.
 
 ## 📏 Rozmery
 
 | Diel | Rozmer |
 | ---- | ------ |
-| Vrch (najväčší) | vnútorný priemer 98,8 mm |
-| Stred | vonkajší priemer 91,8 mm |
-| Spodok | vonkajší priemer 80 mm |
-| Pätka | priemer 120 mm |
-| Výška | 194 mm vysunutá, 85 mm zložená |
+| Spodok | vonkajší Ø 72 mm, pätka Ø 116 mm |
+| Stred | vonkajší Ø 84,8 mm |
+| Vrch (najväčší) | vonkajší Ø 97,6 mm, vnútorný Ø 92,8 mm |
+| Výška | 197 mm vysunutá, 85 mm zložená |
 
-## 🔒 Spoj segmentov
+## 🔩 Spoj segmentov (v5.1)
 
-- **Tesnenie** – O-krúžok vo vnútornej drážke golieru vyššieho segmentu
-  tesní o hladkú vonkajšiu stenu nižšieho segmentu.
-- **Bajonet** – 3 kolíky po 120° na krúžku, ktorý sa zaskrutkuje do
-  vrchu nižšieho segmentu. L-drážky v golieri nad O-krúžkom, pootočenie
-  o 30°, poistka 1 mm.
-- L-drážky sú **otvorené smerom hore** – tesniacu plochu neprerušia.
+- **Krúžok** sa čapom s **ľavotočivým** závitom zaskrutkuje do vrchu
+  nižšieho segmentu (teflónová páska). Dotiahnutie goliera ho tak
+  dotiahne, nie povolí. Má vonkajší závit pre golier a navrchu prírubu.
+- **Golier** vyššieho segmentu má vnútorný závit a vo vysunutej polohe
+  sa naskrutkuje na krúžok (3 otáčky).
+- **Tesnenie** – horné čelo goliera dosadne na **tesniaci výstupok**
+  (V-profil 0,5 mm) pod prírubou. Plast na plast, princíp uzáveru PET
+  fľaše, bez gumy.
+- **Zložená poloha** – golier sa zaskrutkuje na krátky závitový pás
+  (2 otáčky) nad pätkou, resp. na spodku stredu.
+- **Závity** – golier/krúžok a golier/pás pravotočivé, čap krúžku
+  ľavotočivý; všetky lichobežníkové 45°, stúpanie 3 mm, vôľa 0,35 mm;
+  tlačia sa bez podpier.
 
-![Návrh v3 – vysunutá, rez a zložená](../../../../../knifes/K863001-projekt/img/07-v3-vysunuta-rez-zlozena.png)
+![Princíp tesniaceho výstupku](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/02-tesniaci-vystupok-princip.png)
 
 ## 💛 Dekorácia
 
-Reliéf 1,5 mm na vrchnom segmente, motív sa volí parametrom `motif`
-(`mix`, `kvet`, `srdce`, `hviezda`, `ziadna` alebo vlastné `svg`).
-Stred a spodok sa reliéfom dekorovať nedajú, lebo po nich kĺže O-krúžok.
+Vo v5.1 je vrch **bez srdiečok**. V modeli sa dajú zapnúť
+(`decoration_on`, `hearts_count`) – vo v4 a v5 to bolo 9 srdiečok ako
+reliéf 1,5 mm, natreté akrylovou fixkou.
 
-![Vrch so srdiečkami](../../../../../knifes/K863001-projekt/img/08-v3-srdiecka.png)
+## 🔄 Vývoj návrhu
 
-## 🔄 Iterácie
-
-| Verzia | Zmena |
-| ------ | ----- |
-| v1 | krúžok zvonka na vonkajšom závite |
-| v2 | krúžok zarovno, závit vo vnútri steny, výška 192 mm |
-| v3 | obrátená architektúra, vonkajšie tesnenie, O-krúžky 3 mm, reliéf |
+| Verzia | Zaistenie | Tesnenie | Hlavná zmena |
+| ------ | --------- | -------- | ------------ |
+| v1 | bajonet (prvotné riešenie) | O-krúžok | krúžok zvonka na vonkajšom závite |
+| v2 | bajonet | O-krúžok | krúžok zarovno, závit vo vnútri steny, výška 192 mm |
+| v3 | bajonet | O-krúžok 3 mm | obrátená architektúra, reliéf |
+| v4 | bajonet | plochá gumená podložka | tesnosť len po zamknutí, kolízny test |
+| v5 | závit | tesniaci výstupok, bez gumy | podľa prvého prototypu: závit tesní |
+| **v5.1** | **závit, čap krúžku ľavotočivý** | **tesniaci výstupok, bez gumy** | dotiahnutie goliera nepovoľuje krúžok; vrch bez srdiečok |
 
 Dôvody jednotlivých zmien: [Decisions](../01.D1-Management/04.Decisions/index.md)
 
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

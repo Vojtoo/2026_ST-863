@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -139,35 +139,40 @@ Krátke návody na úlohy, ktoré sa v projekte opakujú.
 
 ## 💧 Otestovať tesnosť spoja
 
-Dvojkrokový postup (najprv závit a stena, potom bajonetový spoj) je
-v [D6 – Verification & Testing](../../06.D6-Verification-Testing/index.md).
+Dvojkrokový postup (najprv závit čapu a stena, potom spoj s výstupkom)
+je v [D6 – Verification & Testing](../../06.D6-Verification-Testing/index.md).
 
-## ⚫ Vyrezať gumenú podložku
+## 🔩 Zložiť prototyp spoja v5.1
 
-1. Namerať hrúbku gumy a prepísať `gasket_t` v `teleskopicka_vaza.scad`
-   – hĺbka lôžka sa prepočíta (stlačenie vždy 25 %).
-2. Vytlačiť šablónu `podlozky.svg` v mierke 100 %.
-3. Priložiť na gumu a vyrezať nožom. Tolerancia je ±1,5 mm – podložka
-   tesní tlakom zhora, nie presným obvodom.
-4. Na laseri vo FabLabe rezať len gumu alebo silikón, **nie neoprén ani
-   PVC** (pri rezaní uvoľňujú chlór).
+1. Spodný diel položiť pätkou dole, horný diel nasunúť zhora.
+2. Na čap krúžku namotať teflónovú pásku v smere doťahovania (čap je
+   ľavotočivý – opačne ako zvyčajne), krúžok vložiť cez otvor
+   a zaskrutkovať do spodného dielu **proti smeru hodinových ručičiek**.
+3. **Vysunuté:** horný diel vytiahnuť hore a naskrutkovať na krúžok
+   (2–3 otáčky, ruka-tesno).
+4. **Zložené:** horný diel odskrutkovať, zasunúť dole a naskrutkovať na
+   pás nad pätkou (1–2 otáčky).
+
+Obrázkový postup: [K863006](../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), zmeny vo v5.1:
+[K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md). Postup pre ploché
+podložky (v4) je v [K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md).
 
 ## 🧱 Vyexportovať diel z modelu
 
-V OpenSCAD nastaviť parameter `part` (napr. `test_lower`), F6 (render),
-F7 (export STL). Pri `print_ready = true` sú diely otočené rovno do
-polohy na tlač.
+V OpenSCAD nastaviť parameter `part` (napr. `test_ring`), F6 (render),
+F7 (export STL). Pri `print_ready = true` sú krúžky otočené prírubou
+dole, rovno do polohy na tlač.
 
 Z príkazového riadku:
 
 ```bash
-openscad -o test_lower.stl -D 'part="test_lower"' teleskopicka_vaza.scad
+openscad -o test_ring.stl -D 'part="test_ring"' vaza_v5_zavit.scad
 ```
 
 ## 📝 Pridať KNIFE a zobraziť ho lokálne
 
 ```bash
-make knifes-new id=K863006 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
+make knifes-new id=K863007 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
 make SY01-sync-content   # skopíruje content/docs do Docusaurusu, pregeneruje prehľady
 make dev                 # http://localhost:3000
 ```

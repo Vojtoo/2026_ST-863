@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -141,73 +141,91 @@ výtlačku hodiny tlače a materiál.
 
 | Vrstva | Čo overuje | Kde je popísaná |
 | ------ | ---------- | --------------- |
-| 1. Kontroly v modeli | limity rozmerov a vzťahy medzi parametrami (`assert` v OpenSCAD) | `teleskopicka_vaza.scad` (v4) |
-| 2. Výpočet a kolízny test geometrie | vôle, prienik dielov počas celého pootočenia bajonetu, tlačiteľnosť | [K863004](../../../../../knifes/K863004-vaza-prototyp/index.md) – kapitola 8 |
-| 3. Fyzický prototyp | tesnosť závitu, bajonetového spoja a steny, chod bajonetu | [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md) |
+| 1. Kontroly v modeli | limity rozmerov a vzťahy medzi parametrami (`assert` v OpenSCAD) | `vaza_v5_zavit.scad` |
+| 2. Výpočet a kolízny test geometrie | vôle, prienik dielov, tlačiteľnosť | [K863004](../../../../../knifes/K863004-vaza-prototyp/index.md) – kapitola 8 |
+| 3. Fyzický prototyp | tesnosť, chod spoja, zloženie | [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md), [K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), [K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) |
 
 ## ✅ Testovacie prípady
 
+### Návrh v4 a prvý prototyp (bajonet – prvotné riešenie)
+
 | ID | Čo sa overuje | Metóda | Očakávaný výsledok | Výsledok |
 | -- | ------------- | ------ | ------------------ | -------- |
-| T01 | Vnútorný priemer vrchu najviac 100 mm | `assert` v modeli | model sa vygeneruje bez chyby | ✅ 98,8 mm |
-| T02 | Výška vysunutej vázy najviac 200 mm | výpočet v modeli (`echo`) | najviac 200 mm | ✅ 192 mm |
+| T01 | Vnútorný priemer vrchu najviac 100 mm | `assert` v modeli | bez chyby | ✅ 98,8 mm |
+| T02 | Výška vysunutej vázy najviac 200 mm | výpočet v modeli | najviac 200 mm | ✅ 192 mm |
 | T03 | Váza sa dá úplne zložiť | `assert` v modeli | bez chyby | ✅ zložená 86 mm |
-| T04 | Poistka bajonetu sa dá prepnúť | kolízny test, `assert(bump_h < lock_gap)` | plast nenarazí na plast | ❌ → ✅ medzera golier/príruba zväčšená z 0,2 na 0,4 mm |
-| T05 | Diely sa neprekrývajú v zamknutej polohe ani počas pootočenia (po 1°) | kolízny test geometrie | nulový prienik objemov | ✅ po oprave T04 |
-| T06 | Funkčné plochy nie sú pri tlači previs | kontrola orientácie dielov | strop L-drážky bez previsu | ❌ → ✅ segmenty s golierom sa tlačia hore nohami |
+| T04 | Poistka bajonetu sa dá prepnúť | kolízny test | plast nenarazí na plast | ❌ → ✅ medzera zväčšená z 0,2 na 0,4 mm |
+| T05 | Diely sa neprekrývajú počas pootočenia (po 1°) | kolízny test geometrie | nulový prienik | ✅ po oprave T04 |
+| T06 | Funkčné plochy nie sú pri tlači previs | kontrola orientácie | bez previsu | ❌ → ✅ diely otočené |
 | T07 | Tesnosť závitu krúžok ↔ spodný diel | prototyp 1, voda | netečie | ✅ |
-| T08 | Tesnosť bajonetového spoja | prototyp 1, voda | netečie | ❌ presakuje – prototyp nemal drážku na tesnenie; potvrdzuje potrebu podložky z v4 |
-| T09 | Tesnosť steny výtlačku – krátkodobo | prototyp 1, voda | bez presaku | ✅ |
-| T10 | Kolíky a chod bajonetu | prototyp 1, zloženie rukou | zamkne sa bez náradia | ⚠️ defekt kolíkov (tlač bez podpier), po orezaní nožíkom funkčné |
-| T11 | Tesnosť bajonetového spoja **s podložkou**, mierka 1:1 | testovacia sada v4, voda | suchá utierka | ⏳ |
-| T12 | Tesnosť steny – dlhodobo | testovacia sada v4, cez noc na utierke | suchá utierka | ⏳ |
-| T13 | Krúžok sa pri odomykaní neodkrúca | testovacia sada v4, opakované zamknutie a odomknutie | krúžok zostane dotiahnutý | ⏳ |
-| T14 | Celá váza: vysunutie, zamknutie, stabilita s vodou | celá váza v4 | nepreteká, neprevráti sa | ⏳ |
+| T08 | Tesnosť bajonetového spoja | prototyp 1, voda | netečie | ❌ presakuje – prototyp nemal drážku na tesnenie |
+| T09 | Tesnosť steny – krátkodobo | prototyp 1, voda | bez presaku | ✅ |
+| T10 | Kolíky a chod bajonetu | prototyp 1, zloženie rukou | zamkne sa bez náradia | ⚠️ s defektom kolíkov (tlač bez podpier) sa nedal zamknúť, po orezaní nožíkom funguje |
+| T11 | Tesnosť spoja s plochou podložkou | sada v4 1:1 | suchá utierka | ➖ zrušené – v5 nemá podložku |
+| T13 | Krúžok sa pri odomykaní bajonetu neodkrúca | sada v4 1:1 | krúžok dotiahnutý | ➖ zrušené – v5 nemá bajonet, pozri T18 |
 
-## 🧪 Postup testu tesnosti
+Výsledky T07–T09 viedli k návrhu v5: závit tesnil, bajonetový spoj bez
+tesnenia nie.
+
+### Návrh v5.1 (závitové spoje, ľavotočivý čap krúžku)
+
+| ID | Čo sa overuje | Metóda | Očakávaný výsledok | Výsledok |
+| -- | ------------- | ------ | ------------------ | -------- |
+| T15 | Limity v5 a v5.1 – vnútorný Ø, výška, zloženie, dosah goliera k výstupku | `assert` v modeli | model sa vygeneruje bez chyby | ✅ 92,8 mm, 197 mm |
+| T16 | Golier sa dá naskrutkovať na krúžok rukou (vôľa `tc` 0,35 mm) | prototyp v5.1 | 2–3 otáčky bez drhnutia | ⏳ |
+| T17 | Tesnosť spoja s tesniacim výstupkom | prototyp v5.1, voda | suchá utierka | ⏳ |
+| T18 | Krúžok sa pri dotiahnutí ani odskrutkovaní goliera neuvoľní (ľavotočivý čap) | prototyp v5.1 | krúžok zostane pevne v spodnom diele | ⏳ |
+| T19 | Zložená poloha drží na závitovom páse | prototyp v5.1 | diely nie sú rozhegané | ⏳ |
+| T20 | Opakované skladanie | prototyp v5.1, opakovane zaskrutkovať a odskrutkovať | závit bez poškodenia, spoj stále tesní | ⏳ |
+| T12 | Tesnosť steny – dlhodobo | prototyp v5.1, cez noc na utierke | suchá utierka | ⏳ |
+| T14 | Celá váza: vysunutie, zloženie, stabilita s vodou | celá váza v5.1 | nepreteká, neprevráti sa | ⏳ |
+
+## 🧪 Postup testu tesnosti (v5.1)
 
 Test prebieha v dvoch krokoch, aby sa dalo určiť, **ktorá časť** tečie.
 
-**Krok 1 – závit a stena.** Spodný diel so zaskrutkovaným krúžkom
-(bez horného dielu):
+**Krok 1 – závit čapu a stena.** Spodný diel so zaskrutkovaným krúžkom
+(horný diel zasunutý dole, nenaskrutkovaný):
 
-1. Na závit krúžku namotať teflónovú pásku, krúžok dotiahnuť na doraz.
+1. Na čap krúžku namotať teflónovú pásku (v smere doťahovania) a krúžok
+   zaskrutkovať na doraz **proti smeru hodinových ručičiek** – čap je
+   ľavotočivý.
 2. Naplniť vodou po okraj krúžku a postaviť na suchú papierovú utierku.
-3. Mokré miesto pri spoji krúžku → závit. Mokrá stena alebo dno →
+3. Mokré miesto pri krúžku → závit čapu. Mokrá stena alebo dno →
    pórovitá stena ([K863003](../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
 
-**Krok 2 – bajonetový spoj.** Celá testovacia sada:
+**Krok 2 – spoj s výstupkom.**
 
-1. Horný diel nasunúť na spodný, podložku vložiť do lôžka pod prírubou
-   krúžku.
-2. Krúžok vložiť cez otvor a zaskrutkovať na doraz.
-3. Horný diel vytiahnuť hore a pootočiť o 30° až za poistku.
-4. Naplniť vodou a nechať na utierke – v kroku 1 sú závit a stena už
-   overené, takže presak teraz ukazuje na podložku.
+1. Horný diel vytiahnuť hore a naskrutkovať na krúžok ruka-tesno.
+2. Naplniť vodou a nechať na utierke – závit čapu a stena sú overené
+   v kroku 1, takže presak spod goliera ukazuje na tesniaci výstupok.
 
-## 📊 Výsledky prvého prototypu
+![Prototyp v5 v plnej veľkosti – poloha na tlač, skladanie, rez spoja](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/03-prototyp-v5-plna-velkost.png)
+
+## 📊 Výsledky prvého prototypu (bajonet)
 
 ![Prvý prototyp – spodný diel s krúžkom a horný diel s golierom](../../../../../knifes/K863005-prvy-prototyp-spoja/img/01-prototyp-diely.jpg)
 
 Prvý vytlačený prototyp (zmenšená mierka, jeden filament, bez tesnenia
 v bajonetovom spoji) potvrdil, že **závit tesní**, **stena pri krátkom
 teste nepresakuje** a **bajonetový spoj bez tesnenia presakuje**.
-Kolíky mali defekt z tlače bez podpier, po orezaní nožíkom bajonet
-funguje. Detail: [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md).
-
-Výsledky zo zmenšeného prototypu platia pre princíp, nie pre vôle –
-preto testy T11–T13 prebehnú na sade v mierke 1:1.
+Bajonet sa kvôli defektu kolíkov najprv nedal zamknúť, po ich orezaní
+nožíkom funguje.
+Detail: [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md).
 
 ## 🎯 Kritériá prijatia
 
-Spoj je prijatý, keď prejdú **T11, T12 a T13**. Celá váza je prijatá
-po **T14**. Cieľové hodnoty sú v [Measures](../01.D1-Management/04.Decisions/05.Measures/index.md),
+Spoj v5.1 je prijatý, keď prejdú **T16 až T19 a T12**. Celá váza je
+prijatá po **T14**. Cieľové hodnoty sú v
+[Measures](../01.D1-Management/04.Decisions/05.Measures/index.md),
 požiadavky v [Goals & Expectations](../01.D1-Management/01.Goals-Expectation/index.md).
 
 ## 🔗 Súvisiace
 
-- [K863004 – návrh v4 a testovacia sada](../../../../../knifes/K863004-vaza-prototyp/index.md)
+- [K863007 – revízia v5.1](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
+- [K863006 – návrh v5](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
 - [K863005 – prvý vytlačený prototyp](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)
+- [K863004 – návrh v4 a testovacia sada](../../../../../knifes/K863004-vaza-prototyp/index.md)
 - [K863003 – vodotesnosť 3D tlače](../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)
 - [D7 – Lessons Learned](../07.D7-LessonLearned/index.md)
 

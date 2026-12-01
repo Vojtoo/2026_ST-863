@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-12-01 11:24"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 11:24"
+modified: "2026-12-01 15:59"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -190,7 +190,7 @@ aj bez pomoci a ktorá nie.
 | 🔩 Závit krúžok ↔ spodný diel | ✅ vodotesný |
 | 🔒 Bajonetový spoj bez tesnenia | ❌ presakuje |
 | 🧱 Stena výtlačku | ✅ bez viditeľného presaku (krátkodobý test) |
-| 📌 Kolíky bajonetu | ⚠️ defekt z tlače bez podpier, po orezaní nožíkom funkčné |
+| 📌 Kolíky bajonetu | ⚠️ defekt z tlače bez podpier – zámok najprv nešiel zamknúť, po orezaní nožíkom funguje |
 | 📏 Mierka | zmenšená |
 | 🧵 Filament | jeden, červený |
 | ➡️ Záver | tesnenie bajonetového spoja je nutné – potvrdzuje plochú podložku z návrhu v4 |
@@ -211,9 +211,13 @@ spojené závitom. Vpravo je horný diel s golierom.
 Šípka ukazuje **defekt na kolíku bajonetu** tesne pod prírubou krúžku.
 Pravdepodobne vznikol tým, že sa krúžok tlačil **bez podpier
 (supportov)** – kolík sa tlačil čiastočne do prázdna a jeho hrana sa
-prepadla. Defekt sa dal **orezať nožíkom** a bajonet potom funguje.
-Návrh v4 s tým už počíta: krúžky sa tlačia prírubou dole s podperami
-pod kolíkmi.
+prepadla. Kým bol defekt na kolíku, bajonet sa **vôbec nedal zamknúť**.
+
+![Ten istý diel po orezaní kolíka nožíkom – bajonet sa už dá zamknúť](./img/04-kolik-po-orezani.jpg)
+
+Po **orezaní kolíka nožíkom** zámok funguje. Návrh v4 s tým už počíta:
+krúžky sa tlačia prírubou dole s podperami pod kolíkmi. Vo v5 kolíky
+odpadli úplne ([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)).
 
 Pod prírubu dosadá golier horného dielu. V návrhu v4 tu leží plochá gumená
 podložka, ktorú bajonet pri zamknutí stlačí. Prototyp tu **nemal drážku
@@ -277,8 +281,8 @@ uniká.
 - **Vôle a závity overovať v plnej mierke.** Zmenšenie zmenší aj vôle,
   ale chyba tlačiarne zostane rovnaká.
 - **Kolíky bajonetu tlačiť s podperami.** Bez nich sa hrana kolíka
-  prepadne. Menší defekt sa dá orezať nožíkom, ale lepšie je mu
-  predísť.
+  prepadne. Aj malý defekt zámok úplne zablokuje – dá sa orezať
+  nožíkom, ale lepšie je mu predísť.
 - **Na stenu nestačí krátky test.** Pomalý presak trvá hodiny, nie
   minúty.
 - **Aj negatívny výsledok je výsledok.** Presakujúci bajonetový spoj
@@ -297,6 +301,11 @@ lacný prototyp → test → spätná väzba do návrhu.
 
 **Ďalšie kroky:** testovacia sada v plnej mierke s plochou podložkou,
 dlhší test tesnosti, zápis výsledkov do D6 – Verification & Testing.
+
+**Ďalší vývoj:** výsledok testu (závit tesní, bajonet bez tesnenia nie)
+viedol k návrhu v5, ktorý bajonet a gumu nahradil závitovými spojmi –
+[K863006](../K863006-vaza-v5-zavitove-spoje/index.md). Prototyp v5 je
+v plnej veľkosti.
 
 <!-- body:start -->
 

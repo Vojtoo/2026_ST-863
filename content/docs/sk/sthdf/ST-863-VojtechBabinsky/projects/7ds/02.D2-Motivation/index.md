@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 15:45"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -144,7 +144,7 @@ byte alebo na internáte je každý centimeter drahý.
 ## 💡 Riešenie
 
 **Teleskopická váza z 3D tlače**, ktorá sa dá zložiť na menej ako
-polovicu výšky (194 → 85 mm). Zložená poslúži napríklad ako **stojan na
+polovicu výšky (197 → 85 mm). Zložená poslúži napríklad ako **stojan na
 ceruzky**.
 
 ## 🎯 Prečo dokumentácia ako launchpad

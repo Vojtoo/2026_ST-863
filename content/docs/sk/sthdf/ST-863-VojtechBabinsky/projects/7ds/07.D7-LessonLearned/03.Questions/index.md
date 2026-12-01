@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,22 +135,28 @@ fm_reserved2: ""
 
 # Questions
 
-Otvorené otázky, na ktoré zatiaľ nie je odpoveď. Väčšinu zodpovie
-testovacia sada v4 v mierke 1:1 ([D6](../../06.D6-Verification-Testing/index.md)).
+Otvorené otázky k návrhu v5.1. Väčšinu zodpovie prototyp spoja v plnej
+veľkosti ([D6](../../06.D6-Verification-Testing/index.md)).
 
 | # | Otázka | Ako ju zodpovedať | Test |
 | - | ------ | ----------------- | ---- |
-| 1 | Tesní bajonetový spoj s plochou podložkou? | sada v4 1:1 s podložkou | T11 |
-| 2 | Vydrží stena bez presaku aj niekoľko hodín? | test cez noc na papierovej utierke | T12 |
-| 3 | Treba na závite teflónovú pásku, alebo tesní sám? | test závitu s páskou a bez nej | T07 |
-| 4 | Neodkrúti sa krúžok pri odomykaní bajonetu? | opakované zamknutie a odomknutie | T13 |
-| 5 | Ktorá guma je lepšia – 2 mm platňa alebo 1 mm duša z bicykla? | test oboch, parameter `gasket_t` | – |
-| 6 | Sedí vôľa `clr` = 0,3 mm na použitú tlačiareň? | sada v4 1:1 | T10, T11 |
+| 1 | Tesní tesniaci výstupok plast na plast? | prototyp v5.1 s vodou na utierke | T17 |
+| 2 | Sedí vôľa závitu `tc` = 0,35 mm na použitú tlačiareň? | naskrutkovanie goliera rukou | T16 |
+| 3 | Drží ľavotočivý krúžok pri dotiahnutí aj odskrutkovaní goliera? Stačí teflónová páska? | opakované zaskrutkovanie a odskrutkovanie goliera | T18 |
+| 4 | Drží zložená váza pevne na závitovom páse? | zloženie, otočenie hore nohami | T19 |
+| 5 | Vydrží závit opakované skladanie? | opakované zaskrutkovanie a odskrutkovanie | T20 |
+| 6 | Vydrží stena bez presaku aj niekoľko hodín? | test cez noc na papierovej utierke | T12 |
 | 7 | Je naplnená váza stabilná, keď je najširší segment hore? | celá váza s vodou | T14 |
-| 8 | Dajú sa kolíky navrhnúť tak, aby nepotrebovali podpery? | úprava tvaru kolíka, skúšobná tlač krúžku | – |
 
-Zodpovedané otázky sa presúvajú do [D6](../../06.D6-Verification-Testing/index.md)
-alebo do [Decisions](../../01.D1-Management/04.Decisions/index.md).
+## ✔️ Zodpovedané alebo neaktuálne
+
+| Otázka | Odpoveď |
+| ------ | ------- |
+| Povoľuje dotiahnutie goliera krúžok? | vo v5 áno (dva pravotočivé závity v sérii) – v5.1 má ľavotočivý čap |
+| Tesní závit krúžku bez gumy? | áno – prvý prototyp (T07) |
+| Tesní bajonetový spoj bez tesnenia? | nie – prvý prototyp (T08) |
+| Ktorá guma je lepšia na podložku? | neaktuálne – v5 nemá gumu |
+| Dajú sa kolíky tlačiť bez podpier? | neaktuálne – v5 nemá kolíky |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

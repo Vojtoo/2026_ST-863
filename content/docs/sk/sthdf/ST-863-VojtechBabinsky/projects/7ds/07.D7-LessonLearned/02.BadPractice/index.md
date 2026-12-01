@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -140,12 +140,14 @@ návrh – zapísané sú preto, aby sa neopakovali.
 
 | Čo sa stalo | Dôsledok | Ako sa tomu vyhnúť |
 | ----------- | -------- | ------------------ |
-| Tesnenie navrhnuté pre pohyb (O-krúžok trúci o stenu), hoci tesnosť treba len po zamknutí | od konceptu po v3 sa riešili O-krúžky, v4 prepísala celý spoj | na začiatku si ujasniť, **kedy** má spoj tesniť |
-| Diel, ktorý sa nedá vyrobiť dostupnými prostriedkami | druhá podložka pod krúžkom (šírka 2,3 mm) sa nedala vyrezať rukou | myslieť aj na výrobu mimo tlačiarne – nahradená teflónovou páskou |
+| Tesnenie sa riešilo pridávaním dielov (O-krúžok → podložka) namiesto zmeny princípu spoja | dve verzie (v3, v4) s gumou, kým v5 ukázala, že stačí plast na plast | skôr sa pýtať, či sa dá tesniť bez ďalšieho dielu |
+| Tesnenie navrhnuté pre pohyb (O-krúžok trúci o stenu), hoci tesnosť treba len po dotiahnutí | od konceptu po v3 sa riešili O-krúžky | na začiatku si ujasniť, **kedy** má spoj tesniť |
+| Diel, ktorý sa nedá vyrobiť dostupnými prostriedkami | druhá podložka pod krúžkom (šírka 2,3 mm) sa nedala vyrezať rukou | myslieť aj na výrobu mimo tlačiarne |
 | Kontrola modelu len pohľadom | dve chyby v4 (poistka, previs) by sa ukázali až na výtlačku | kolízny test a `assert` v modeli |
-| Kolíky tlačené bez podpier | defekt na kolíkoch, nutné orezávanie nožíkom | podpery pod kolíkmi alebo tvar, ktorý sa vytlačí bez nich |
+| Kolíky tlačené bez podpier | bajonet sa najprv vôbec nedal zamknúť, kolíky bolo treba orezať nožíkom | navrhovať tvary, ktoré sa vytlačia bez podpier (v5: závit 45°) |
 | Prototyp bez drážky na tesnenie v bajonetovom spoji | tesnosť spoja sa nedala overiť, len potvrdiť, že bez tesnenia presakuje | testovaciu sadu tlačiť z aktuálnej verzie vrátane tesnenia |
-| Dokumentácia nestíhala návrh | časť 7Ds (D3, [D4](../../04.D4-Design/index.md), [D5](../../05.D5-Implementation/index.md)) a študentských výstupov opisuje v3 s O-krúžkami | pri každej novej verzii aktualizovať D4, D5 a Decisions |
+| Všetky závity v rovnakom smere bez kontroly, odkiaľ sa diel doťahuje (v5) | dotiahnutie goliera by povoľovalo krúžok | pri závitoch v sérii skontrolovať smer momentu – v5.1 má ľavotočivý čap |
+| Dokumentácia nestíhala návrh | časť 7Ds a študentských výstupov dlho opisovala v3 s O-krúžkami | pri každej novej verzii aktualizovať D4, D5 a Decisions |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

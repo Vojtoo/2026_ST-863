@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,21 +135,27 @@ fm_reserved2: ""
 
 # D7 – Lessons Learned
 
-Poznatky z návrhu (v1 → v4) a z prvého vytlačeného prototypu
+Poznatky z návrhu (v1 → v5.1) a z prvého vytlačeného prototypu
 ([K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)).
 
-## 🔑 Päť hlavných poučení
+## 🔑 Hlavné poučenia
 
-1. **Tesniť len tam a vtedy, kde treba.** Tesnosť je potrebná až po
-   zamknutí, nie počas vysúvania – táto zmena (v4) zjednodušila celý spoj.
-2. **Lacný prototyp overí princíp, nie vôle.** Zmenšená sada ukázala,
-   čo tesní a čo nie, ale vôle a závity treba overiť v mierke 1:1.
-3. **Kontrolovať model geometricky, nie len pohľadom.** Obe chyby v4
+1. **Rozhodovať podľa testu.** Závit na prvom prototype tesnil, bajonet
+   bez tesnenia nie – v5 preto používa závit všade
+   ([K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)).
+2. **Menej dielov, menej problémov.** O-krúžok aj podložka boli diely
+   navyše; v5 tesní plast na plast bez gumy.
+3. **Lacný prototyp overí princíp, nie vôle.** Zmenšená sada ukázala,
+   čo tesní, ale vôle a závity treba overiť v plnej veľkosti.
+4. **Kontrolovať model geometricky, nie len pohľadom.** Obe chyby v4
    boli na obrázkoch neviditeľné.
-4. **Na tlač myslieť už pri návrhu.** Previs na funkčnej ploche alebo
-   kolík bez podpier znamená defekt na výtlačku.
-5. **Dokumentáciu meniť spolu s návrhom.** Inak časť dokumentácie opisuje
-   starú verziu.
+5. **Na tlač myslieť už pri návrhu.** Kolíky bez podpier mali defekt;
+   v5 sa tlačí celá bez podpier.
+6. **Dokumentáciu meniť spolu s návrhom.** Prekonané riešenie sa
+   nemaže, ale označí ako predchádzajúci stupeň.
+7. **Sledovať smer momentov.** Pri dvoch pravotočivých závitoch v sérii
+   by dotiahnutie goliera povoľovalo krúžok – v5.1 má preto ľavotočivý
+   čap ([K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
 
 ## 📂 Sekcie
 

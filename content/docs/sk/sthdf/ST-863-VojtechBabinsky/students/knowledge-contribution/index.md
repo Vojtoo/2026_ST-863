@@ -23,10 +23,10 @@ guid: "b98bd6af-073c-4dd9-bf7c-782443c98600"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "Knowledge Contribution – Vodotesný bajonetový spoj z 3D tlače"
+title: "Knowledge Contribution – Vodotesný rozoberateľný spoj z 3D tlače"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Prenositeľné poznatky z KNIFE K863001 a K863003 – bajonetový zámok, tesnenie O-krúžkom, vodotesnosť steny, testovacia sada a parametrický návrh pre 3D tlačené diely."
+description: "Prenositeľné poznatky z KNIFE K863001 a K863003–K863007 – vývoj spoja od bajonetového zámku s O-krúžkom (prvotné riešenie) po závitový spoj bez gumy, vodotesnosť steny, prototypovanie a parametrický návrh pre 3D tlačené diely."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -60,7 +60,7 @@ tags:
   - knife
   - 3d-tlac
   - bajonet
-  - o-kruzok
+  - zavit
   - vodotesnost
   - fablab
 
@@ -77,7 +77,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 17:30"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -139,14 +139,18 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-863-VojtechBabinsky -->
 
-# 📚 Knowledge Contribution – Vodotesný bajonetový spoj z 3D tlače
+# 📚 Knowledge Contribution – Vodotesný rozoberateľný spoj z 3D tlače
 
-Knowledge contribution tvoria dva KNIFE:
+Knowledge contribution tvoria tieto KNIFE:
 
 | KNIFE | Obsah |
 | ----- | ----- |
 | 🏺 [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md) | bajonetový zámok, tesnenie O-krúžkom, iterácie návrhu, testovacia sada |
 | 💧 [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) | ako utesniť samotnú stenu výtlačku |
+| 🏺 [K863004 – Od nápadu k prototypu spoja](../../../../knifes/K863004-vaza-prototyp/index.md) | ploché podložky, kolízny test, testovacia sada |
+| 🧪 [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md) | výsledky prvého testu tesnosti |
+| 🔩 [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) | závitový spoj bez gumy, tesnenie plast na plast |
+| 🔄 [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | ľavotočivý čap krúžku – dva závity v sérii |
 
 Táto stránka z nich vyberá **poznatky, ktoré sa dajú použiť aj mimo
 vázy** – v každom 3D tlačenom diele, ktorý sa skladá z viacerých častí
@@ -155,12 +159,13 @@ a má držať vodu (nádoba, kvetináč, kryt, dóza, puzdro).
 ## 🔖 Názov a stručný popis
 
 - **Téma:** ako navrhnúť rozoberateľný a vodotesný spoj dvoch 3D
-  tlačených dielov – bajonetový zámok + O-krúžok + vodotesná stena.
+  tlačených dielov – od bajonetového zámku s O-krúžkom (prvotné
+  riešenie) po závitový spoj bez gumy (v5) + vodotesná stena.
 - **Prečo je dôležitá:** vodu treba udržať na dvoch miestach naraz –
   **v spoji** aj **v stene**. Riešenie jedného často ovplyvní druhé
   (drážka bajonetu môže prerušiť tesnenie, náter môže zmeniť vôľu).
 
-## 🔒 1. Bajonetový zámok
+## 🔒 1. Bajonetový zámok (prvotné riešenie)
 
 Bajonet spojí dva diely pootočením – rýchlo, bez skrutiek a opakovane.
 
@@ -184,7 +189,7 @@ umožňuje diely rozobrať a vymeniť tesnenie.
   súvislá po celom obvode.
 - **Zrazená hrana pod závitom** – O-krúžok sa pri montáži nezachytí.
 
-## ⭕ 2. Tesnenie O-krúžkom
+## ⭕ 2. Tesnenie O-krúžkom (prvotné riešenie)
 
 | Parameter              | Hodnota / pravidlo                                   |
 | ---------------------- | ---------------------------------------------------- |
@@ -206,7 +211,35 @@ Ak presný rozmer nie je k dispozícii:
   Loctite O-ring splicing kit),
 - **vytlačiť krúžok z TPU** – alternatíva priamo vo FabLabe.
 
-## 💧 3. Vodotesná stena
+## 🔩 3. Závitový spoj bez gumy (v5, v5.1)
+
+Fyzický prototyp ([K863005](../../../../knifes/K863005-prvy-prototyp-spoja/index.md))
+ukázal, že závit medzi krúžkom a dielom tesní aj bez gumy, kým bajonetový
+spoj bez tesnenia presakoval. Vo v5
+([K863006](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)) preto bajonet
+a gumu nahradil závit.
+
+| Prvok          | Riešenie                                                              |
+| -------------- | --------------------------------------------------------------------- |
+| Spoj           | golier s vnútorným závitom sa naskrutkuje na krúžok (3 otáčky)        |
+| Tesnenie       | V-výstupok 0,5 mm pod prírubou krúžku, plast na plast – princíp uzáveru PET fľaše |
+| Závit          | lichobežník 45°, stúpanie 3 mm – tlač bez podpier                     |
+| Zložená poloha | golier sa zaskrutkuje na krátky závitový pás – diely nie sú rozhegané |
+
+**Kľúčový poznatok:** tesniť úzkou čiarou. Výstupok sústredí silu na
+malú plochu, takže dva plastové diely utesní už dotiahnutie rukou –
+netreba kupovať ani vyrezávať gumu.
+
+Vývoj tesnenia: O-krúžok (v3) → plochá podložka stlačená bajonetom (v4)
+→ tesniaci výstupok dotiahnutý závitom (v5).
+
+**Dva závity v sérii (v5.1):** krúžok sa zaskrutkuje do dielu zhora,
+golier sa naň skrutkuje zdola. Pri rovnakom smere oboch závitov by
+dotiahnutie goliera krúžok povoľovalo. Čap krúžku má preto
+**ľavotočivý závit** – dotiahnutie goliera ho dotiahne
+([K863007](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+
+## 💧 4. Vodotesná stena
 
 FDM výtlačok sám od seba vodotesný nie je – medzi vrstvami a perimetrami
 zostávajú póry. Tri úrovne riešenia (detail v
@@ -215,25 +248,27 @@ zostávajú póry. Tri úrovne riešenia (detail v
 | Úroveň     | Riešenie                                                         |
 | ---------- | ---------------------------------------------------------------- |
 | Pri tlači  | PETG, 4–6 perimetrov, vyššia teplota, mierne vyšší flow          |
-| Po tlači   | impregnácia **dichtol AM Hydro** (póry < 0,2 mm, na vodnej báze) |
+| Po tlači   | impregnácia **dichtol AM Hydro** (póry menšie ako 0,2 mm, na vodnej báze) |
 | V návrhu   | **dvojstenná stena** – presak cez jednu stenu zastaví druhá      |
 
 **Pozor na súvislosť so spojom:** akýkoľvek náter alebo impregnácia môže
-zmeniť rozmer tesniacej plochy pre O-krúžok. Treba to overiť na
-testovacej sade.
+zmeniť rozmer tesniacej plochy (drážka O-krúžku, tesniaci výstupok) aj
+vôľu závitu. Treba to overiť na testovacej sade.
 
-## 🧪 4. Testovacia sada
+## 🧪 5. Testovacia sada a prototypy
 
 Namiesto tlače celého výrobku sa vytlačí **iba krátky kus spoja** –
-spodný diel s dnom, krúžok, horný diel a jeden O-krúžok.
+spodný diel s dnom, krúžok a horný diel (vo v3 navyše O-krúžok).
 
 - spotrebuje sa približne **desatina materiálu** celého výrobku,
 - overí sa tesnosť (naplniť vodou, nechať pár hodín na papierovej
-  utierke), chod bajonetu aj vôľa,
+  utierke), chod spoja aj vôľa,
 - vôľa medzi dielmi (napr. **0,3 mm**) závisí od tlačiarne – doladí sa
-  podľa testu.
+  podľa testu,
+- **zmenšený prototyp** overí princíp rýchlo a lacno, vôle a závity však
+  len prototyp **v plnej veľkosti** (K863005 → prototyp v5).
 
-## 📐 5. Parametrický návrh
+## 📐 6. Parametrický návrh
 
 Model v OpenSCAD má všetky rozmery ako premenné:
 
@@ -253,20 +288,30 @@ kreslenia od začiatku.
    samostatného krúžku.
 3. **Najprv O-krúžok, potom drážka.**
 4. **Najprv testovacia sada, potom celý výrobok.**
-5. **Rozoberateľnosť je výhoda** – tesnenie sa dá vymeniť, výrobok
+5. **Rozoberateľnosť je výhoda** – diely sa dajú vymeniť, výrobok
    opraviť a umyť.
+6. **Rozhodovať podľa testu** – závit na prototype tesnil, preto ho v5
+   používa všade.
+7. **Tesniť úzkou čiarou, nie ďalším dielom** – tesniaci výstupok
+   namiesto gumy.
+8. **Pri závitoch v sérii sledovať smer momentu** – ľavotočivý čap
+   krúžku.
 
 ## 🗂️ Taxonómia KNIFE
 
-- **ID:** K863001, K863003
+- **ID:** K863001, K863003, K863004, K863005, K863006, K863007
 - **Kategória:** fablab
 - **Typ:** case-study
-- **Tagy:** knife, 3d-tlac, bajonet, o-kruzok, vodotesnost, cad, fablab
+- **Tagy:** knife, 3d-tlac, bajonet, zavit, vodotesnost, cad, fablab
 
 ## 🌍 Referencie
 
 - [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md) – návrh, iterácie, O-krúžky, súbory STL a SCAD
 - [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) – utesnenie steny
+- [K863004 – Od nápadu k prototypu spoja](../../../../knifes/K863004-vaza-prototyp/index.md) – v4, ploché podložky
+- [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md) – výsledky testu
+- [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) – závitový spoj bez gumy
+- [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) – ľavotočivý čap krúžku, súbory STL a SCAD
 - 3D Printer Academy: [Are 3D prints water tight?](https://www.youtube.com/watch?v=J_dwsXqRONA) (YouTube)
 - DIAMANT Polymer GmbH: [Make 3D Prints WATERPROOF in 5 MINUTES](https://www.youtube.com/watch?v=eckya5VxU40) (YouTube)
 - DIAMANT Polymer GmbH: [dichtol AM Hydro – produktová stránka](https://diamant-polymer.de/en/shop/dichtol/am-hydro/)

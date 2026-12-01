@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -137,8 +137,8 @@ fm_reserved2: ""
 
 | | Pozitívne | Negatívne |
 | - | --------- | --------- |
-| **Interné** | **Silné stránky**<br/>• šetrí miesto – zložená menej ako polovica výšky (86 / 192 mm)<br/>• rozoberateľná a opraviteľná, podložky sa dajú vymeniť<br/>• parametrický model – rýchla úprava rozmerov<br/>• personalizácia (motív, farba)<br/>• dva spôsoby použitia – váza aj stojan na ceruzky<br/>• závit a stena prešli prvým testom ([K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) | **Slabé stránky**<br/>• tesnosť bajonetového spoja s podložkou zatiaľ neoverená v mierke 1:1<br/>• naplnená váza je ťažká hore<br/>• podložky treba vyrezať ručne<br/>• kolíky bajonetu potrebujú pri tlači podpery<br/>• dlhá tlač jedného kusu |
-| **Externé** | **Príležitosti**<br/>• predaj cez e-shop s tlačou na objednávku<br/>• ľudia v bytoch a na internátoch s obmedzeným priestorom<br/>• podložky sa dajú vyrezať aj z bežnej gumy (duša z bicykla)<br/>• tesniace prípravky určené pre 3D tlač (dichtol AM Hydro) | **Hrozby**<br/>• lacné bežné vázy v obchodoch<br/>• kvalita dielov závisí od tlačiarne<br/>• cena tesniaceho prípravku a kvalitnej tlačiarne |
+| **Interné** | **Silné stránky**<br/>• šetrí miesto – zložená menej ako polovica výšky (85 / 197 mm)<br/>• bez gumy – menej dielov, nič na vyrezanie<br/>• tlač bez podpier<br/>• zložená váza drží na závite pohromade<br/>• dotiahnutie goliera doťahuje aj krúžok (ľavotočivý čap, v5.1)<br/>• rozoberateľná a opraviteľná<br/>• parametrický model – rýchla úprava rozmerov<br/>• dva spôsoby použitia – váza aj stojan na ceruzky<br/>• závit tesnil už na prvom prototype ([K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) | **Slabé stránky**<br/>• tesnosť výstupku plast na plast zatiaľ neoverená<br/>• skladanie trvá dlhšie ako pri bajonete (2–3 otáčky namiesto 30°)<br/>• ľavotočivý čap – pri montáži treba krúžok otáčať opačne ako zvyčajne<br/>• naplnená váza je ťažká hore<br/>• závit sa môže opakovaným skladaním opotrebovať<br/>• dlhá tlač jedného kusu |
+| **Externé** | **Príležitosti**<br/>• predaj cez e-shop s tlačou na objednávku<br/>• ľudia v bytoch a na internátoch s obmedzeným priestorom<br/>• princíp tesnenia uzáveru PET fľaše je overený v bežných výrobkoch<br/>• tesniace prípravky určené pre 3D tlač (dichtol AM Hydro) | **Hrozby**<br/>• lacné bežné vázy v obchodoch<br/>• kvalita závitov závisí od tlačiarne<br/>• cena tesniaceho prípravku a kvalitnej tlačiarne |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

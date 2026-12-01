@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 18:30"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,73 +135,98 @@ fm_reserved2: ""
 
 # D5 – Implementation
 
-Všetko potrebné na **tlač a zostavenie prototypu**.
+Všetko potrebné na **tlač a zostavenie** vázy v5.1.
 
 ## 📁 Súbory
 
-Umiestnenie v repozitári: `content/docs/assets/project/`
+Umiestnenie v repozitári: `content/docs/assets/project/prototyp-v5.1/`
 
 | Súbor | Popis |
 | ----- | ----- |
-| `teleskopicka_vaza.scad` | parametrický model (OpenSCAD) |
-| `stl/bottom.stl` | spodok s pätkou |
-| `stl/middle.stl` | stred |
-| `stl/top.stl` | vrch s dekoráciou |
-| `stl/top_bez_dekoracie.stl` | vrch bez dekorácie |
-| `stl/ring_bottom.stl` | krúžok spodok / stred |
-| `stl/ring_middle.stl` | krúžok stred / vrch |
-| `stl/test_lower.stl`, `stl/test_upper.stl` | testovacia sada (spolu s `ring_bottom`) |
+| `vaza_v5_zavit.scad` | parametrický model v5.1 (OpenSCAD) |
+| `stl/vaza/v5_vaza_1_spodok.stl` | spodok s pätkou |
+| `stl/vaza/v5_vaza_2_kruzok_spodok.stl` | krúžok spodok / stred |
+| `stl/vaza/v5_vaza_3_stred.stl` | stred |
+| `stl/vaza/v5_vaza_4_kruzok_stred.stl` | krúžok stred / vrch |
+| `stl/vaza/v5_vaza_5_vrch.stl` | vrch (bez srdiečok) |
+| `stl/prototyp/v5_plny_prototyp_1_spodok.stl` | prototyp – spodný diel |
+| `stl/prototyp/v5_plny_prototyp_2_kruzok.stl` | prototyp – krúžok |
+| `stl/prototyp/v5_plny_prototyp_3_stred.stl` | prototyp – horný diel s golierom |
+
+Predchádzajúce verzie: v3 v `content/docs/assets/project/`, v4
+v `prototyp-v4/`, v5 (pravotočivý čap, vrch aj so srdiečkami)
+v `prototyp-v5/`.
 
 ## 🧾 Kusovník
 
 | # | Položka | Ks | Poznámka |
 | - | ------- | -- | -------- |
-| 1 | bottom (spodok s pätkou) | 1 | PETG |
-| 2 | middle (stred) | 1 | PETG |
-| 3 | top alebo top_bez_dekoracie (vrch) | 1 | PETG |
-| 4 | ring_bottom | 1 | PETG |
-| 5 | ring_middle | 1 | PETG |
-| 6 | O-krúžok NBR 70 Shore A 78×3 mm | 1 | spoj spodok / stred |
-| 7 | O-krúžok NBR 70 Shore A 90×3 mm | 1 | spoj stred / vrch |
-| 8 | dichtol AM Hydro | – | voliteľné, ak stena presakuje |
+| 1 | spodok s pätkou | 1 | PETG |
+| 2 | krúžok spodok / stred | 1 | PETG, čap ľavotočivý |
+| 3 | stred | 1 | PETG |
+| 4 | krúžok stred / vrch | 1 | PETG, čap ľavotočivý |
+| 5 | vrch | 1 | PETG, bez srdiečok |
+| 6 | teflónová páska | – | na čapy oboch krúžkov |
+| 7 | dichtol AM Hydro | – | voliteľné, ak stena presakuje |
 
-**Testovacia sada:** test_lower + ring_bottom + test_upper + 1× O-krúžok 78×3.
+**Prototyp spoja:** prototyp 1 + 2 + 3 a teflónová páska. Žiadna guma.
 
 ## 🖨️ Nastavenia tlače
 
 | Parameter | Hodnota |
 | --------- | ------- |
 | Materiál | PETG |
-| Perimetre | 4–6 |
-| Orientácia | segmenty postojačky |
+| Perimetre | 4 |
+| Podpery | **žiadne** |
+| Orientácia | v polohe zo STL – spodok pätkou dole, krúžky prírubou dole, stred a vrch golierom dole |
 | Výplň pätky | 50–100 % (stabilita) |
-| Vázový režim | **nepoužiť** (drážky a kolíky) |
-| Vôľa `clr` v modeli | 0,3 mm – doladiť podľa testovacej sady |
+| Vázový režim | **nepoužiť** (závity) |
+| Vôľa závitu `tc` | 0,35 mm – doladiť podľa prototypu |
 
 ## 🔧 Montáž
 
-Poradie dielov zdola nahor: spodok → krúžok → O-krúžok 78×3 → stred →
-krúžok → O-krúžok 90×3 → vrch.
+Čap krúžku je **ľavotočivý** – krúžok sa do segmentu zaskrutkuje
+**proti smeru hodinových ručičiek** (pohľad zhora). Golier sa na krúžok
+aj na pás skrutkuje bežným smerom.
 
-1. Vložiť O-krúžok 78×3 do golieru stredu.
-2. Nasunúť stred zhora na spodok.
-3. Cez otvor stredu naskrutkovať `ring_bottom`.
-4. Vložiť O-krúžok 90×3 do golieru vrchu.
-5. Nasunúť vrch na stred a naskrutkovať `ring_middle`.
-6. Vysunúť segmenty a pootočiť o 30° – zamknuté.
+1. Stred nasunúť zhora na spodok.
+2. Na čap krúžku spodok / stred navinúť teflónovú pásku v smere
+   doťahovania (pri ľavotočivom závite opačne ako zvyčajne), krúžok
+   vložiť cez otvor stredu a zaskrutkovať do spodku.
+3. Vrch nasunúť zhora na stred.
+4. Rovnako zaskrutkovať krúžok stred / vrch do stredu.
+5. **Vysunutie:** stred vytiahnuť hore a naskrutkovať na krúžok
+   (ruka-tesno), potom rovnako vrch. Dotiahnutie goliera krúžok
+   dotiahne, nepovolí.
+6. **Zloženie:** vrch odskrutkovať, zasunúť dole a naskrutkovať na pás
+   na spodku stredu; stred odskrutkovať, zasunúť dole a naskrutkovať na
+   pás nad pätkou.
 
-## 🔀 Postup od súborov k prototypu
+## 🔀 Postup od súborov k váze
 
-1. Vytlačiť **testovaciu sadu** a otestovať vodou.
-2. Podľa výsledku upraviť `clr`, prípadne utesniť stenu
-   ([K863003](../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
-3. Vyexportovať STL a vytlačiť všetky diely.
+1. Vytlačiť **prototyp spoja v plnej veľkosti** a otestovať
+   ([D6](../06.D6-Verification-Testing/index.md)).
+2. Podľa výsledku doladiť `tc`, prípadne výstupok (`bead_h`), a znova
+   vyexportovať STL.
+3. Vytlačiť všetky diely vázy.
 4. Zostaviť podľa postupu vyššie.
 
 ## ⚙️ Úprava rozmerov
 
-Rozmery sa menia premennými v `teleskopicka_vaza.scad` (výšky segmentov,
-priemery, `clr`, `motif`, `hearts_count`…). Model sám skontroluje limit
-vnútorného priemeru 10 cm.
+Rozmery sa menia premennými vo `vaza_v5_zavit.scad` (`R1`, `H1`–`H3`,
+`tc`, `pitch`, `bead_h`, `decoration_on`, `hearts_count`, `test_R`…).
+Model sám kontroluje vnútorný priemer, vysunutú výšku, zloženie aj dosah
+goliera k tesniacemu výstupku.
 
+Dekorácia je v súbore predvolene zapnutá (`decoration_on = true`) – pre
+vrch bez srdiečok ju pri exporte treba vypnúť:
+
+```bash
+openscad -o v5_vaza_5_vrch.stl -D 'part="top"' -D 'decoration_on=false' vaza_v5_zavit.scad
+```
+
+Diely: `bottom`, `ring_bottom`, `middle`, `ring_middle`, `top`,
+prototyp `test_lower`, `test_ring`, `test_upper`.
+
+---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

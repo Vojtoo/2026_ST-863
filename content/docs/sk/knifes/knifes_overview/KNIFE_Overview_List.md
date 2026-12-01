@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_LIST"
 
 # Unikátne UUID – generuje skript
-guid: "2a9cb2ca-2d6a-4c1a-b63a-417f69cc0acf"
+guid: "0109a67f-4c53-4028-8b67-4a816f8ccf6e"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -135,13 +135,15 @@ fm_reserved2: ""
 # 🗂 KNIFE Overview – List
 
 <!-- fm-visible: start -->
-> **GUID:** `2a9cb2ca-2d6a-4c1a-b63a-417f69cc0acf`
+> **GUID:** `0109a67f-4c53-4028-8b67-4a816f8ccf6e`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
 [📰 Blog](./KNIFE_Overview_Blog.md) | **[🗂 List](./KNIFE_Overview_List.md)** | [📊 Details](./KNIFE_Overview_Details.md) | [↩️ KNIFES](../index.md)
 
 
+- **K863007** · [K863007 – Teleskopická váza v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok](../K863007-vaza-v5-1-lavotocivy-cap/) · _in-progress_ · -
+- **K863006** · [K863006 – Teleskopická váza v5 – závitové spoje bez gumy](../K863006-vaza-v5-zavitove-spoje/) · _in-progress_ · -
 - **K863005** · [K863005 – Prvý vytlačený prototyp spoja – test tesnosti](../K863005-prvy-prototyp-spoja/) · _in-progress_ · -
 - **K863004** · [K863004 – Teleskopická váza – od nápadu k prototypu spoja](../K863004-vaza-prototyp/) · _in-progress_ · -
 - **K863003** · [K863003 – Vodotesnosť 3D tlače](../K863003-vodotesnost-3d-tlace/) · _in-progress_ · -

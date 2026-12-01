@@ -75,7 +75,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-23 17:00"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -154,18 +154,20 @@ fm_reserved2: ""
 
 **Teleskopická váza z 3D tlače**, ktorá sa dá zmenšiť.
 
-- Tri segmenty sa zasúvajú do seba – **194 mm vysunutá, 85 mm zložená**.
-- Segmenty drží **bajonetový zámok** (pootočenie o 30°), spoje tesnia
-  **O-krúžky**.
+- Tri segmenty sa zasúvajú do seba – **197 mm vysunutá, 85 mm zložená**.
+- Segmenty sa spájajú **závitom** – stačí naskrutkovať, spoj tesní bez
+  gumy ako uzáver PET fľaše. Zložená váza drží na závite pohromade.
 - Výšku si zvolíš podľa toho, čo do nej dávaš.
 - Keď nie sú kvety, poslúži zložená napríklad ako **stojan na ceruzky**
   na pracovnom stole.
 - Model je parametrický – rozmery a dekorácia (reliéf, vlastný motív) sa
   dajú upraviť bez nového návrhu.
 
-Detail návrhu: [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md)
+Detail návrhu: [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md),
+[K863006 – v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) ·
+vývoj od bajonetového zámku: [K863001](../../../../knifes/K863001-projekt/index.md)
 
-![Váza vysunutá, v reze a zložená](../../../../knifes/K863001-projekt/img/07-v3-vysunuta-rez-zlozena.png)
+![Váza v5 – diely, vysunutá, zložená a rezy (v5.1 má vrch bez srdiečok)](../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/01-v5-kompletny-navrh.png)
 
 ## 3. Hodnota
 
@@ -174,7 +176,7 @@ priestor.
 
 - **Šetrí miesto** – zložená váza zaberie menej ako polovicu výšky.
 - **Jeden predmet, viac použití** – váza na kvety aj stojan na ceruzky.
-- **Opraviteľná** – diely aj O-krúžky sa dajú vymeniť, nič sa nelepí.
+- **Opraviteľná** – diely sa dajú rozobrať a vymeniť, žiadna guma na výmenu.
 - **Prispôsobiteľná** – vlastný motív alebo farba na želanie.
 
 ## 4. Biznis model
@@ -201,8 +203,8 @@ Na dotiahnutie produktu potrebujeme **zdroje** na:
    pozri [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
 2. **Kvalitnú 3D tlačiareň** – presnejšia tlač = tesnejšie spoje a menej
    zmätkov.
-3. **Materiál** – filament (PETG), O-krúžky a tesniaci prípravok na
-   prototypy a prvú sériu.
+3. **Materiál** – filament (PETG) a tesniaci prípravok na prototypy
+   a prvú sériu.
 
 ---
 
@@ -217,8 +219,8 @@ Na dotiahnutie produktu potrebujeme **zdroje** na:
 | 5 | Tím             | Inventor, technické zázemie, FIIT STU              | fotka                          | ~0,5 min |
 | 6 | Call to action  | Zdroje: coating, tlačiareň, materiál               | 3 ikonky                       | ~1 min |
 
-**Demo:** testovacia sada spoja alebo vytlačený prototyp – ukázať vysunutie
-a zamknutie bajonetu naživo.
+**Demo:** prototyp spoja v plnej veľkosti – ukázať vysunutie,
+zaskrutkovanie a zloženie naživo.
 
 ## Navigácia
 - [↩️ Späť](../index.md)

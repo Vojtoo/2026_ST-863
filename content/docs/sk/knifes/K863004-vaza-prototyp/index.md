@@ -27,7 +27,7 @@ dao: "knife"
 title: "K863004 – Teleskopická váza – od nápadu k prototypu spoja"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Semestrálny projekt SMVIT – vodotesná teleskopická váza z 3D tlačiarne s bajonetovým zámkom. Štyri iterácie návrhu a testovacia sada na overenie zámku a tesnosti."
+description: "Semestrálny projekt SMVIT – vodotesná teleskopická váza z 3D tlačiarne. Štyri iterácie návrhu s bajonetovým zámkom (prvotné riešenie) a testovacia sada na overenie zámku a tesnosti."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -413,6 +413,10 @@ testu tesnosti, doladiť parametre, vytlačiť celú vázu a natrieť srdiečka.
 
 Výsledky prvého vytlačeného prototypu:
 [K863005 – Prvý vytlačený prototyp spoja](../K863005-prvy-prototyp-spoja/index.md).
+
+**Ďalší vývoj:** na základe prototypu nahradili bajonet a gumené podložky
+závitové spoje bez gumy – návrh v5
+([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)).
 
 <!-- body:start -->
 

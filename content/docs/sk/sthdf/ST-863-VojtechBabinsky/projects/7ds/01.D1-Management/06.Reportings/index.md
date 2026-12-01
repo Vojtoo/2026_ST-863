@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -147,20 +147,23 @@ Stavové správy – najnovšia hore.
   ([K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) – závit tesní,
   stena pri krátkom teste nepresakuje, bajonetový spoj bez tesnenia
   presakuje,
-- 7Ds D1–D7, Project Summary, Pitch, Knowledge Contribution.
-
-### 🔄 Prebieha
-
-- aktualizácia D3, D4, D5 a študentských výstupov z v3 na v4.
+- **návrh v5** ([K863006](../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)) –
+  bajonetový zámok (prvotné riešenie) nahradili závitové spoje bez gumy,
+  STL všetkých dielov a prototypu spoja v plnej veľkosti,
+- **revízia v5.1** ([K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)) – ľavotočivý čap
+  krúžku, aby ho dotiahnutie goliera nepovoľovalo; vrch bez srdiečok,
+- dokumentácia aktualizovaná na v5.1 (7Ds D1–D7, Project Summary, Pitch,
+  Knowledge Contribution).
 
 ### ⚠️ Problémy
 
-- kolíky bajonetu mali defekt z tlače bez podpier – orezané, funkčné,
-- časť dokumentácie stále opisuje v3 s O-krúžkami.
+- kolíky bajonetu na prvom prototype mali defekt z tlače bez podpier –
+  vo v5 odpadli, v5 nemá kolíky,
+- tesnosť výstupku plast na plast zatiaľ nie je overená.
 
 ### ⏭️ Ďalej
 
-- testovacia sada v4 v mierke 1:1 s podložkou a testy T11–T13 –
+- tlač prototypu v5.1 v plnej veľkosti a testy T16–T20 –
   [Next Steps](../../07.D7-LessonLearned/05.NextSteps/index.md).
 
 ---

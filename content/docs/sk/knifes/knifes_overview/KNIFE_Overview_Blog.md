@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_BLOG"
 
 # Unikátne UUID – generuje skript
-guid: "ba7943ff-75ee-4162-b403-75479afcc5d9"
+guid: "030ee19b-153e-4f3e-a6f5-45b24a39a77b"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📰 KNIFE Overview – Blog
 
 <!-- fm-visible: start -->
-> **GUID:** `ba7943ff-75ee-4162-b403-75479afcc5d9`
+> **GUID:** `030ee19b-153e-4f3e-a6f5-45b24a39a77b`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -147,3 +147,5 @@ fm_reserved2: ""
 - **K863003** — 2026-11-23 16:09 — [K863003 – Vodotesnosť 3D tlače](../K863003-vodotesnost-3d-tlace/)
 - **K863004** — 2026-11-23 18:30 — [K863004 – Teleskopická váza – od nápadu k prototypu spoja](../K863004-vaza-prototyp/)
 - **K863005** — 2026-12-01 11:24 — [K863005 – Prvý vytlačený prototyp spoja – test tesnosti](../K863005-prvy-prototyp-spoja/)
+- **K863006** — 2026-12-01 15:37 — [K863006 – Teleskopická váza v5 – závitové spoje bez gumy](../K863006-vaza-v5-zavitove-spoje/)
+- **K863007** — 2026-12-01 16:44 — [K863007 – Teleskopická váza v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok](../K863007-vaza-v5-1-lavotocivy-cap/)

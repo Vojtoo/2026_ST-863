@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:44"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -139,27 +139,28 @@ Návrhy na zlepšenie – zatiaľ neschválené ani neoverené.
 
 ## 🛠️ Návrh
 
-- **Kolíky bez podpier.** Upraviť tvar kolíka tak, aby sa nefunkčná
-  strana dala vytlačiť bez podpier (zošikmenie). Overiť, že úprava
-  neovplyvní zamykanie a poistku.
-- **Zarážka proti odkrúteniu krúžku.** Ak test T13 ukáže, že sa krúžok
-  pri odomykaní povoľuje.
-- **Hrúbka podložky podľa testu.** Po teste 2 mm gumy a 1 mm duše
-  nastaviť `gasket_t` na lepší variant.
+- ✅ **Ľavotočivý čap krúžku** – zrealizované vo v5.1
+  ([K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+- **Označenie ľavotočivého závitu** – na prírubu krúžku pridať reliéfnu
+  šípku smeru zaskrutkovania.
+- **Poistenie krúžku v spodnom diele.** Ak sa krúžok pri odskrutkovaní
+  goliera predsa uvoľňuje (T18), zalepiť čap alebo doplniť zarážku proti
+  otočeniu. Zalepený krúžok už nie je rozoberateľný.
+- **Záloha tesnenia.** Ak výstupok netesní (T17), zvýšiť `bead_h`,
+  alebo vložiť pod prírubu tenkú plochú podložku (princíp v4).
+- **Väčšia rezerva výšok pri zložení.** Vrch má pri zložení rezervu
+  0 mm, stred 1 mm. Pri ďalšej úprave pridať 1–2 mm do `H3` – vysunutá
+  výška zostane do 200 mm.
 
 ## 🖨️ Výroba
 
-- **Testovaciu sadu tlačiť z PETG**, rovnako ako celú vázu – výsledky
-  pre stenu budú prenositeľné.
-- **Exportovať STL všetkých dielov v4.** V repozitári sú zatiaľ len diely
-  testovacej sady (`prototyp-v4/stl/`).
-- **Šablónu podložiek tlačiť v mierke 100 %** a pred rezaním ju
-  premerať.
+- **Najprv len krúžok a horný diel** na skúšku chodu závitu – rýchlejšie
+  ako celý prototyp, ak treba ladiť `tc`.
+- **Prototyp tlačiť z PETG**, rovnako ako celú vázu – výsledky pre stenu
+  budú prenositeľné.
 
 ## 📝 Dokumentácia
 
-- Aktualizovať D3, [D4](../../04.D4-Design/index.md), [D5](../../05.D5-Implementation/index.md)
-  a študentské výstupy z v3 na v4.
 - Výsledky testov zapisovať do [D6](../../06.D6-Verification-Testing/index.md)
   hneď po teste, aj s fotkou.
 - Fotky pred vložením zmenšiť a odstrániť z nich metadáta (GPS) –

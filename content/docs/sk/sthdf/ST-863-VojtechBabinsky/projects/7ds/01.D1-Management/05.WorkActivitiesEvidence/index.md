@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -144,6 +144,8 @@ Záznam práce podľa commitov v repozitári a vytvorených KNIFE.
 | 23. 11. 2026 | prieskum vodotesnosti, prečíslovanie na projekt 863, Project Summary, Pitch, Knowledge Contribution, 7Ds D1–D5 | [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md), STHDF |
 | 23. 11. 2026 | návrh v4, testovacia sada, šablóna podložiek | [K863004](../../../../../../knifes/K863004-vaza-prototyp/index.md), `prototyp-v4/` |
 | 1. 12. 2026 | zápis prvého vytlačeného prototypu a testu tesnosti; D1, D6, D7 | [K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md), 7Ds |
+| 1. 12. 2026 | návrh v5 – závitové spoje bez gumy, STL vázy a prototypu v plnej veľkosti; aktualizácia dokumentácie na v5 | [K863006](../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), `prototyp-v5/` |
+| 1. 12. 2026 | revízia v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok, upravený prototyp; aktualizácia dokumentácie na v5.1 | [K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md), `prototyp-v5.1/` |
 
 Časový odhad práce (hodiny týždenne) je v
 [Resources](../../03.D3-Analysis/01.Resources/index.md).

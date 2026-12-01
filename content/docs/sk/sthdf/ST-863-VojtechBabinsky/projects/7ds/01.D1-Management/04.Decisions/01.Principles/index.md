@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -137,20 +137,28 @@ fm_reserved2: ""
 
 Zásady, z ktorých vychádzajú rozhodnutia v návrhu.
 
-1. **Tesnosť len po zamknutí.** Pri vysúvaní sa golier posúva s vôľou,
-   tesnosť vznikne až stlačením podložky pri zamknutí.
-2. **Tesniť tam, kde netreba presnosť.** Plochá podložka stlačená zhora
-   znesie chybu rezu 1–2 mm, O-krúžok v drážke nie.
-3. **Rozoberateľnosť a opraviteľnosť.** Nič sa nelepí – tesnenie
-   aj diely sa dajú vymeniť, váza sa dá umyť.
-4. **Najprv lacný test, potom drahý výrobok.** Model → kolízny test →
-   zmenšený prototyp → testovacia sada → celá váza.
-5. **Navrhovať pre tlač.** Funkčná plocha nesmie byť previs, orientácia
-   dielu sa rieši už pri návrhu.
-6. **Všetko ako parameter.** Rozmery sú od seba odvodené, zmena jedného
+1. **Tesnosť až po dotiahnutí.** Pri vysúvaní sa segment posúva voľne,
+   tesnosť vznikne až dotiahnutím spoja (v4 zamknutím bajonetu, v5
+   dotiahnutím závitu).
+2. **Tesniť úzkou čiarou alebo pružným dielom, nie presnosťou plôch.**
+   Plochá podložka (v4) znesie chybu rezu, tesniaci výstupok (v5)
+   sústredí silu na úzku čiaru.
+3. **Čo najmenej dielov.** Každý diel navyše (O-krúžok, podložka) treba
+   kúpiť, vyrezať a nestratiť – v5 nemá gumu.
+4. **Rozoberateľnosť a opraviteľnosť.** Diely sa dajú rozobrať,
+   vymeniť a váza umyť.
+5. **Najprv lacný test, potom drahý výrobok.** Model → kolízny test →
+   prototyp spoja → celá váza.
+6. **Navrhovať pre tlač.** Bez podpier, funkčná plocha nesmie byť previs,
+   orientácia dielu sa rieši už pri návrhu.
+7. **Všetko ako parameter.** Rozmery sú od seba odvodené, zmena jedného
    čísla prepočíta zvyšok.
-7. **Dokumentácia je produkt.** Cieľom nie je jeden kus vázy, ale návod,
+8. **Rozhodovať podľa testov.** v5 vznikla priamo z výsledku prvého
+   prototypu.
+9. **Dokumentácia je produkt.** Cieľom nie je jeden kus vázy, ale návod,
    podľa ktorého ju vyrobí ktokoľvek.
+10. **Sledovať smer momentov.** Pri dvoch závitoch v sérii musí
+    dotiahnutie jedného dotiahnuť aj druhý (ľavotočivý čap, v5.1).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

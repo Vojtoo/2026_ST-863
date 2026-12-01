@@ -25,7 +25,7 @@ dao: "knife"
 title: "K863001 – Teleskopická váza"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Semestrálny projekt SMVIT – vodotesná teleskopická váza z 3D tlačiarne s bajonetovým zámkom a O-krúžkami, od nápadu cez iterácie návrhu po testovaciu sadu."
+description: "Semestrálny projekt SMVIT – vodotesná teleskopická váza z 3D tlačiarne, od nápadu cez iterácie návrhu po testovaciu sadu. Prvotné riešenie spoja: bajonetový zámok a O-krúžky (v1–v3)."
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
@@ -67,7 +67,7 @@ locale: "sk"
 created: "2026-10-20 17:30"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 17:30"
+modified: "2026-12-01 16:49"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -378,6 +378,9 @@ kĺže O-krúžok. Tam funguje iba iná farba filamentu.
 | v2      | krúžok zarovno, závit vo vnútri steny                            | vzhľad, úplné zloženie vázy                                    |
 | v2.1    | výšky 72 / 72 / 80 mm                                            | limit 200 mm                                                   |
 | v3      | obrátená architektúra, vonkajšie tesnenie, O-krúžky 3 mm, reliéf | požiadavka max. 10 cm vnútri, najväčší segment hore, dekorácia |
+| v4      | ploché gumené podložky stlačené bajonetom ([K863004](../K863004-vaza-prototyp/index.md)) | tesnosť treba len po zamknutí |
+| v5      | závitové spoje namiesto bajonetu, tesnenie plast na plast ([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)) | prvý prototyp: závit tesnil, bajonet bez tesnenia nie ([K863005](../K863005-prvy-prototyp-spoja/index.md)) |
+| v5.1    | ľavotočivý čap krúžku, vrch bez srdiečok ([K863007](../K863007-vaza-v5-1-lavotocivy-cap/index.md)) | dotiahnutie goliera nepovoľuje krúžok |
 
 ## 💡 Tipy a poznámky
 
@@ -407,6 +410,13 @@ dvoch čísel bez nového návrhu.
 
 Ďalšie kroky: tlač a test testovacej sady, doladenie vôle a tlač celej
 vázy. Dekorácia je už v modeli ako reliéf srdiečok na vrchu (v3).
+
+**Ďalší vývoj:** bajonetový zámok a O-krúžky z tohto zápisu sú prvotné
+riešenie spoja. Pokračovanie: návrh v4 s plochými podložkami
+([K863004](../K863004-vaza-prototyp/index.md)), prvý vytlačený prototyp
+([K863005](../K863005-prvy-prototyp-spoja/index.md)) a návrh v5 so
+závitovými spojmi bez gumy ([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)) s revíziou
+v5.1 ([K863007](../K863007-vaza-v5-1-lavotocivy-cap/index.md)).
 
 <!-- body:start -->
 
