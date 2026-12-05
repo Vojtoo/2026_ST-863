@@ -305,6 +305,9 @@ tesnenie aj spôsob skladania zostali rovnaké.
 výstupku, chod závitov a držanie krúžku (T16–T20), doladiť `tc`
 a vytlačiť celú vázu.
 
+**Ďalší vývoj:** výsledky druhého vytlačeného prototypu (v5.1) a návrh
+golierika na pätke – [K863008](../K863008-druhy-prototyp-v5-1/index.md).
+
 <!-- body:start -->
 
 <!-- nav:knifes -->
