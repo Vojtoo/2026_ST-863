@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "02.D2 Motivation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "D2 – Motivation: problém, riešenie a prečo dokumentácia ako launchpad."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

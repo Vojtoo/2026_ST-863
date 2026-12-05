@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-12-05 10:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 10:50"
+modified: "2026-12-05 15:56"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -318,49 +318,23 @@ ml), nie celý obsah vázy (≈ 1 l). Vodu z misky treba občas vyliať alebo
 vysušiť utierkou. Steny golierika a dno misky tiež môžu presakovať –
 natrieť ich rovnako ako vázu.
 
-#### Úprava modelu (návrh)
+#### Úprava modelu – v5.2
 
-Do `vaza_v5_zavit.scad` stačí pridať parametre a jeden modul:
-
-```scad
-/* [Golierik na pätke – zachytenie presaku] */
-rim_on  = true;
-rim_h   = 8;     // výška golierika nad pätkou
-rim_w   = 3;     // hrúbka steny golierika
-rim_gap = 4;     // min. medzera k najširšiemu segmentu
-
-// golierik: vonkajší polomer r_out, spodok v z0, r_seg = najširší segment nad pätkou
-module foot_rim(r_out, z0, r_seg) if (rim_on) {
-    assert(r_out - rim_w >= r_seg + rim_gap - 0.01, "Golierik zasahuje do segmentu v zlozenej polohe");
-    translate([0, 0, z0]) ring_shape(r_out, r_out - rim_w, rim_h);
-}
-```
-
-Volanie v module `bottom()` za `spigot_band(...)`:
-
-```scad
-foot_rim(foot_r - 1.5, foot_h, R3);   // Ø 113 / 107 mm, vrch Ø 97,6 mm
-```
-
-Pri prototype je spodná doska `test_lower` (Ø 88,8 mm) na golierik
-príliš úzka. Na test golierika ju treba rozšíriť na Ø 98,8 mm:
-
-```scad
-test_base_r = rim_on ? Rup(test_R) + rim_gap + rim_w : Rup(test_R) + 2;
-// v test_lower(): cylinder(r = test_base_r, h = test_base_h);
-// a za spigot_band(...): foot_rim(test_base_r, test_base_h, Rup(test_R));
-```
-
-STL s golierikom zatiaľ nie sú vyexportované.
+Golierik je zapracovaný do modelu ako revízia **v5.2**
+([K863009](../K863009-vaza-v5-2-golierik/index.md)): parametre `rim_on`,
+`rim_h`, `rim_w`, `rim_gap` a modul `foot_rim()` v
+`content/docs/assets/project/prototyp-v5.2/vaza_v5_zavit.scad`. Mení sa
+len spodok vázy a spodný diel prototypu – doska prototypu sa rozšíri na
+Ø 98,8 mm, aby sa doň zmestil horný diel.
 
 ### 7. Čo ďalej overiť
 
 | Otázka | Ako |
 |---|---|
-| Utesní náter stenu? | natreté diely s vodou cez noc na papierovej utierke (T12) |
-| Pomôže náter aj v spojoch? | natretý prototyp, spoj naskrutkovaný ruka-tesno (T17) |
+| Utesní náter stenu? | natreté diely s vodou cez noc na papierovej utierke (T21) |
+| Pomôže náter aj v spojoch? | natretý prototyp, spoj naskrutkovaný ruka-tesno (T22) |
 | Zostane krúžok dotiahnutý primerane? | golier doťahovať len ruka-tesno, opakovane (T18, T20) |
-| Zachytí golierik všetku vodu? | váza s vodou na papierovej utierke – mimo golierika sucho |
+| Zachytí golierik všetku vodu? | prototyp v5.2 s vodou na papierovej utierke – mimo golierika sucho (T23) |
 
 ## 💡 Tipy a poznámky
 
@@ -389,8 +363,11 @@ Ako riešenie sa preto javí už len **náter** a ako čiastočná mitigácia
 **golierik na pätke**, ktorý zachytí vodu, ktorá aj tak pretečie.
 
 **Ďalšie kroky:** doplniť fotografie prototypu, natrieť diely a test
-zopakovať, doplniť golierik do modelu a vyexportovať STL, zapísať
-výsledky do D6 – Verification & Testing.
+zopakovať, vytlačiť spodný diel prototypu v5.2 s golierikom (STL už
+sú v `prototyp-v5.2/stl/`).
+
+**Ďalší vývoj:** golierik zapracovaný do modelu ako revízia v5.2 –
+[K863009](../K863009-vaza-v5-2-golierik/index.md).
 
 <!-- body:start -->
 

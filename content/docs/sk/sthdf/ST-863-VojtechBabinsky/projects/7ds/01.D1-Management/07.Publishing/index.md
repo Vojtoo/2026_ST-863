@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "07.Publishing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Postup publikovania dokumentácie z repozitára do Docusaurusu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

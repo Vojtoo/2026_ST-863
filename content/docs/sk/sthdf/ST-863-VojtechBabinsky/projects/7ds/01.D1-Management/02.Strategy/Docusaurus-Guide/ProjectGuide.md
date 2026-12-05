@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "ProjectGuide"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Postup projektu od nápadu cez návrh, prototyp a test po KNIFE a publikovanie."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -139,8 +139,8 @@ Od nápadu po publikovanie – postup, ktorý projekt používa.
 
 1. **Požiadavka alebo nápad** → zapísať do
    [Goals & Expectations](../../01.Goals-Expectation/index.md).
-2. **Návrh** v `teleskopicka_vaza.scad` – rozmery ako parametre, limity
-   ako `assert`.
+2. **Návrh** vo `vaza_v5_zavit.scad` (od v5; v1–v4 `teleskopicka_vaza.scad`)
+   – rozmery ako parametre, limity ako `assert`.
 3. **Kontrola** – výpočet vôlí, kolízny test geometrie.
 4. **Prototyp a test** – najprv lacný (zmenšený, testovacia sada), potom
    1:1. Výsledok do [D6](../../../06.D6-Verification-Testing/index.md).

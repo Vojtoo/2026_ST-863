@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "07.TroubleShooting"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Problém → príčina → riešenie pre návrh v5–v5.2, bajonet a dokumentáciu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,17 +135,20 @@ fm_reserved2: ""
 
 # Troubleshooting
 
-## 🔩 Návrh v5 a v5.1
+## 🔩 Návrh v5, v5.1 a v5.2
 
 | Problém | Príčina | Riešenie |
 | ------- | ------- | -------- |
 | Golier sa nedá naskrutkovať alebo drhne | vôľa `tc` je na tlačiareň malá, nerovnosti tlače | zväčšiť `tc` a diel vytlačiť znova |
-| Spoj tečie spod goliera | golier nie je dotiahnutý, poškodený hrot výstupku | dotiahnuť rukou na doraz; skontrolovať výstupok, prípadne zvýšiť `bead_h` |
+| Spoj tečie spod goliera | výstupok plast na plast netesní (prototyp v5.1), golier nie je dotiahnutý, poškodený hrot výstupku | natrieť impregnáciou; dotiahnuť ruka-tesno; skontrolovať výstupok, prípadne zvýšiť `bead_h`; vodu zachytí golierik (v5.2) |
 | Krúžok sa povolí pri doťahovaní goliera (v5) | krúžok sa doťahuje zhora, golier zdola – pri dvoch pravotočivých závitoch ho dotiahnutie goliera otáča v smere povoľovania | ľavotočivý čap krúžku (v5.1) |
 | Krúžok sa vytočí pri odskrutkovaní goliera (v5.1) | ľavotočivý čap sa pri odskrutkovaní goliera otáča v smere povoľovania | krúžok dotiahnuť na doraz, teflónová páska; v núdzi lepidlo |
 | Krúžok sa nedá zaskrutkovať do segmentu (v5.1) | čap je ľavotočivý | otáčať proti smeru hodinových ručičiek (pohľad zhora) |
+| Ľavotočivý čap sa zakrútil až príliš (prototyp v5.1) | každé dotiahnutie goliera doťahuje aj čap | golier doťahovať len ruka-tesno |
+| Na stole je voda | presak spojom alebo stenou | golierik na pätke (v5.2) – vodu z misky vyliať; diely natrieť |
 | Zložená váza sa hýbe | golier nie je naskrutkovaný na páse | naskrutkovať 1–2 otáčky |
-| Presakuje stena | póry medzi vrstvami a perimetrami | viac perimetrov, vyšší flow a teplota; impregnácia dichtol AM Hydro ([K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) |
+| Presakuje stena | póry medzi vrstvami a perimetrami (prototyp v5.1) | impregnácia dichtol AM Hydro – nutná; viac perimetrov, vyšší flow a teplota ([K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) |
+| OpenSCAD hlási „Golierik zasahuje do segmentu v zlozenej polohe“ | golierik je bližšie k najširšiemu segmentu ako `rim_gap` | zmenšiť `rim_w` alebo `rim_gap`, prípadne zväčšiť `foot_r` |
 | OpenSCAD hlási „Golier nedosiahne tesnenie“ | výstupok je mimo dosahu goliera | upraviť `fl_z`, `bead_h` alebo `collar_T` |
 | OpenSCAD hlási „Stred/Vrch prilis nizky na zlozenie“ | výšky segmentov nestačia na zloženie | zväčšiť `H2` alebo `H3` |
 | OpenSCAD hlási „Vysunuta vyska > 200 mm“ | súčet výšok segmentov je nad limitom | zmenšiť `H1`–`H3` |

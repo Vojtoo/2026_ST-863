@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.StakeholderAnalysis"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Stakeholderi projektu teleskopickej vázy a čo od projektu potrebujú."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

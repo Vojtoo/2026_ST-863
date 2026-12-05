@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "Guide Intro"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Kde je obsah dokumentácie, čo sa upravuje a ako zobraziť zmeny lokálne."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

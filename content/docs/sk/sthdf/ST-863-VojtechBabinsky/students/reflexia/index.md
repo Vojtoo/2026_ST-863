@@ -23,10 +23,10 @@ guid: "1526de49-b6cf-47c6-82cf-e19ebebf7d59"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "reflexia"
+title: "Reflexia – Teleskopická váza"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Reflexia predmetu – čo bolo ľahké a ťažké, nové poznatky z prototypovania a vodotesnosti, odporúčania na zlepšenie predmetu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,13 +135,56 @@ fm_reserved2: ""
 
 # 🪞 Reflexia a spätná väzba
 
-1. Čo bolo pre teba v tomto predmete/úlohe najľahšie?
-2. Čo bolo najťažšie a prečo?
-3. Čo nové si sa naučil?
-4. Ako by si postupoval inak, keby si mal začať odznova?
-5. Ako to súvisí s tvojím projektom alebo budúcou praxou?
-6. Akú jednu vetu by si chcel, aby si z tohto zapamätali tvoji spolužiaci?
-7. Čo by si odporučil na zlepšenie predmetu?
+## 1. Čo bolo v predmete najľahšie?
+
+Práca s gitom – git je súčasťou každodennej práce, používaný aj
+v zamestnaní.
+
+## 2. Čo bolo najťažšie a prečo?
+
+- **Vodotesnosť** – určite. Stena prvého prototypu pri krátkom teste
+  vodu udržala, stena druhého už presakovala
+  ([K863005](../../../../knifes/K863005-prvy-prototyp-spoja/index.md),
+  [K863008](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)).
+- **Time management** – popri predmete prebieha aj písanie diplomovej
+  práce.
+
+## 3. Čo nové priniesol predmet?
+
+- **Priebežné písanie dokumentácie sa oplatí.**
+- **Celá skúsenosť s prototypovaním bola cenná.**
+- **Vodotesnosť je veľmi náročná.**
+- **3D tlač zvládne aj detaily**, ako sú závity, na vysokej úrovni.
+- **Tlač prototypu je praktická a reálna vec** – až ona ukáže skutočné
+  vlastnosti dielu.
+- **Bajonetový spoj nie je pre 3D tlač vhodný**, ak treba veľmi tesné
+  spojenie.
+
+## 4. Čo by bolo inak pri štarte odznova?
+
+- **Prototypy tlačiť skôr.**
+- **Zvážiť iný materiál.**
+
+## 5. Súvislosť s projektom a budúcou praxou
+
+Najväčší prínos do praxe: **prototypovanie a dokumentácia jednotlivých
+testov**.
+
+## 6. Jedna veta pre spolužiakov
+
+> **Práca s tekutinami je náročná.**
+
+## 7. Odporúčania na zlepšenie predmetu
+
+- **Lepšia organizácia** – na cvičeniach vznikali zmätky.
+- **Každé cvičenie s explicitným zameraním v rámci 7Ds**, napríklad:
+  „Dnes si každý urobí pitch presentation, nabudúce budeme robiť …“.
+  Aby bolo jasné, kde sa kurz práve nachádza, a informácie sa
+  nezlievali.
+- **Menej šablón, s možnosťou výberu** – projekt dostane naraz tri
+  šablóny metodík: 7Ds, SDLC a Q12. Projekt teleskopickej vázy je vedený
+  len cez 7Ds, SDLC a Q12 zostali nevyplnené. Lepšie by bolo dať na
+  výber.
 
 ## Navigácia
 - [↩️ Späť](../index.md)

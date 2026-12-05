@@ -23,10 +23,10 @@ guid: "4f4b409c-715f-4be8-a083-b6da0525e9d1"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "project outcomes"
+title: "Project Outcomes – Teleskopická váza"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Výsledky projektu teleskopickej vázy – stav k decembru 2026, výstupy podľa V-modelu, dodaná dokumentácia, súbory a prototypy, porovnanie plánu so skutočnosťou."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -133,29 +133,88 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-863-VojtechBabinsky -->
 
-# 📦 Project Outcomes
+# 📦 Project Outcomes – Teleskopická váza
 
 ## 🔖 Stav projektu
-- Stručný update (čo funguje, čo nie)
+
+Stav k 5. 12. 2026 – aktuálny návrh **v5.2**.
+
+| Oblasť | Stav |
+|---|---|
+| Teleskopická konštrukcia – 3 segmenty, 197 / 85 mm | ✅ návrh hotový, overený v modeli |
+| Závitové spoje, ľavotočivý čap krúžku | ✅ prototyp v5.1: tlač kvalitná, závity po zakrútení veľmi pevné |
+| Tlač bez podpier | ✅ návrh (model) |
+| Tesnosť spojov | ❌ prototyp v5.1 vodu neudržal → náter, ⏳ test T22 |
+| Tesnosť steny | ❌ stena prototypu v5.1 presakovala → náter, ⏳ test T21 |
+| Ochrana stola | ✅ návrh v5.2: golierik na pätke, ⏳ test T23 |
+| Súbory na tlač | ✅ model a STL v5.2 (spodok, spodný diel prototypu), ostatné STL z v5.1 |
+| Celá váza | ⏳ tlač a náter po úspešnom teste prototypu (T14) |
+
+**Čo funguje:** konštrukcia, rozmery, závity, parametrický model s kontrolami a dokumentácia.
+
+**Čo nefunguje:** vodotesnosť. Tesnenie plast na plast ani FDM stena
+samy vodu neudržia – ako riešenie sa javí náter (zatiaľ nevyskúšaný),
+vodu, ktorá aj tak pretečie, zachytí golierik na pätke.
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
-1. Business požiadavky
-2. Top Level Architecture
-3. Solution Architecture
-4. Analysis
-5. Design
-6. Implementation
-7. Verification & Testing
-8. Operation
+
+| # | Fáza | Výstup | Kde |
+|---|---|---|---|
+| 1 | Business požiadavky | problém (váza zaberá miesto), cieľ (dokumentácia ako launchpad), stakeholderi, biznis model | [Goals & Expectations](../../projects/7ds/01.D1-Management/01.Goals-Expectation/index.md), [D2 – Motivation](../../projects/7ds/02.D2-Motivation/index.md), [Pitch](../pitch-presentation/index.md) |
+| 2 | Top Level Architecture | 3 segmenty a 2 krúžky, najširší segment hore, vysunutá / zložená poloha | [D4 – Design](../../projects/7ds/04.D4-Design/index.md) |
+| 3 | Solution Architecture | krúžok s ľavotočivým čapom, golier so závitom, tesniaci výstupok, závitový pás, golierik na pätke | [D4 – Design](../../projects/7ds/04.D4-Design/index.md), [K863009](../../../../knifes/K863009-vaza-v5-2-golierik/index.md) |
+| 4 | Analysis | vodotesnosť 3D tlače, materiál, smer závitov, výsledky prototypov | [D3 – Analysis](../../projects/7ds/03.D3-Analysis/index.md), [K863003](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |
+| 5 | Design | iterácie v1 → v5.2, 24 zdokumentovaných rozhodnutí | [K863001](../../../../knifes/K863001-projekt/index.md), [K863004](../../../../knifes/K863004-vaza-prototyp/index.md), [K863006](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), [K863007](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md), [Decisions](../../projects/7ds/01.D1-Management/04.Decisions/index.md) |
+| 6 | Implementation | parametrický model, STL, kusovník, nastavenia tlače, montáž | [D5 – Implementation](../../projects/7ds/05.D5-Implementation/index.md) |
+| 7 | Verification & Testing | testy T01–T24, dva vytlačené prototypy | [D6 – Verification & Testing](../../projects/7ds/06.D6-Verification-Testing/index.md), [K863005](../../../../knifes/K863005-prvy-prototyp-spoja/index.md), [K863008](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) |
+| 8 | Operation | montáž, náter, skladanie, riešenie problémov, poučenia | [How To](../../projects/7ds/07.D7-LessonLearned/06.HowTo/index.md), [Troubleshooting](../../projects/7ds/07.D7-LessonLearned/07.TroubleShooting/index.md), [D7 – Lessons Learned](../../projects/7ds/07.D7-LessonLearned/index.md) |
 
 ## 🏆 Finálny produkt
-- Čo tím reálne dodal
-- Ako to vyzerá (screenshoty, demo, repo link)
+
+Hlavným výstupom je **dokumentácia**, podľa ktorej sa dá vázu
+vytlačiť, zložiť, otestovať a vyrábať.
+
+- **Repozitár:** [github.com/Vojtoo/2026_ST-54](https://github.com/Vojtoo/2026_ST-54)
+- **Dokumentácia:** 7Ds D1–D7, 8 KNIFE o váze (K863001, K863003–K863009)
+  a [Knowledge Contribution](../knowledge-contribution/index.md) –
+  poznatky použiteľné aj mimo vázy.
+- **Súbory na tlač:** parametrický model `vaza_v5_zavit.scad` (v5.2)
+  a STL všetkých dielov vázy aj prototypu spoja
+  (`content/docs/assets/project/prototyp-v5.2/` a `prototyp-v5.1/`).
+- **Kusovník, nastavenia tlače, montáž a náter:**
+  [D5 – Implementation](../../projects/7ds/05.D5-Implementation/index.md).
+- **Dva vytlačené prototypy spoja** – zmenšený (bajonet) a v plnej
+  veľkosti (v5.1).
+
+![Prvý prototyp – spodný diel so zaskrutkovaným krúžkom a horný diel s golierom](../../../../knifes/K863005-prvy-prototyp-spoja/img/01-prototyp-diely.jpg)
+
+![Nákres druhého prototypu (v5.1) – ľavotočivý čap, rez spojom a výsledok testu](../../../../knifes/K863008-druhy-prototyp-v5-1/img/01-prototyp-v5-1-nakres.png)
+
+![Golierik na pätke (v5.2) – zachytenie vody, ktorá pretečie](../../../../knifes/K863008-druhy-prototyp-v5-1/img/02-golierik-na-patke.png)
+
+> 📷 Fotografie druhého prototypu a hotovej vázy budú doplnené.
+
+<!-- TODO: doplniť fotky druhého prototypu (K863008/img) a hotovej vázy -->
 
 ## 🧭 Porovnanie s Project Summary
-- Čo sme plánovali vs. čo sme naozaj dodali
 
----
+| Plán ([Project Summary](../project-summary/index.md)) | Skutočnosť |
+|---|---|
+| dokumentácia ako launchpad na prototyp a výrobu | ✅ 7Ds D1–D7, 8 KNIFE o váze, Knowledge Contribution |
+| všetky súbory na tlač (STL, `.scad`) | ✅ model v5.2 a STL všetkých dielov |
+| kusovník, postup tlače a montáže | ✅ [D5](../../projects/7ds/05.D5-Implementation/index.md) |
+| postup testovania tesnosti | ✅ [D6](../../projects/7ds/06.D6-Verification-Testing/index.md) – postup po častiach, testy T01–T24 |
+| zmapované riziká a možnosti utesnenia | ✅ [Risks](../../projects/7ds/01.D1-Management/04.Decisions/04.Risks/index.md) – tri riziká sa naplnili |
+| vodotesná váza | ❌ zatiaľ nie – náter a golierik čakajú na test |
+| teleskopická váza, výška ≤ 20 cm, vnútorný Ø ≤ 10 cm | ✅ 197 mm, 92,8 mm |
+| spojenie segmentov (pôvodne bajonet s O-krúžkami) | ✅ závitové spoje bez gumy – bajonet sa na prototype neosvedčil |
+| dekorácia | ➖ od v5.1 bez srdiečok, v modeli voliteľná |
+| vytlačiť a zložiť prototyp podľa dokumentácie bez otázok na autora | ⏳ kontrola niekým, kto vázu nevidel |
+| prezentácia | ✅ [Pitch](../pitch-presentation/index.md) a [Final Presentation](../final-presentation/index.md) – markdown slajdy; prednesenie v januári |
+
+**Najväčší rozdiel oproti plánu:** vodotesnosť. Plán počítal s tým, že
+spoj utesní tesniaci výstupok a stena z PETG bude tesná. Druhý prototyp
+ukázal opak – projekt preto pridal náter a golierik na pätke (v5.2).
 
 ## Navigácia
 - [↩️ Späť](../index.md)

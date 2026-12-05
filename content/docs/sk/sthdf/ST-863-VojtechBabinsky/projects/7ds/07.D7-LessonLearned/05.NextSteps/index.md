@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "05.NextSteps"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Ďalšie kroky projektu a ich stav."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 15:56"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -141,13 +141,18 @@ fm_reserved2: ""
 | 2 | Revízia v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok | [K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | ✅ |
 | 3 | STL všetkých dielov v5.1 a prototypu | `prototyp-v5.1/stl/` | ✅ |
 | 4 | Aktualizovať D3, D4, D5 a študentské výstupy na v5.1 | dokumentácia | ✅ |
-| 5 | Vytlačiť prototyp spoja v5.1 v plnej veľkosti (bez podpier) | 3 diely | ⏳ |
-| 6 | Testy T16–T20 a T12 | výsledky v [D6](../../06.D6-Verification-Testing/index.md) | ⏳ |
+| 5 | Vytlačiť prototyp spoja v5.1 v plnej veľkosti (bez podpier) | 3 diely, [K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) | ✅ |
+| 6 | Testy T12, T17, T18 | spoje aj stena presakovali, čap sa zakrútil až príliš | ✅ |
+| 6.1 | Golierik na pätke v modeli (v5.2) | `prototyp-v5.2/vaza_v5_zavit.scad`, [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md) | ✅ |
+| 6.2 | Fotky prototypu v5.1 do K863008 | `img/` | ⏳ |
+| 6.3 | Export STL v5.2 – spodok a spodný diel prototypu | `prototyp-v5.2/stl/` | ✅ |
+| 6.4 | Náter (dichtol AM Hydro), tlač spodného dielu prototypu v5.2 | natretý prototyp | ⏳ |
+| 6.5 | Testy T21–T24, T16, T19, T20 | výsledky v [D6](../../06.D6-Verification-Testing/index.md) | ⏳ |
 | 7 | Podľa testu doladiť `tc`, prípadne `bead_h` | upravený `vaza_v5_zavit.scad` | ⏳ |
-| 8 | Vytlačiť celú vázu v5.1 | hotová váza, test T14 | ⏳ |
+| 8 | Vytlačiť a natrieť celú vázu v5.2 | hotová váza, test T14 | ⏳ |
 | 9 | Prejsť dokumentáciu očami niekoho, kto vázu nevidel | spätná väzba | ⏳ |
-| 10 | Project Outcomes, Final Presentation, Reflexia | študentské výstupy | ⏳ |
-| 11 | Prezentácia | do januára | ⏳ |
+| 10 | Project Outcomes, Final Presentation (slajdy), Reflexia | študentské výstupy | ✅ – fotky prototypu v5.1 doplniť (6.2) |
+| 11 | Prezentácia – prednesenie | slajdy hotové, prednesenie do januára | ⏳ |
 
 Plán v čase: [Plans & Roadmaps](../../01.D1-Management/03.Plans-Roadmaps/index.md)
 

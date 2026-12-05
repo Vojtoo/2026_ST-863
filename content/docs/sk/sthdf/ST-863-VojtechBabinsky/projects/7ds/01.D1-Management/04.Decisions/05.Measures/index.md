@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "05.Measures"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Merateľné kritériá produktu a dokumentácie a ich aktuálny stav (v5.2)."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 15:56"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -136,7 +136,8 @@ fm_reserved2: ""
 # Measures
 
 Merateľné kritériá, podľa ktorých sa posudzuje, či návrh a dokumentácia
-spĺňajú cieľ. Hodnoty sú pre aktuálny návrh **v5.1**.
+spĺňajú cieľ. Hodnoty sú pre aktuálny návrh **v5.2** (v5.1 + golierik),
+výsledky z druhého prototypu (v5.1).
 
 ## 📏 Produkt
 
@@ -147,10 +148,11 @@ spĺňajú cieľ. Hodnoty sú pre aktuálny návrh **v5.1**.
 | Výška zložená | menej ako polovica vysunutej | 85 mm (43 %) | ✅ |
 | Dekorácia | v5.1 bez srdiečok (v4–v5: 9) | vrch bez srdiečok | ➖ |
 | Tlač bez podpier | áno | áno (model) | ✅ návrh |
-| Krúžok pri doťahovaní goliera | dotiahnutie goliera krúžok doťahuje | ľavotočivý čap (model) | ✅ návrh |
+| Krúžok pri doťahovaní goliera | dotiahnutie goliera krúžok doťahuje | prototyp v5.1: nepovolil sa, ale zakrútil sa až príliš | ⚠️ T18 |
 | Tesnosť závitu krúžok ↔ spodný diel | suchá utierka | prvý prototyp: bez presaku (krátkodobo) | ✅ |
-| Tesnosť spoja s výstupkom | suchá utierka po teste cez noc | – | ⏳ T17 |
-| Tesnosť steny | suchá utierka po teste cez noc | prvý prototyp: bez presaku (krátkodobo) | ⏳ T12 |
+| Tesnosť spoja s výstupkom | suchá utierka po teste cez noc | prototyp v5.1: vodu neudržal | ❌ T17 → náter, ⏳ T22 |
+| Tesnosť steny | suchá utierka po teste cez noc | prvý prototyp: bez presaku (krátkodobo); prototyp v5.1: presakovala | ❌ T12 → náter, ⏳ T21 |
+| Voda mimo golierika | žiadna | – | ⏳ T23 |
 | Skladanie | rukou, bez náradia, 2–3 otáčky | – | ⏳ T16 |
 | Zložená poloha | váza nie je rozheganá | – | ⏳ T19 |
 
@@ -159,7 +161,7 @@ spĺňajú cieľ. Hodnoty sú pre aktuálny návrh **v5.1**.
 | Kritérium ([Goals](../../01.Goals-Expectation/index.md)) | Stav |
 | --------- | ---- |
 | Podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez otázok na autora | ⏳ overí kontrola niekým, kto vázu nevidel |
-| Všetky súbory na tlač a kompletný kusovník | ✅ v5.1: STL všetkých dielov aj prototypu, kusovník v [D5](../../../05.D5-Implementation/index.md) |
+| Všetky súbory na tlač a kompletný kusovník | ✅ v5.2: model a STL spodku a spodného dielu prototypu v `prototyp-v5.2/`, ostatné STL z v5.1; kusovník v [D5](../../../05.D5-Implementation/index.md) |
 | Postup testovania tesnosti a spoja | ✅ [D6](../../../06.D6-Verification-Testing/index.md) |
 | Riziká a možnosti utesnenia | ✅ [Risks](../04.Risks/index.md), [K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |
 

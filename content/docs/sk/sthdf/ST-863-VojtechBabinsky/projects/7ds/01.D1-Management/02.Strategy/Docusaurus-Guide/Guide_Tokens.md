@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "Guide Tokens"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Polia front matter, ktoré dopĺňa človek, a ich odporúčané hodnoty."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

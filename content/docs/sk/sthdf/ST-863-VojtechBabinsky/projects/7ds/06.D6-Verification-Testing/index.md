@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "06.D6 Verification Testing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "D6 – Verification & Testing: testovacie prípady T01–T24, postup testu tesnosti a výsledky dvoch prototypov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -143,7 +143,7 @@ výtlačku hodiny tlače a materiál.
 | ------ | ---------- | --------------- |
 | 1. Kontroly v modeli | limity rozmerov a vzťahy medzi parametrami (`assert` v OpenSCAD) | `vaza_v5_zavit.scad` |
 | 2. Výpočet a kolízny test geometrie | vôle, prienik dielov, tlačiteľnosť | [K863004](../../../../../knifes/K863004-vaza-prototyp/index.md) – kapitola 8 |
-| 3. Fyzický prototyp | tesnosť, chod spoja, zloženie | [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md), [K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), [K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) |
+| 3. Fyzický prototyp | tesnosť, chod spoja, zloženie | [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md) (prvý), [K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) (druhý, v5.1) |
 
 ## ✅ Testovacie prípady
 
@@ -173,12 +173,24 @@ tesnenia nie.
 | -- | ------------- | ------ | ------------------ | -------- |
 | T15 | Limity v5 a v5.1 – vnútorný Ø, výška, zloženie, dosah goliera k výstupku | `assert` v modeli | model sa vygeneruje bez chyby | ✅ 92,8 mm, 197 mm |
 | T16 | Golier sa dá naskrutkovať na krúžok rukou (vôľa `tc` 0,35 mm) | prototyp v5.1 | 2–3 otáčky bez drhnutia | ⏳ |
-| T17 | Tesnosť spoja s tesniacim výstupkom | prototyp v5.1, voda | suchá utierka | ⏳ |
-| T18 | Krúžok sa pri dotiahnutí ani odskrutkovaní goliera neuvoľní (ľavotočivý čap) | prototyp v5.1 | krúžok zostane pevne v spodnom diele | ⏳ |
+| T17 | Tesnosť spoja s tesniacim výstupkom | prototyp v5.1, voda | suchá utierka | ❌ spoje vodu neudržali ([K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) |
+| T18 | Krúžok sa pri dotiahnutí ani odskrutkovaní goliera neuvoľní (ľavotočivý čap) | prototyp v5.1 | krúžok zostane pevne v spodnom diele | ⚠️ nepovolil sa, ale ľavotočivý čap sa zakrútil až príliš |
 | T19 | Zložená poloha drží na závitovom páse | prototyp v5.1 | diely nie sú rozhegané | ⏳ |
 | T20 | Opakované skladanie | prototyp v5.1, opakovane zaskrutkovať a odskrutkovať | závit bez poškodenia, spoj stále tesní | ⏳ |
-| T12 | Tesnosť steny – dlhodobo | prototyp v5.1, cez noc na utierke | suchá utierka | ⏳ |
-| T14 | Celá váza: vysunutie, zloženie, stabilita s vodou | celá váza v5.1 | nepreteká, neprevráti sa | ⏳ |
+| T12 | Tesnosť steny | prototyp v5.1, voda na utierke | suchá utierka | ❌ stena presakovala – zhoršenie oproti prvému prototypu (T09) |
+| T14 | Celá váza: vysunutie, zloženie, stabilita s vodou | celá váza v5.2, natretá | nepreteká mimo golierika, neprevráti sa | ⏳ |
+
+Druhý prototyp: tlač vizuálne dobrá, závity po zakrútení veľmi pevné.
+Výsledky T17 a T12 viedli k náteru a golieriku na pätke (v5.2).
+
+### Náter a golierik (v5.2)
+
+| ID | Čo sa overuje | Metóda | Očakávaný výsledok | Výsledok |
+| -- | ------------- | ------ | ------------------ | -------- |
+| T21 | Tesnosť steny po nátere | natretý prototyp, cez noc na utierke | suchá stena | ⏳ |
+| T22 | Tesnosť spojov po nátere | natretý prototyp, golier ruka-tesno, cez noc | suchý spoj | ⏳ |
+| T23 | Golierik zachytí presak | prototyp v5.2 s vodou na utierke | mimo golierika sucho | ⏳ |
+| T24 | Golierik neprekáža pri skladaní | prototyp v5.2, zložená poloha; `assert` v modeli | horný diel sa zmestí, dá sa uchopiť | ⏳ (model: medzera 4,7 mm) |
 
 ## 🧪 Postup testu tesnosti (v5.1)
 
@@ -187,9 +199,8 @@ Test prebieha v dvoch krokoch, aby sa dalo určiť, **ktorá časť** tečie.
 **Krok 1 – závit čapu a stena.** Spodný diel so zaskrutkovaným krúžkom
 (horný diel zasunutý dole, nenaskrutkovaný):
 
-1. Na čap krúžku namotať teflónovú pásku (v smere doťahovania) a krúžok
-   zaskrutkovať na doraz **proti smeru hodinových ručičiek** – čap je
-   ľavotočivý.
+1. Krúžok zaskrutkovať na doraz **proti smeru hodinových ručičiek** –
+   čap je ľavotočivý. Prototyp v5.1 bol bez teflónovej pásky.
 2. Naplniť vodou po okraj krúžku a postaviť na suchú papierovú utierku.
 3. Mokré miesto pri krúžku → závit čapu. Mokrá stena alebo dno →
    pórovitá stena ([K863003](../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
@@ -201,6 +212,18 @@ Test prebieha v dvoch krokoch, aby sa dalo určiť, **ktorá časť** tečie.
    v kroku 1, takže presak spod goliera ukazuje na tesniaci výstupok.
 
 ![Prototyp v5 v plnej veľkosti – poloha na tlač, skladanie, rez spoja](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/03-prototyp-v5-plna-velkost.png)
+
+## 📊 Výsledky druhého prototypu (v5.1)
+
+![Nákres prototypu v5.1 – ľavotočivý čap, rez spojom s cestami úniku vody a výsledok testu](../../../../../knifes/K863008-druhy-prototyp-v5-1/img/01-prototyp-v5-1-nakres.png)
+
+Druhý prototyp (v5.1, plná veľkosť) bol vytlačený kvalitne a závity
+po zakrútení pevne držali. **Vodu však neudržal** – spoje netesnili,
+ľavotočivý čap sa zakrútil až príliš a na rozdiel od prvého prototypu
+**presakovala aj stena**. Ako riešenie sa javí náter, čiastočnou
+mitigáciou je golierik na pätke (v5.2).
+Detail: [K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md),
+[K863009](../../../../../knifes/K863009-vaza-v5-2-golierik/index.md).
 
 ## 📊 Výsledky prvého prototypu (bajonet)
 
@@ -215,13 +238,15 @@ Detail: [K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md).
 
 ## 🎯 Kritériá prijatia
 
-Spoj v5.1 je prijatý, keď prejdú **T16 až T19 a T12**. Celá váza je
-prijatá po **T14**. Cieľové hodnoty sú v
+Spoj v5.1 **neprešiel** T17 a T12. Spoj v5.2 je prijatý, keď prejdú
+**T16, T19 a T21 až T24**. Celá váza je prijatá po **T14**. Cieľové hodnoty sú v
 [Measures](../01.D1-Management/04.Decisions/05.Measures/index.md),
 požiadavky v [Goals & Expectations](../01.D1-Management/01.Goals-Expectation/index.md).
 
 ## 🔗 Súvisiace
 
+- [K863009 – revízia v5.2, golierik](../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)
+- [K863008 – druhý vytlačený prototyp](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)
 - [K863007 – revízia v5.1](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
 - [K863006 – návrh v5](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
 - [K863005 – prvý vytlačený prototyp](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)

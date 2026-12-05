@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "02.Strategy"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Stratégia postupu – iteratívny návrh, overovanie od najlacnejšieho testu, KNIFE a 7Ds, nástroje."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 12:46"
+modified: "2026-12-05 16:35"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -141,7 +141,7 @@ prototyp a výrobu.
 ## 🧭 Princíp postupu
 
 1. **Iteratívny návrh.** Každá nová požiadavka alebo spätná väzba
-   znamená novú verziu (v1 → v4). Dôvod každej zmeny sa zapíše do
+   znamená novú verziu (v1 → v5.2). Dôvod každej zmeny sa zapíše do
    [Decisions](../04.Decisions/index.md).
 2. **Overovanie od najlacnejšieho.** Kontroly v modeli → kolízny test
    → zmenšený prototyp → testovacia sada 1:1 → celá váza
@@ -156,8 +156,7 @@ prototyp a výrobu.
 | Nástroj | Úloha |
 | ------- | ----- |
 | OpenSCAD | parametrický model, kontroly `assert` |
-| PrusaSlicer | príprava tlače |
-| FDM 3D tlačiareň | prototypy a finálne diely |
+| FDM 3D tlačiareň | prototypy |
 | Docusaurus + Git | dokumentácia – [Docusaurus Guide](./Docusaurus-Guide/index.md) |
 
 ## 📂 Podsekcie

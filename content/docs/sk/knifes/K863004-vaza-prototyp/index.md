@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-11-23 18:30"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -204,8 +204,8 @@ prepočíta lôžko, drážky aj výšky.
 | ⚫ Tesnenie | plochá guma 2 mm, stlačenie 25 %, závit teflónová páska |
 | 🧪 Prototyp | test_lower + ring_bottom + test_upper + 1 podložka |
 | 🧵 Materiál | PETG, 4 perimetre |
-| ❤️ Dekorácia | 9 srdiečok (reliéf 1,5 mm), natreté akrylom |
-| 🛠️ Nástroje | OpenSCAD (model), PrusaSlicer (tlač), Tinkercad (drobné úpravy) |
+| ❤️ Dekorácia | 9 srdiečok (reliéf 1,5 mm) na natretie akrylom |
+| 🛠️ Nástroje | OpenSCAD (model) |
 
 ## 📜 Detailný článok
 
@@ -290,7 +290,7 @@ golier k prírube.
 ![Detail spoja v4](./img/09-v4-detail-spoja-rez.png)
 
 Prvá verzia v4 mala aj druhú podložku pod krúžkom (na utesnenie závitu).
-Ukázala sa ako nevyrezateľná rukou (šírka 2,3 mm), preto ju nahradila
+Pri šírke 2,3 mm by sa rukou vyrezať nedala, preto ju nahradila
 **teflónová páska**. Zároveň sa **uvoľnili tolerancie podložky**: lôžko je
 široké asi 7 mm a podložka môže mať vonkajší priemer v rozsahu niekoľkých
 milimetrov. Tesní tlakom zhora, nie presným obvodom, takže sa dá vyrezať

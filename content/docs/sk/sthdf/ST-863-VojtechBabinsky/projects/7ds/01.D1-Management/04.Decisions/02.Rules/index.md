@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "02.Rules"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Konkrétne pravidlá pre model, tlač, test, náter a dokumentáciu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -150,7 +150,12 @@ Konkrétne pravidlá, ktoré z princípov vyplývajú.
 - Najprv prototyp spoja v plnej veľkosti, celá váza až po úspešnom teste.
 - Diely sa tlačia v polohe zo STL, **bez podpier**.
 - Vôľa závitu `tc` sa dolaďuje podľa prototypu.
-- Spoj sa dotiahne **rukou**, nie náradím.
+- Spoj sa dotiahne **rukou**, nie náradím – golier len ruka-tesno, lebo
+  doťahuje aj ľavotočivý čap.
+- Diely sa po tlači **natrú impregnáciou** (dichtol AM Hydro); závity
+  a tesniaci výstupok len opatrne, aby sa nezmenila vôľa.
+- K testu sa zapíše **filament a nastavenia tlače**, aby sa výsledky
+  dali porovnať.
 - Na čap krúžku sa pred zaskrutkovaním namotá teflónová páska – čap je
   vo v5.1 ľavotočivý, pásku navinúť v smere jeho doťahovania.
 - Krúžok sa do segmentu zaskrutkuje **proti smeru hodinových ručičiek**

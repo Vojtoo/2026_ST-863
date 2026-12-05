@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "sdlc"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Šablóna SDLC – nepoužitá, projekt teleskopickej vázy je vedený cez 7Ds."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -134,6 +134,9 @@ fm_reserved2: ""
 <!-- SDLC_INSTANCE_ID: ST-863-VojtechBabinsky -->
 
 # 🧭 Project Summary – SDLC v9 (Full Lifecycle)
+
+> ℹ️ **Nepoužité.** Projekt teleskopickej vázy je vedený cez
+> [7Ds](../7ds/index.md). Šablóna zostáva podľa štruktúry kurzu.
 
 Tento priečinok obsahuje **9 etáp SDLC** – od požiadaviek po riadenie zmien.  
 Každá fáza má vlastný `index.md` so stručným opisom a úlohami.

@@ -27,7 +27,7 @@ dao: "sthdf"
 title: "ST-863-VojtechBabinsky – ST-863 Vojtech Babinsky"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "STHDF priestor ST-863 – projekt teleskopickej vázy z 3D tlače, projektová dokumentácia a študentské výstupy."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -75,7 +75,7 @@ created: "2026-10-20 15:28"
 modified: "2026-10-20 15:28"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"

@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "projects"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Projektová dokumentácia ST-863 – 7Ds (používaná), SDLC a Q12 (nepoužité šablóny)."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -140,8 +140,10 @@ V tejto sekcii nájdeš všetky projektové výstupy pre STHDF.
 ## 🔗 Navigácia
 
 - [7Ds – Manažérsky cyklus](./7ds/index.md)
-- [Q12 – Hodnotová os](./q12/index.md)
-- [SDLC – Technická dokumentácia](./sdlc/index.md)
+- [Q12 – Hodnotová os](./q12/index.md) – nepoužité
+- [SDLC – Technická dokumentácia](./sdlc/index.md) – nepoužité
+
+Projekt teleskopickej vázy je vedený cez **7Ds**.
 
 ---
 

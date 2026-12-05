@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "Guide Formatting"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Pravidlá formátovania dokumentácie – nadpisy, tabuľky, obrázky, odkazy a kód."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

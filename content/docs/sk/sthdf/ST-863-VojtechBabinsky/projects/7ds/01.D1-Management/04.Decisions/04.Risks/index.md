@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "04.Risks"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Riziká projektu – pravdepodobnosť, dopad, opatrenia a súvisiace testy; naplnené a uzavreté riziká."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -137,15 +137,18 @@ fm_reserved2: ""
 
 | # | Riziko | Pravdepodobnosť | Dopad | Opatrenie | Test |
 | - | ------ | --------------- | ----- | --------- | ---- |
-| 1 | Tesniaci výstupok plast na plast netesní | stredná | váza neudrží vodu | dotiahnuť rukou na doraz, upraviť `bead_h`; záloha: tenká plochá podložka pod prírubu (princíp v4) | T17 |
+| 1 | Tesniaci výstupok plast na plast netesní | **nastalo** – prototyp v5.1 (T17 ❌) | váza neudrží vodu | náter, golierik na pätke (v5.2); ďalej upraviť `bead_h` alebo tenká plochá podložka pod prírubu (princíp v4) | T22, T23 |
 | 2 | Vôľa závitu `tc` nesedí na tlačiareň | stredná | golier drhne a neviazne, alebo spoj tesní slabo | prototyp v plnej veľkosti, doladenie `tc` (0,35 mm) | T16 |
-| 3 | Krúžok sa pri odskrutkovaní goliera uvoľní | nízka až stredná | krúžok sa vytočí, spoj netesní | vo v5.1 ho odskrutkovanie goliera otáča v smere povoľovania, ale bol dotiahnutý rovnakým momentom; teflónová páska, v núdzi lepidlo | T18 |
-| 4 | Stena výtlačku presakuje | nízka až stredná – krátky test bez presaku | váza neudrží vodu | PETG + nastavenia tlače, dlhý test, impregnácia dichtol AM Hydro, dvojstenná stena ([K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) | T12 |
+| 3 | Krúžok sa pri odskrutkovaní goliera uvoľní | nízka – na prototype v5.1 sa nepovolil | krúžok sa vytočí, spoj netesní | teflónová páska, v núdzi lepidlo | T18 |
+| 4 | Stena výtlačku presakuje | **nastalo** – prototyp v5.1 (T12 ❌) | váza neudrží vodu | náter dichtol AM Hydro, golierik na pätke; záloha: dvojstenná stena ([K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)) | T21, T23 |
 | 5 | Opotrebenie závitu opakovaným skladaním | nízka | spoj drží a tesní horšie | PETG, lichobežníkový profil, test opakovaného skladania | T20 |
 | 6 | Malé rezervy výšok pri zložení (0–1 mm) | nízka | váza sa po úprave výšok nedá úplne zložiť | `assert` v modeli, kontrola po každej zmene výšok | – |
 | 7 | Naplnená váza je ťažká hore | stredná | prevrátenie | pätka Ø 116 mm s výplňou 50–100 % | T14 |
 | 8 | Nedostatok zdrojov (tlačiareň, materiál, prípravok) | stredná | oneskorenie prototypu | [Call to action v pitchi](../../../../../students/pitch-presentation/index.md) | – |
 | 9 | Krúžok sa pri montáži skrutkuje zlým smerom | stredná | poškodený závit čapu | upozorniť v návode – ľavotočivý, proti smeru hodinových ručičiek | – |
+| 10 | Ľavotočivý čap sa pri doťahovaní goliera zakrúti až príliš | **nastalo** – prototyp v5.1 (T18 ⚠️) | krúžok sa zakrúti hlbšie, než treba | golier doťahovať len ruka-tesno | T18, T20 |
+| 11 | Náter zmení vôľu závitu alebo hrot výstupku | stredná | golier drhne, spoj tesní horšie | závity a výstupok natierať opatrne alebo vynechať | T16, T22 |
+| 12 | Voda v miske golierika pretečie alebo zostane stáť | nízka | mokrý stôl, stojatá voda | miska zachytí pomalý presak (≈ 30–40 ml); vodu vyliať, misku natrieť | T23 |
 
 ## ✔️ Uzavreté riziká
 

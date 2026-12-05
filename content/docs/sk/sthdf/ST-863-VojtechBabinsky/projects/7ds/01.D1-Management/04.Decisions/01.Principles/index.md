@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.Principles"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Zásady, z ktorých vychádzajú rozhodnutia v návrhu teleskopickej vázy."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -159,6 +159,8 @@ Zásady, z ktorých vychádzajú rozhodnutia v návrhu.
    podľa ktorého ju vyrobí ktokoľvek.
 10. **Sledovať smer momentov.** Pri dvoch závitoch v sérii musí
     dotiahnutie jedného dotiahnuť aj druhý (ľavotočivý čap, v5.1).
+11. **Čo sa nedá zastaviť, treba zachytiť.** Ak presak nezastaví ani
+    náter, golierik na pätke ochráni stôl (v5.2).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "04.Proposals"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Návrhy na zlepšenie návrhu, výroby a dokumentácie."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -141,13 +141,19 @@ Návrhy na zlepšenie – zatiaľ neschválené ani neoverené.
 
 - ✅ **Ľavotočivý čap krúžku** – zrealizované vo v5.1
   ([K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+- ✅ **Golierik na pätke** – zrealizované vo v5.2 v modeli
+  ([K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)).
+- **Iný materiál.** Ak náter nepomôže, vyskúšať materiál s lepším
+  spojením vrstiev alebo dvojstennú stenu
+  ([K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
 - **Označenie ľavotočivého závitu** – na prírubu krúžku pridať reliéfnu
   šípku smeru zaskrutkovania.
 - **Poistenie krúžku v spodnom diele.** Ak sa krúžok pri odskrutkovaní
   goliera predsa uvoľňuje (T18), zalepiť čap alebo doplniť zarážku proti
   otočeniu. Zalepený krúžok už nie je rozoberateľný.
-- **Záloha tesnenia.** Ak výstupok netesní (T17), zvýšiť `bead_h`,
-  alebo vložiť pod prírubu tenkú plochú podložku (princíp v4).
+- **Záloha tesnenia.** Výstupok na prototype v5.1 netesnil (T17). Ak
+  nepomôže ani náter (T22), zvýšiť `bead_h`, alebo vložiť pod prírubu
+  tenkú plochú podložku (princíp v4).
 - **Väčšia rezerva výšok pri zložení.** Vrch má pri zložení rezervu
   0 mm, stred 1 mm. Pri ďalšej úprave pridať 1–2 mm do `H3` – vysunutá
   výška zostane do 200 mm.

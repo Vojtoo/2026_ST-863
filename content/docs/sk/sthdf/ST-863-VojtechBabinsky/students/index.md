@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "students"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Rozcestník povinných študentských výstupov ST-863 s checklistom."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 15:56"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -154,10 +154,10 @@ Toto je rozcestník k tvojim povinným výstupom pre tento predmet.
 - [x] About Me vyplnené
 - [x] Knowledge Contribution (KNIFE) publikované / referencované
 - [ ] Project Summary schválené vyučujúcim
-- [ ] Project Outcomes doplnené o odkazy (repo, video, demo)
-- [ ] Pitch hotový (5–7 min)
-- [ ] Finálna prezentácia hotová (10–12 min)
-- [ ] Reflexia pridaná
+- [x] Project Outcomes doplnené o odkazy (repo; video a demo zatiaľ nie sú)
+- [x] Pitch hotový (5–7 min) – markdown slajdy
+- [x] Finálna prezentácia hotová (10–12 min) – markdown slajdy, jeden slajd na KNIFE
+- [x] Reflexia pridaná
 
 ## Ako pracovať (mini-návod)
 1. Otvor príslušnú stránku vyššie a doplň obsah.

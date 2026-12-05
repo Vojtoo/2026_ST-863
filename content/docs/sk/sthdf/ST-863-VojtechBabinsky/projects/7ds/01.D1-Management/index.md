@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.D1 Management"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "D1 – Management projektu teleskopickej vázy: ciele, plány, stratégia, rozhodnutia, evidencia práce a reporting."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

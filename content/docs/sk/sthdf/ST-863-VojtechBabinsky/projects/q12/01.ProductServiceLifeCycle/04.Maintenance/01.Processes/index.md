@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.Processes"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Šablóna Q12 – nepoužitá, projekt teleskopickej vázy je vedený cez 7Ds."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

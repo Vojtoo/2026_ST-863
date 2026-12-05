@@ -75,7 +75,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -147,8 +147,8 @@ fm_reserved2: ""
 - **Stručný popis:** Kompletná **dokumentácia teleskopickej vázy z 3D
   tlačiarne**, ktorá slúži ako **launchpad na prototyp a výrobu**. Váza
   má tri segmenty, ktoré sa zasúvajú do seba a spájajú sa **závitovými
-  spojmi bez gumy** (v5.1; prvotné riešenie bol bajonetový zámok
-  s O-krúžkami). Dokumentácia obsahuje všetko potrebné
+  spojmi bez gumy** (v5.2; prvotné riešenie bol bajonetový zámok
+  s O-krúžkami). Voda, ktorá pretečie, sa zachytí v golieriku na pätke. Dokumentácia obsahuje všetko potrebné
   na to, aby ju ktokoľvek mohol vytlačiť, zložiť, otestovať a vyrábať.
 
 ## 2️⃣ Členovia tímu
@@ -185,16 +185,16 @@ a následne vyrábať.
 Dokumentácia má pokryť:
 
 - **návrh a jeho zdôvodnenie** – prečo je konštrukcia taká, aká je
-  (iterácie v1 → v5.1, rozhodnutia, spätná väzba),
+  (iterácie v1 → v5.2, rozhodnutia, spätná väzba),
 - **parametrický model a súbory na tlač** – `.scad` a STL všetkých dielov
   aj testovacej sady,
-- **kusovník** – diely na tlač a materiál (vo v5 bez gumy, len
-  teflónová páska),
+- **kusovník** – diely na tlač a materiál (od v5 bez gumy),
 - **postup tlače a montáže** – nastavenia tlače, poradie dielov, montáž
   krok za krokom,
 - **testovanie** – ako overiť tesnosť a chod spoja na prototype spoja,
 - **vodotesnosť** – možnosti utesnenia steny (nastavenia tlače,
-  impregnácia, dvojstenná stena),
+  impregnácia, dvojstenná stena) a výsledky dvoch vytlačených
+  prototypov,
 - **riziká a známe problémy** – čo môže zlyhať a ako to riešiť.
 
 Požiadavky na samotnú vázu, ktoré dokumentácia rieši:
@@ -226,22 +226,24 @@ návrhu.
 | ------------ | ------------------------------------------------------------------ |
 | Konštrukcia  | 3 segmenty (spodok s pätkou, stred, vrch) + 2 krúžky so závitom    |
 | Spoj         | závit – golier sa naskrutkuje na krúžok, čap krúžku ľavotočivý (v5.1); prvotné riešenie: bajonet s pootočením o 30° |
-| Tesnenie     | tesniaci výstupok pod prírubou, plast na plast, bez gumy (v5.1)   |
+| Tesnenie     | tesniaci výstupok pod prírubou, plast na plast, bez gumy; na prototype v5.1 netesnil → náter |
 | Zložená poloha | golier sa zaskrutkuje na závitový pás nad pätkou                 |
-| Vodotesnosť  | PETG + nastavenia tlače, prípadne impregnácia (dichtol AM Hydro)   |
-| Rozmery      | 197 mm vysunutá, 85 mm zložená, pätka 116 mm                       |
-| Dekorácia    | vo v5.1 bez srdiečok (v4–v5: 9 natretých srdiečok), v modeli voliteľné |
+| Vodotesnosť  | PETG; stena prototypu v5.1 presakovala → navrhnutý náter (napr. dichtol AM Hydro), zatiaľ nevyskúšaný |
+| Ochrana stola | golierik na pätke Ø 107 / 113 mm zachytí vodu, ktorá pretečie (v5.2) |
+| Rozmery      | 197 mm vysunutá, 85 mm zložená, pätka 116 mm s golierikom          |
+| Dekorácia    | vo v5.1 bez srdiečok (v4–v5: 9 srdiečok na natretie), v modeli voliteľné |
 
 **Nástroje a technológie:**
 
 - **OpenSCAD** – parametrický 3D model (všetky rozmery sú premenné),
-- **PrusaSlicer / Cura** – príprava tlače,
-- **FDM 3D tlačiareň**, filament **PETG**,
-- teflónová páska na čap krúžku – vo v5.1 žiadna guma ani O-krúžky.
+- **FDM 3D tlačiareň**, filament **PETG**.
 
 ## 6️⃣ Projektový plán
 
-- Odhadovaný čas na prácu: _doplniť – x hodín / týždeň_
+- Odhadovaný čas na prácu: **1–2 h týždenne**, v troch týždňoch
+  s najviac commitmi (20. 10., 23. 11. a 1.–5. 12. 2026) približne 4 h;
+  spolu ≈ 19–26 h k 5. 12. 2026
+  ([Resources](../../projects/7ds/03.D3-Analysis/01.Resources/index.md))
 - Predpokladaný stav v čase prezentácie: **dokumentácia pripravená na
   prototyp a výrobu**
 - Hlavné míľniky:
@@ -256,16 +258,21 @@ návrhu.
   - [x] Návrh v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok (K863007)
   - [x] Doplnenie dokumentácie – kusovník, nastavenia tlače, postup
     montáže a testovania
-  - [ ] Tlač a test prototypu v5.1
+  - [x] Tlač a test prototypu v5.1 – vodu neudržal (K863008)
+  - [x] Návrh v5.2 – golierik na pätke (K863009)
+  - [x] Export STL v5.2 – spodok a spodný diel prototypu s golierikom
+  - [ ] Náter a test natretého prototypu v5.2 (T21–T24)
+  - [ ] Tlač a náter celej vázy
   - [ ] Kontrola – prejsť dokumentáciu očami niekoho, kto vázu nevidel
-  - [ ] Prezentácia
+  - [x] Pitch a Final Presentation – markdown slajdy
+  - [ ] Prednesenie prezentácie (január 2027)
 
 ### 📅 Míľniky a výstupy
 
 - **Do januára dodáme:**
-  - [ ] dokumentáciu ako launchpad na prototyp a výrobu
-  - [ ] súbory na tlač (STL, `.scad`)
-  - [ ] prezentáciu
+  - [x] dokumentáciu ako launchpad na prototyp a výrobu
+  - [x] súbory na tlač (STL, `.scad`)
+  - [x] prezentáciu (Pitch a Final Presentation)
 
 ## 7️⃣ Zákazník a hodnoty
 
@@ -283,9 +290,10 @@ návrhu.
   - [K863001 – Teleskopická váza](../../../../knifes/K863001-projekt/index.md) – návrh a iterácie,
   - [K863003 – Vodotesnosť 3D tlače](../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) – prieskum utesnenia,
   - [K863004](../../../../knifes/K863004-vaza-prototyp/index.md), [K863005](../../../../knifes/K863005-prvy-prototyp-spoja/index.md), [K863006](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), [K863007](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) – návrh v4, prvý prototyp, návrh v5 a v5.1,
+  - [K863008](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md), [K863009](../../../../knifes/K863009-vaza-v5-2-golierik/index.md) – druhý prototyp a návrh v5.2 s golierikom,
   - [Knowledge Contribution](../knowledge-contribution/index.md), [Pitch](../pitch-presentation/index.md).
 - **Artefakty:**
-  - parametrický model `vaza_v5_zavit.scad` (v5.1, priečinok `prototyp-v5.1`), staršie verzie `teleskopicka_vaza.scad`,
+  - parametrický model `vaza_v5_zavit.scad` (v5.2, priečinok `prototyp-v5.2`), staršie verzie v `prototyp-v5.1`, `prototyp-v5`, `prototyp-v4` a `teleskopicka_vaza.scad`,
   - STL súbory všetkých dielov a testovacej sady,
   - kusovník a postup tlače, montáže a testovania.
 
@@ -300,20 +308,23 @@ nadväzujú.
 - [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md)
 - [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
 - [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
+- [K863008 – Druhý vytlačený prototyp spoja](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)
+- [K863009 – Teleskopická váza v5.2](../../../../knifes/K863009-vaza-v5-2-golierik/index.md)
 - [K863002 – Drone lab](../../../../knifes/K863002-drone-lab/index.md) – návšteva Drone Labu FEI a FCHPT STU
 
 ## 🧭 Riziká a závislosti
 
 | Riziko                                   | Dopad                         | Opatrenie                                           |
 | ---------------------------------------- | ----------------------------- | --------------------------------------------------- |
-| Stena výtlačku presakuje                 | váza neudrží vodu             | nastavenia tlače, impregnácia, dvojstenná stena     |
+| Stena výtlačku presakuje – **nastalo** (v5.1) | váza neudrží vodu        | impregnácia, golierik na pätke, záloha: dvojstenná stena |
 | Nepresnosť tlače – zlá vôľa              | závit drhne alebo netesní     | prototyp v plnej veľkosti, doladenie parametra `tc` |
-| Tesniaci výstupok netesní                | spoj netesní                  | dotiahnuť rukou, zvýšiť výstupok, záloha: podložka  |
+| Tesniaci výstupok netesní – **nastalo** (v5.1) | spoj netesní            | náter, golierik; zvýšiť výstupok, záloha: podložka  |
+| Ľavotočivý čap sa zakrúti až príliš – **nastalo** (v5.1) | krúžok hlbšie, než treba | golier len ruka-tesno |
 | Krúžok sa uvoľní pri doťahovaní goliera  | spoj netesní                  | ľavotočivý čap krúžku (v5.1), teflónová páska       |
 | Naplnená váza je ťažká hore              | prevrátenie                   | pätka Ø 116 mm s vysokou výplňou                    |
 
-**Závislosti:** prístup k 3D tlačiarni, filament PETG, teflónová páska,
-prípadne tesniaci prípravok.
+**Závislosti:** prístup k 3D tlačiarni, filament PETG; na ďalší test
+tesniaci náter (impregnácia).
 
 ## 9️⃣ Reflexia a ďalšie kroky
 
@@ -324,7 +335,9 @@ prípadne tesniaci prípravok.
 - návrh tesnenia s O-krúžkom a bajonetového zámku (prvotné riešenie),
 - návrh závitových spojov a tesnenia plast na plast (v5, v5.1),
 - smer závitov podľa smeru momentu (ľavotočivý čap, v5.1),
-- testovanie na malom prototype pred tlačou celého výrobku.
+- testovanie na malom prototype pred tlačou celého výrobku,
+- vodotesnosť FDM výtlačkov v praxi – náter a zachytenie presaku
+  (golierik, v5.2).
 
 **Ako by sa projekt mohol rozvíjať ďalej:**
 

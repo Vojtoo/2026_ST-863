@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "Docusaurus Guide"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Návod na písanie a publikovanie dokumentácie projektu v Docusauruse."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

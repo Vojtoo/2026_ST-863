@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "07.D7 LessonLearned"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "D7 – Lessons Learned: hlavné poučenia z návrhu a dvoch vytlačených prototypov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,16 +135,18 @@ fm_reserved2: ""
 
 # D7 – Lessons Learned
 
-Poznatky z návrhu (v1 → v5.1) a z prvého vytlačeného prototypu
-([K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)).
+Poznatky z návrhu (v1 → v5.2) a z dvoch vytlačených prototypov
+([K863005](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md),
+[K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)).
 
 ## 🔑 Hlavné poučenia
 
 1. **Rozhodovať podľa testu.** Závit na prvom prototype tesnil, bajonet
    bez tesnenia nie – v5 preto používa závit všade
    ([K863006](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)).
-2. **Menej dielov, menej problémov.** O-krúžok aj podložka boli diely
-   navyše; v5 tesní plast na plast bez gumy.
+2. **Menej dielov ešte neznamená tesnejší spoj.** O-krúžok aj podložka
+   boli diely navyše; v5 sa bez nich zaobíde, plast na plast však na
+   prototype v5.1 netesnil (T17).
 3. **Lacný prototyp overí princíp, nie vôle.** Zmenšená sada ukázala,
    čo tesní, ale vôle a závity treba overiť v plnej veľkosti.
 4. **Kontrolovať model geometricky, nie len pohľadom.** Obe chyby v4
@@ -156,6 +158,13 @@ Poznatky z návrhu (v1 → v5.1) a z prvého vytlačeného prototypu
 7. **Sledovať smer momentov.** Pri dvoch pravotočivých závitoch v sérii
    by dotiahnutie goliera povoľovalo krúžok – v5.1 má preto ľavotočivý
    čap ([K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+8. **Dobre vytlačený diel ešte nie je vodotesný diel.** Druhý prototyp
+   bol kvalitný a závity pevné, vodu však neudržal
+   ([K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)).
+9. **Výsledok krátkeho testu je predbežný.** Stena prvého prototypu pri
+   krátkom teste tesnila, stena druhého už nie.
+10. **Čo sa nedá zastaviť, treba zachytiť.** Golierik na pätke (v5.2)
+    chráni stôl ([K863009](../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)).
 
 ## 📂 Sekcie
 

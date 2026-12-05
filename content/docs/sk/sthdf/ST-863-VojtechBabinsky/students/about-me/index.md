@@ -21,10 +21,10 @@ guid: "5ae96791-eab1-46d2-8da0-54ae5d7673eb"
 dao: "sthdf"
 
 # Názov zápisu – dopĺňa používateľ
-title: "about me"
+title: "About Me – Vojtech Babinský"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "About Me – Vojtech Babinský: profesijné záujmy, hobby, očakávania od predmetu."
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
@@ -65,10 +65,10 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,7 @@ fm_reserved2: ""
 ## 🎯 Profesijné záujmy
 
 - web development, k8s, cloud
-- CI/DC
+- CI/CD
 
 ## 💡 Moje hobby / záujmy
 

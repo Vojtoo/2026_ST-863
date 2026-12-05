@@ -77,7 +77,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:25"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -151,6 +151,8 @@ Knowledge contribution tvoria tieto KNIFE:
 | 🧪 [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md) | výsledky prvého testu tesnosti |
 | 🔩 [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) | závitový spoj bez gumy, tesnenie plast na plast |
 | 🔄 [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | ľavotočivý čap krúžku – dva závity v sérii |
+| 🧪 [K863008 – Druhý vytlačený prototyp spoja](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) | výsledky v plnej veľkosti – spoje aj stena presakovali |
+| 🥣 [K863009 – Teleskopická váza v5.2](../../../../knifes/K863009-vaza-v5-2-golierik/index.md) | golierik na pätke – zachytenie presaku |
 
 Táto stránka z nich vyberá **poznatky, ktoré sa dajú použiť aj mimo
 vázy** – v každom 3D tlačenom diele, ktorý sa skladá z viacerých častí
@@ -160,7 +162,8 @@ a má držať vodu (nádoba, kvetináč, kryt, dóza, puzdro).
 
 - **Téma:** ako navrhnúť rozoberateľný a vodotesný spoj dvoch 3D
   tlačených dielov – od bajonetového zámku s O-krúžkom (prvotné
-  riešenie) po závitový spoj bez gumy (v5) + vodotesná stena.
+  riešenie) po závitový spoj bez gumy (v5), vodotesná stena
+  a zachytenie vody, ktorá aj tak pretečie (v5.2).
 - **Prečo je dôležitá:** vodu treba udržať na dvoch miestach naraz –
   **v spoji** aj **v stene**. Riešenie jedného často ovplyvní druhé
   (drážka bajonetu môže prerušiť tesnenie, náter môže zmeniť vôľu).
@@ -226,9 +229,13 @@ a gumu nahradil závit.
 | Závit          | lichobežník 45°, stúpanie 3 mm – tlač bez podpier                     |
 | Zložená poloha | golier sa zaskrutkuje na krátky závitový pás – diely nie sú rozhegané |
 
-**Kľúčový poznatok:** tesniť úzkou čiarou. Výstupok sústredí silu na
-malú plochu, takže dva plastové diely utesní už dotiahnutie rukou –
-netreba kupovať ani vyrezávať gumu.
+**Princíp:** tesniť úzkou čiarou. Výstupok sústredí silu na malú
+plochu, takže by dva plastové diely mal utesniť už dotiahnutie rukou –
+bez gumy.
+
+**Výsledok v praxi:** na prototype v5.1 v plnej veľkosti spoj vodu
+**neudržal** ([K863008](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)). Samotný výstupok plast na plast
+pri FDM tlači nestačí – diely treba aj natrieť.
 
 Vývoj tesnenia: O-krúžok (v3) → plochá podložka stlačená bajonetom (v4)
 → tesniaci výstupok dotiahnutý závitom (v5).
@@ -238,6 +245,9 @@ golier sa naň skrutkuje zdola. Pri rovnakom smere oboch závitov by
 dotiahnutie goliera krúžok povoľovalo. Čap krúžku má preto
 **ľavotočivý závit** – dotiahnutie goliera ho dotiahne
 ([K863007](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+Na prototype sa krúžok nepovolil, ale **zakrútil sa až príliš** –
+moment sa pri každom dotiahnutí goliera sčítava. Golier preto doťahovať
+len ruka-tesno.
 
 ## 💧 4. Vodotesná stena
 
@@ -251,9 +261,23 @@ zostávajú póry. Tri úrovne riešenia (detail v
 | Po tlači   | impregnácia **dichtol AM Hydro** (póry menšie ako 0,2 mm, na vodnej báze) |
 | V návrhu   | **dvojstenná stena** – presak cez jednu stenu zastaví druhá      |
 
+**Výsledok v praxi:** stena prvého, zmenšeného prototypu pri krátkom
+teste tesnila, stena druhého prototypu v plnej veľkosti presakovala.
+Nastavenia tlače samy nestačia – **impregnácia sa javí ako nutná**
+(zatiaľ nevyskúšaná) a test steny treba robiť cez noc, nie pár minút.
+
 **Pozor na súvislosť so spojom:** akýkoľvek náter alebo impregnácia môže
 zmeniť rozmer tesniacej plochy (drážka O-krúžku, tesniaci výstupok) aj
 vôľu závitu. Treba to overiť na testovacej sade.
+
+### 🥣 Zachytiť, čo sa nedá zastaviť
+
+Ak sa presak nedá úplne zastaviť, dá sa aspoň zachytiť. Váza v5.2 má
+na pätke **golierik** – nízku stenu, z ktorej vznikne miska
+([K863009](../../../../knifes/K863009-vaza-v5-2-golierik/index.md)). Funguje, lebo najširší segment je hore
+a kvapky zo všetkých segmentov padajú dovnútra golierika. Rovnaký
+princíp sa hodí pre každú 3D tlačenú nádobu – kvetináč s podmiskou,
+dózu, kryt.
 
 ## 🧪 5. Testovacia sada a prototypy
 
@@ -266,7 +290,11 @@ spodný diel s dnom, krúžok a horný diel (vo v3 navyše O-krúžok).
 - vôľa medzi dielmi (napr. **0,3 mm**) závisí od tlačiarne – doladí sa
   podľa testu,
 - **zmenšený prototyp** overí princíp rýchlo a lacno, vôle a závity však
-  len prototyp **v plnej veľkosti** (K863005 → prototyp v5).
+  len prototyp **v plnej veľkosti** (K863005 → K863008),
+- **dobre vytlačený diel ešte nie je vodotesný** – prototyp v5.1 bol
+  kvalitný a závity pevné, vodu však neudržal,
+- k testu zapisovať **filament a nastavenia tlače**, inak sa výsledky
+  dvoch prototypov nedajú porovnať.
 
 ## 📐 6. Parametrický návrh
 
@@ -292,14 +320,16 @@ kreslenia od začiatku.
    opraviť a umyť.
 6. **Rozhodovať podľa testu** – závit na prototype tesnil, preto ho v5
    používa všade.
-7. **Tesniť úzkou čiarou, nie ďalším dielom** – tesniaci výstupok
-   namiesto gumy.
+7. **Tesniť úzkou čiarou, nie ďalším dielom** – ale pri FDM tlači
+   overiť; prototyp v5.1 bez náteru netesnil.
 8. **Pri závitoch v sérii sledovať smer momentu** – ľavotočivý čap
-   krúžku.
+   krúžku; golier len ruka-tesno, moment sa sčítava.
+9. **Dobre vytlačené ≠ vodotesné** – stenu natrieť a testovať cez noc.
+10. **Čo sa nedá zastaviť, treba zachytiť** – golierik na pätke.
 
 ## 🗂️ Taxonómia KNIFE
 
-- **ID:** K863001, K863003, K863004, K863005, K863006, K863007
+- **ID:** K863001, K863003, K863004, K863005, K863006, K863007, K863008, K863009
 - **Kategória:** fablab
 - **Typ:** case-study
 - **Tagy:** knife, 3d-tlac, bajonet, zavit, vodotesnost, cad, fablab
@@ -312,6 +342,8 @@ kreslenia od začiatku.
 - [K863005 – Prvý vytlačený prototyp spoja](../../../../knifes/K863005-prvy-prototyp-spoja/index.md) – výsledky testu
 - [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) – závitový spoj bez gumy
 - [K863007 – Teleskopická váza v5.1](../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) – ľavotočivý čap krúžku, súbory STL a SCAD
+- [K863008 – Druhý vytlačený prototyp spoja](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) – výsledky testu v plnej veľkosti
+- [K863009 – Teleskopická váza v5.2](../../../../knifes/K863009-vaza-v5-2-golierik/index.md) – golierik na pätke, model SCAD
 - 3D Printer Academy: [Are 3D prints water tight?](https://www.youtube.com/watch?v=J_dwsXqRONA) (YouTube)
 - DIAMANT Polymer GmbH: [Make 3D Prints WATERPROOF in 5 MINUTES](https://www.youtube.com/watch?v=eckya5VxU40) (YouTube)
 - DIAMANT Polymer GmbH: [dichtol AM Hydro – produktová stránka](https://diamant-polymer.de/en/shop/dichtol/am-hydro/)

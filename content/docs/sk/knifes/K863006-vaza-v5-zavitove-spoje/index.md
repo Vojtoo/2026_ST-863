@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-12-01 15:37"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -214,7 +214,7 @@ Všetky závity sú pravotočivé, lichobežníkové so 45° bokmi a stúpaním
 | 💧 Tesnenie | V-výstupok 0,5 mm pod prírubou, plast na plast; čap krúžku teflónová páska |
 | ⚫ Guma | žiadna |
 | 🖨️ Tlač | PETG, 4 perimetre, bez podpier, v polohe zo STL |
-| ❤️ Dekorácia | 9 srdiečok, natreté |
+| ❤️ Dekorácia | 9 srdiečok na natretie |
 | 🧪 Prototyp | spoj spodok/stred v plnej veľkosti (Ø 72 / 84,8 mm), 3 diely |
 
 ## 📜 Detailný článok
@@ -255,8 +255,8 @@ Závit má na golieri dĺžku 9 mm, teda 3 otáčky. Na konci závitu sa
 3. **Dotiahnuté rukou** – hrot sa o desatiny milimetra zatlačí do čela
    a vznikne súvislá tesná čiara.
 
-Sila sa sústredí na úzku čiaru, takže na utesnenie stačí dotiahnutie
-rukou. Model kontroluje, že golier výstupok vôbec dosiahne
+Sila sa sústredí na úzku čiaru, takže na utesnenie má stačiť dotiahnutie
+rukou. Na prototype v5.1 spoj netesnil ([K863008](../K863008-druhy-prototyp-v5-1/index.md)). Model kontroluje, že golier výstupok vôbec dosiahne
 (`assert(fl_z - bead_h <= collar_T)`).
 
 Krúžok je do nižšieho segmentu zaskrutkovaný čapom so samostatným
@@ -338,7 +338,8 @@ Umiestnenie v repozitári: `content/docs/assets/project/prototyp-v5/`
 - **Výsledok testu môže zmeniť koncepciu.** Prototyp ukázal, že závit
   tesní – v5 ho preto používa všade namiesto bajonetu s gumou.
 - **Tesniť úzkou čiarou, nie plochou.** Výstupok sústredí silu na malú
-  plochu, takže plast na plast tesní už pri dotiahnutí rukou.
+  plochu, takže plast na plast má tesniť už pri dotiahnutí rukou – na
+  prototype v5.1 to nestačilo ([K863008](../K863008-druhy-prototyp-v5-1/index.md)).
 - **Dotiahnuť rukou, nie silou.** Hrot sa má zatlačiť o desatiny
   milimetra, nie rozdrviť.
 - **45° boky = tlač bez podpier.** Lichobežníkový závit sa vytlačí bez

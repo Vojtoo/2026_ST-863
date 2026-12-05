@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.BestPractice"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Postupy, ktoré sa v projekte osvedčili a oplatí sa ich opakovať."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 17:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -143,14 +143,15 @@ Postupy, ktoré sa v projekte osvedčili a oplatí sa ich opakovať.
 | **Testovacia sada** namiesto celej vázy | spoj sa overí za zlomok materiálu a času | testovacia sada v4, prototyp spoja v5 |
 | **Prvý prototyp zmenšený** a z jedného filamentu | najrýchlejšia odpoveď na otázku, či princíp funguje | závit tesní, spoj bez tesnenia nie ([K863005](../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) |
 | **Ďalší prototyp v plnej veľkosti** | overí skutočné vôle a závity; diely sú rovnaké ako na váze | krúžok prototypu v5 = krúžok vázy |
+| **Ďalší prototyp v plnej veľkosti a z aktuálnej verzie** | ukáže reálne vlastnosti – aj tie, ktoré model nepredpovie | prototyp v5.1: pevné závity, ale presak spojov aj steny ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) |
 | **Testovať cesty úniku oddelene** | jeden test povie, čo funguje a čo nie | závit čapu a stena / spoj ([D6](../../06.D6-Verification-Testing/index.md)) |
-| **Tesniť úzkou čiarou** | výstupok sústredí silu, plast na plast tesní bez gumy | V-výstupok 0,5 mm pod prírubou (v5) |
-| **Smer závitu podľa smeru momentu** | dotiahnutie jedného spoja dotiahne aj druhý, nič sa samo nepovoľuje | ľavotočivý čap krúžku ([K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)) |
+| **Smer závitu podľa smeru momentu** | dotiahnutie goliera krúžok nepovolí – na prototype v5.1 sa nepovolil; moment sa však sčítava, čap sa zakrútil až príliš | ľavotočivý čap krúžku ([K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)) |
 | **Parametrický model** | nová požiadavka = zmena čísel, nie nové kreslenie | limit 20 cm = zmena dvoch parametrov (v2), prechod na v5 |
 | **Kontroly priamo v modeli** (`assert`) | chybu nájde model skôr ako tlačiareň | limit 100 mm, výška, zloženie, dosah goliera k výstupku |
 | **Kolízny test geometrie** pred tlačou | nájde chyby neviditeľné na obrázku | 0,1 mm presah poistky, previs v L-drážke (v4) |
 | **Samostatný krúžok so závitom** | spoj sa dá rozobrať; závit tesní | od konceptu po v5, overené na prototype 1 |
-| **Zapisovať iterácie a rozhodnutia priebežne** | dôvody zmien sa nestratia | KNIFE K863001, K863004–K863006, [Decisions](../../01.D1-Management/04.Decisions/index.md) |
+| **Zapisovať iterácie a rozhodnutia priebežne** | dôvody zmien sa nestratia | KNIFE K863001, K863004–K863009, [Decisions](../../01.D1-Management/04.Decisions/index.md) |
+| **Zachytiť, čo sa nedá zastaviť** | ochráni okolie, aj keď tesnenie zlyhá | golierik na pätke (v5.2, [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)) |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

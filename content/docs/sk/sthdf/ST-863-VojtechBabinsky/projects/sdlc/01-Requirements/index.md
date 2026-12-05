@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01 Requirements"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Šablóna SDLC – nepoužitá, projekt teleskopickej vázy je vedený cez 7Ds."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------

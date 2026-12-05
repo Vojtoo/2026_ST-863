@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "03.D3 Analysis"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "D3 – Analysis: vstupy a analýzy – vodotesnosť, materiál, umiestnenie spoja, smer závitov a výsledky prototypov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -157,6 +157,7 @@ fm_reserved2: ""
 | Tesnenie bez gumy | uzáver PET fľaše tesní plast na plast úzkym výstupkom | V-výstupok 0,5 mm pod prírubou (v5) |
 | Tlač závitu | lichobežníkový profil so 45° bokmi sa tlačí bez podpier | závit 45°, stúpanie 3 mm (v5) |
 | Smer závitu čapu | krúžok sa doťahuje zhora, golier zdola – pri rovnakom smere závitov dotiahnutie goliera povoľuje krúžok | ľavotočivý čap krúžku (v5.1, [K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)) |
+| Výsledok druhého prototypu (v5.1) | tlač kvalitná, závity pevné; spoje aj stena presakovali, ľavotočivý čap sa zakrútil až príliš ([K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) | náter je nutný; golierik na pätke zachytí presak (v5.2); golier len ruka-tesno |
 
 ## 📚 Zdroje
 
@@ -165,5 +166,7 @@ fm_reserved2: ""
 - [K863005 – Prvý vytlačený prototyp](../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)
 - [K863006 – Návrh v5](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
 - [K863007 – Revízia v5.1](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)
+- [K863008 – Druhý vytlačený prototyp](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)
+- [K863009 – Revízia v5.2](../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)
 
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

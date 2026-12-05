@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "7ds"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Rozcestník 7Ds projektu teleskopickej vázy – disciplíny D1 až D7."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -74,7 +74,7 @@ created: "2026-10-20 15:28"
 modified: "2026-10-20 15:28"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "in-progress"
 
 # Viditeľnosť – default "public"
 privacy: "public"

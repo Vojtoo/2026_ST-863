@@ -67,7 +67,7 @@ locale: "sk"
 created: "2026-10-20 17:30"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:35"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -182,7 +182,7 @@ zmena výšky, priemeru alebo vôle je otázka jedného čísla a nového export
 | 🔒 Bajonet                   | 3 kolíky, pootočenie 30°, poistka 1 mm                     |
 | 🧵 Materiál                  | PETG, 4–6 perimetrov, segmenty postojačky                  |
 | 🧪 Testovacia sada (v3)      | test_lower + ring_bottom + test_upper + O-krúžok 78×3      |
-| 🛠️ Nástroje                  | OpenSCAD (model), PrusaSlicer / Cura (tlač)                |
+| 🛠️ Nástroje                  | OpenSCAD (model)                                           |
 
 ## 📜 Detailný článok
 
@@ -381,6 +381,7 @@ kĺže O-krúžok. Tam funguje iba iná farba filamentu.
 | v4      | ploché gumené podložky stlačené bajonetom ([K863004](../K863004-vaza-prototyp/index.md)) | tesnosť treba len po zamknutí |
 | v5      | závitové spoje namiesto bajonetu, tesnenie plast na plast ([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)) | prvý prototyp: závit tesnil, bajonet bez tesnenia nie ([K863005](../K863005-prvy-prototyp-spoja/index.md)) |
 | v5.1    | ľavotočivý čap krúžku, vrch bez srdiečok ([K863007](../K863007-vaza-v5-1-lavotocivy-cap/index.md)) | dotiahnutie goliera nepovoľuje krúžok |
+| v5.2    | golierik na pätke ([K863009](../K863009-vaza-v5-2-golierik/index.md)) | druhý prototyp ([K863008](../K863008-druhy-prototyp-v5-1/index.md)): spoje aj stena presakovali – náter a zachytenie vody |
 
 ## 💡 Tipy a poznámky
 
@@ -416,7 +417,9 @@ riešenie spoja. Pokračovanie: návrh v4 s plochými podložkami
 ([K863004](../K863004-vaza-prototyp/index.md)), prvý vytlačený prototyp
 ([K863005](../K863005-prvy-prototyp-spoja/index.md)) a návrh v5 so
 závitovými spojmi bez gumy ([K863006](../K863006-vaza-v5-zavitove-spoje/index.md)) s revíziou
-v5.1 ([K863007](../K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+v5.1 ([K863007](../K863007-vaza-v5-1-lavotocivy-cap/index.md)), druhý vytlačený prototyp
+([K863008](../K863008-druhy-prototyp-v5-1/index.md)) a revízia v5.2 s golierikom na pätke
+([K863009](../K863009-vaza-v5-2-golierik/index.md)).
 
 <!-- body:start -->
 

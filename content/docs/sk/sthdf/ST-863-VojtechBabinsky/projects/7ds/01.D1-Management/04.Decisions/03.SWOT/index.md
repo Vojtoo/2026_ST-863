@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "03.SWOT"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "SWOT analýza teleskopickej vázy po výsledkoch druhého prototypu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -137,8 +137,8 @@ fm_reserved2: ""
 
 | | Pozitívne | Negatívne |
 | - | --------- | --------- |
-| **Interné** | **Silné stránky**<br/>• šetrí miesto – zložená menej ako polovica výšky (85 / 197 mm)<br/>• bez gumy – menej dielov, nič na vyrezanie<br/>• tlač bez podpier<br/>• zložená váza drží na závite pohromade<br/>• dotiahnutie goliera doťahuje aj krúžok (ľavotočivý čap, v5.1)<br/>• rozoberateľná a opraviteľná<br/>• parametrický model – rýchla úprava rozmerov<br/>• dva spôsoby použitia – váza aj stojan na ceruzky<br/>• závit tesnil už na prvom prototype ([K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md)) | **Slabé stránky**<br/>• tesnosť výstupku plast na plast zatiaľ neoverená<br/>• skladanie trvá dlhšie ako pri bajonete (2–3 otáčky namiesto 30°)<br/>• ľavotočivý čap – pri montáži treba krúžok otáčať opačne ako zvyčajne<br/>• naplnená váza je ťažká hore<br/>• závit sa môže opakovaným skladaním opotrebovať<br/>• dlhá tlač jedného kusu |
-| **Externé** | **Príležitosti**<br/>• predaj cez e-shop s tlačou na objednávku<br/>• ľudia v bytoch a na internátoch s obmedzeným priestorom<br/>• princíp tesnenia uzáveru PET fľaše je overený v bežných výrobkoch<br/>• tesniace prípravky určené pre 3D tlač (dichtol AM Hydro) | **Hrozby**<br/>• lacné bežné vázy v obchodoch<br/>• kvalita závitov závisí od tlačiarne<br/>• cena tesniaceho prípravku a kvalitnej tlačiarne |
+| **Interné** | **Silné stránky**<br/>• šetrí miesto – zložená menej ako polovica výšky (85 / 197 mm)<br/>• bez gumy – menej dielov, nič na vyrezanie<br/>• tlač bez podpier<br/>• zložená váza drží na závite pohromade<br/>• dotiahnutie goliera doťahuje aj krúžok (ľavotočivý čap, v5.1)<br/>• rozoberateľná a opraviteľná<br/>• parametrický model – rýchla úprava rozmerov<br/>• dva spôsoby použitia – váza aj stojan na ceruzky<br/>• závit tesnil už na prvom prototype ([K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md))<br/>• kvalitná tlač a pevné závity na prototype v5.1 ([K863008](../../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md))<br/>• golierik na pätke zachytí presak (v5.2) | **Slabé stránky**<br/>• spoje aj stena prototypu v5.1 presakovali – nutný náter<br/>• ľavotočivý čap sa pri doťahovaní goliera zakrúti až príliš<br/>• skladanie trvá dlhšie ako pri bajonete (2–3 otáčky namiesto 30°)<br/>• ľavotočivý čap – pri montáži treba krúžok otáčať opačne ako zvyčajne<br/>• naplnená váza je ťažká hore<br/>• závit sa môže opakovaným skladaním opotrebovať<br/>• dlhá tlač jedného kusu |
+| **Externé** | **Príležitosti**<br/>• predaj cez e-shop s tlačou na objednávku<br/>• ľudia v bytoch a na internátoch s obmedzeným priestorom<br/>• princíp tesnenia uzáveru PET fľaše je overený v bežných výrobkoch<br/>• tesniace prípravky určené pre 3D tlač (dichtol AM Hydro) | **Hrozby**<br/>• lacné bežné vázy v obchodoch<br/>• kvalita závitov závisí od tlačiarne<br/>• cena tesniaceho prípravku a kvalitnej tlačiarne<br/>• náter nemusí utesniť spoje – zostáva len zachytiť vodu |
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../../index.md)

@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "06.Reportings"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Stavové správy projektu – čo je hotové, problémy a ďalšie kroky."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 15:56"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -136,6 +136,32 @@ fm_reserved2: ""
 # Reportings
 
 Stavové správy – najnovšia hore.
+
+## 📅 Stav k 5. 12. 2026
+
+### ✅ Hotovo
+
+- **druhý vytlačený prototyp (v5.1)** ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) –
+  tlač vizuálne dobrá, závity po zakrútení veľmi pevné,
+- nákres prototypu v5.1 s ľavotočivým čapom a návrh golierika na pätke,
+- **revízia v5.2** ([K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)) – golierik na pätke
+  spodku a na doske prototypu v modeli (`prototyp-v5.2/`), STL
+  spodku a spodného dielu prototypu v5.2,
+- Reflexia, Project Outcomes, Final Presentation (slajdy), odhad času,
+  aktualizácia 7Ds a študentských výstupov.
+
+### ⚠️ Problémy
+
+- **spoje vodu neudržali** (T17),
+- **stena presakovala** (T12) – na prvom prototype bola tesná,
+- ľavotočivý čap sa zakrútil až príliš (T18).
+
+### ⏭️ Ďalej
+
+- náter dielov, tlač spodného dielu prototypu v5.2,
+- testy T21–T24, potom celá váza (T14),
+- fotky prototypu v5.1 do K863008, Project Outcomes a Final Presentation
+  (slajd 10).
 
 ## 📅 Stav k 1. 12. 2026
 

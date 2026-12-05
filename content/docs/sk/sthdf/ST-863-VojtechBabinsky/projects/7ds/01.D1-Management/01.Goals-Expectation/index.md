@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "01.Goals Expectation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Cieľ projektu – dokumentácia ako launchpad na prototyp a výrobu, požiadavky na vázu a ich stav v návrhu v5.2, kritériá úspechu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -144,22 +144,25 @@ a následne vyrábať.
 
 ## 📋 Požiadavky na vázu
 
-| Požiadavka | Hodnota | Stav v návrhu v5.1 |
+| Požiadavka | Hodnota | Stav v návrhu v5.2 |
 | ---------- | ------- | ---------------- |
 | Konštrukcia | teleskopická, 3 segmenty | ✅ |
 | Zaistenie | segmenty pevne spojené vo vysunutej polohe | ✅ závit – golier sa naskrutkuje na krúžok |
-| Tesnenie | spoj nepresakuje | ✅ tesniaci výstupok plast na plast, bez gumy |
+| Tesnenie | spoj nepresakuje | ❌ prototyp v5.1: spoje vodu neudržali ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) – náter, overí T22 |
+| Vodotesnosť steny | stena nepresakuje | ❌ prototyp v5.1: stena presakovala – náter, overí T21 |
+| Ochrana stola | voda, ktorá pretečie, sa nedostane na stôl | ✅ návrh v5.2: golierik na pätke ([K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)), overí T23 |
 | Výška vysunutá | najviac 20 cm | ✅ 197 mm |
 | Vnútorný priemer najväčšieho segmentu | najviac 10 cm | ✅ 92,8 mm |
 | Architektúra | najväčší segment hore | ✅ |
-| Dekorácia | na vonkajšej strane | ➖ vo v5.1 vrch bez srdiečok (v4–v5: 9 srdiečok), v modeli voliteľné |
+| Dekorácia | na vonkajšej strane | ➖ od v5.1 vrch bez srdiečok (v4–v5: 9 srdiečok), v modeli voliteľné |
 
 Pôvodná požiadavka na zaistenie bola **bajonetový zámok** – prvotné
 riešenie vo verziách v1–v4. Vo v5 ho nahradil závit, ktorý drží vázu
 pohromade aj v zloženej polohe. Vo v5.1 má čap krúžku ľavotočivý
 závit, aby ho dotiahnutie goliera nepovoľovalo. Tesnenie sa vyvíjalo od O-krúžkov (v3)
-cez ploché podložky (v4) po tesniaci výstupok (v5). Dôvody sú
-v [Decisions](../04.Decisions/index.md).
+cez ploché podložky (v4) po tesniaci výstupok (v5). Druhý prototyp
+(v5.1) vodu neudržal, preto v5.2 počíta s náterom a golierikom na
+pätke. Dôvody sú v [Decisions](../04.Decisions/index.md).
 
 ## ✅ Kritériá úspechu
 

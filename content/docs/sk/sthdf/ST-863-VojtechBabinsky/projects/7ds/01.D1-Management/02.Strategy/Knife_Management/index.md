@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "Knife Management"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Zoznam KNIFE projektu (K863001–K863009), pravidlá a postup ich tvorby."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -149,6 +149,8 @@ použiteľné príspevky. 7Ds na ne odkazuje.
 | [K863005](../../../../../../../knifes/K863005-prvy-prototyp-spoja/index.md) | Prvý vytlačený prototyp spoja | výsledky prvého testu tesnosti |
 | [K863006](../../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) | Teleskopická váza v5 | závitové spoje bez gumy, prototyp v plnej veľkosti |
 | [K863007](../../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | Teleskopická váza v5.1 | ľavotočivý čap krúžku, vrch bez srdiečok |
+| [K863008](../../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) | Druhý vytlačený prototyp spoja (v5.1) | výsledky testu tesnosti, nákres prototypu, návrh golierika |
+| [K863009](../../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md) | Teleskopická váza v5.2 | golierik na pätke, export STL |
 
 ## 📏 Pravidlá
 
@@ -166,7 +168,7 @@ použiteľné príspevky. 7Ds na ne odkazuje.
 ## ⚙️ Postup
 
 ```bash
-make knifes-new id=K863008 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
+make knifes-new id=K863010 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
 make SY01-sync-content   # pregeneruje prehľady KNIFE a skopíruje obsah
 make dev
 ```

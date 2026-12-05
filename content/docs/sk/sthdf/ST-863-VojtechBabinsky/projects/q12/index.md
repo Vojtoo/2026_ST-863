@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "q12"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Šablóna Q12 – nepoužitá, projekt teleskopickej vázy je vedený cez 7Ds."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 15:28"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "backlog"
@@ -134,6 +134,9 @@ fm_reserved2: ""
 <!-- SDLC_INSTANCE_ID: ST-863-VojtechBabinsky -->
 
 # Q12-Tvelwe quadrants for starting our business 
+
+> ℹ️ **Nepoužité.** Projekt teleskopickej vázy je vedený cez
+> [7Ds](../7ds/index.md). Šablóna zostáva podľa štruktúry kurzu.
 - [Q12-Tvelwe quadrants for starting our business](./01.ProductServiceLifeCycle/index.md)
 
 ## Navigácia

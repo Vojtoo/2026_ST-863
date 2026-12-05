@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "03.Questions"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Otvorené a zodpovedané otázky k návrhu teleskopickej vázy."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -135,24 +135,28 @@ fm_reserved2: ""
 
 # Questions
 
-Otvorené otázky k návrhu v5.1. Väčšinu zodpovie prototyp spoja v plnej
-veľkosti ([D6](../../06.D6-Verification-Testing/index.md)).
+Otvorené otázky k návrhu v5.2. Väčšinu zodpovie natretý prototyp spoja
+v plnej veľkosti ([D6](../../06.D6-Verification-Testing/index.md)).
 
 | # | Otázka | Ako ju zodpovedať | Test |
 | - | ------ | ----------------- | ---- |
-| 1 | Tesní tesniaci výstupok plast na plast? | prototyp v5.1 s vodou na utierke | T17 |
-| 2 | Sedí vôľa závitu `tc` = 0,35 mm na použitú tlačiareň? | naskrutkovanie goliera rukou | T16 |
-| 3 | Drží ľavotočivý krúžok pri dotiahnutí aj odskrutkovaní goliera? Stačí teflónová páska? | opakované zaskrutkovanie a odskrutkovanie goliera | T18 |
-| 4 | Drží zložená váza pevne na závitovom páse? | zloženie, otočenie hore nohami | T19 |
-| 5 | Vydrží závit opakované skladanie? | opakované zaskrutkovanie a odskrutkovanie | T20 |
-| 6 | Vydrží stena bez presaku aj niekoľko hodín? | test cez noc na papierovej utierke | T12 |
-| 7 | Je naplnená váza stabilná, keď je najširší segment hore? | celá váza s vodou | T14 |
+| 1 | Utesní náter stenu? | natretý prototyp cez noc na utierke | T21 |
+| 2 | Utesní náter aj spoje? | natretý prototyp, golier ruka-tesno | T22 |
+| 3 | Zachytí golierik všetku vodu, ktorá pretečie? | prototyp v5.2 s vodou na utierke | T23 |
+| 4 | Prečo stena prvého prototypu tesnila a druhého nie? | porovnať filament a nastavenia tlače | – |
+| 5 | Sedí vôľa závitu `tc` = 0,35 mm na použitú tlačiareň? | naskrutkovanie goliera rukou | T16 |
+| 6 | Zostane ľavotočivý krúžok primerane dotiahnutý, ak sa golier doťahuje len ruka-tesno? | opakované zaskrutkovanie a odskrutkovanie goliera | T18, T20 |
+| 7 | Drží zložená váza pevne na závitovom páse? | zloženie, otočenie hore nohami | T19 |
+| 8 | Vydrží závit opakované skladanie? | opakované zaskrutkovanie a odskrutkovanie | T20 |
+| 9 | Je naplnená váza stabilná, keď je najširší segment hore? | celá váza s vodou | T14 |
 
 ## ✔️ Zodpovedané alebo neaktuálne
 
 | Otázka | Odpoveď |
 | ------ | ------- |
-| Povoľuje dotiahnutie goliera krúžok? | vo v5 áno (dva pravotočivé závity v sérii) – v5.1 má ľavotočivý čap |
+| Povoľuje dotiahnutie goliera krúžok? | vo v5 áno (dva pravotočivé závity v sérii) – v5.1 má ľavotočivý čap; na prototype sa nepovolil, ale zakrútil až príliš (T18) |
+| Tesní tesniaci výstupok plast na plast? | nie – prototyp v5.1 vodu neudržal (T17) |
+| Vydrží stena bez presaku? | nie – stena prototypu v5.1 presakovala (T12) |
 | Tesní závit krúžku bez gumy? | áno – prvý prototyp (T07) |
 | Tesní bajonetový spoj bez tesnenia? | nie – prvý prototyp (T08) |
 | Ktorá guma je lepšia na podložku? | neaktuálne – v5 nemá gumu |

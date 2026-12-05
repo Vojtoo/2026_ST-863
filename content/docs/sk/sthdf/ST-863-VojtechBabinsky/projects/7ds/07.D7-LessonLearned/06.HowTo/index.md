@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "06.HowTo"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Krátke návody – náter, test tesnosti, montáž prototypu, export STL, nový KNIFE, príprava fotiek."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-01 16:49"
+modified: "2026-12-05 16:00"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -142,14 +142,24 @@ Krátke návody na úlohy, ktoré sa v projekte opakujú.
 Dvojkrokový postup (najprv závit čapu a stena, potom spoj s výstupkom)
 je v [D6 – Verification & Testing](../../06.D6-Verification-Testing/index.md).
 
-## 🔩 Zložiť prototyp spoja v5.1
+## 🧴 Natrieť diely impregnáciou
+
+1. Diely očistiť a odmastiť.
+2. Natrieť dichtol AM Hydro štetcom alebo ponorením – povrch má zostať
+   mokrý aspoň 5 minút ([K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
+3. Natrieť vnútro segmentov, vonkajšiu stenu aj misku golierika.
+4. **Závity a tesniaci výstupok** len opatrne alebo vynechať – vôľa
+   závitu je 0,35 mm, hrot výstupku 0,5 mm.
+5. Nechať vyschnúť a test tesnosti zopakovať (T21–T23).
+
+## 🔩 Zložiť prototyp spoja v5.1 a v5.2
 
 1. Spodný diel položiť pätkou dole, horný diel nasunúť zhora.
 2. Na čap krúžku namotať teflónovú pásku v smere doťahovania (čap je
    ľavotočivý – opačne ako zvyčajne), krúžok vložiť cez otvor
    a zaskrutkovať do spodného dielu **proti smeru hodinových ručičiek**.
 3. **Vysunuté:** horný diel vytiahnuť hore a naskrutkovať na krúžok
-   (2–3 otáčky, ruka-tesno).
+   (2–3 otáčky, **len ruka-tesno** – doťahuje aj ľavotočivý čap).
 4. **Zložené:** horný diel odskrutkovať, zasunúť dole a naskrutkovať na
    pás nad pätkou (1–2 otáčky).
 
@@ -172,7 +182,7 @@ openscad -o test_ring.stl -D 'part="test_ring"' vaza_v5_zavit.scad
 ## 📝 Pridať KNIFE a zobraziť ho lokálne
 
 ```bash
-make knifes-new id=K863007 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
+make knifes-new id=K863010 name=nazov-priecinka title="Názov KNIFE" LOCALE=sk
 make SY01-sync-content   # skopíruje content/docs do Docusaurusu, pregeneruje prehľady
 make dev                 # http://localhost:3000
 ```
