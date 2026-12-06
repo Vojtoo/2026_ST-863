@@ -242,14 +242,31 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 7 · K863006 – v5: závitové spoje bez gumy
+## 7 · K863005 – Prvý prototyp zblízka
+
+- **Golier s L-drážkami** – na vnútornom golieri horného dielu sú vidieť
+  vstupy L-drážok bajonetu.
+- ⚠️ **Defekt kolíka z tlače** – kolík bajonetu pod prírubou sa bez podpier
+  nevytlačil čisto (šípka).
+- ✅ **Po orezaní sa zamkne** – po orezaní kolíka nožíkom sa bajonet dá
+  zamknúť.
+
+![Horný diel – vstupy L-drážok na golieri, dole spodný diel s krúžkom](../../../../knifes/K863005-prvy-prototyp-spoja/img/02-prototyp-golier-l-drazky.jpg)
+
+![Spodný diel s krúžkom – šípka ukazuje defekt na kolíku bajonetu pod prírubou](../../../../knifes/K863005-prvy-prototyp-spoja/img/03-kolik-pod-prirubou.jpg)
+
+![Ten istý diel po orezaní kolíka nožíkom – bajonet sa dá zamknúť](../../../../knifes/K863005-prvy-prototyp-spoja/img/04-kolik-po-orezani.jpg)
+
+---
+
+## 8 · K863006 – v5: závitové spoje bez gumy
 
 [K863006 – Teleskopická váza v5](../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md)
 
 - Bajonet aj gumu nahradil **závit**: golier na krúžku 3 otáčky (vysunutá váza),
   na páse 2 otáčky (zložená váza drží).
 - Tesniť má **V-výstupok 0,5 mm** pod prírubou – plast na plast
-  (na prototype v5.1 netesnil, slajd 8).
+  (na prototype v5.1 netesnil, slajd 9).
 - Lichobežníkový závit 45°, stúpanie 3 mm, vôľa 0,35 mm, tlač bez podpier.
 - Prototyp spoja už **v plnej veľkosti** (Ø 72 / 84,8 mm).
 
@@ -257,7 +274,7 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 8 · K863008 – Druhý vytlačený prototyp (v5.1)
+## 9 · K863008 – Druhý vytlačený prototyp (v5.1)
 
 [K863008 – Druhý vytlačený prototyp spoja](../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)
 
@@ -270,11 +287,11 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 **Riešenie:** náter. **Čiastočná mitigácia:** golierik na pätke.
 
-![Nákres prototypu v5.1 – rez spojom s cestami úniku vody a výsledok testu](../../../../knifes/K863008-druhy-prototyp-v5-1/img/01-prototyp-v5-1-nakres.png)
+![Model druhého prototypu – spodný diel, krúžok a horný diel; spoj vysunutý a zložený](./img/prototyp-2-model.png)
 
 ---
 
-## 9 · K863009 – v5.2: golierik na pätke
+## 10 · K863009 – v5.2: golierik na pätke
 
 [K863009 – Teleskopická váza v5.2](../../../../knifes/K863009-vaza-v5-2-golierik/index.md)
 
@@ -290,7 +307,7 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 10 · Výsledný návrh – váza v5.2
+## 11 · Výsledný návrh – váza v5.2
 
 | Čo | Hodnota |
 |---|---|
@@ -306,7 +323,7 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 11 · Výsledok – plán vs. dodané
+## 12 · Výsledok – plán vs. dodané
 
 Vývoj spoja: **bajonet + O-krúžky (v1–v3)** → ploché podložky (v4) →
 *prototyp 1* → **závit bez gumy (v5, v5.1)** →
@@ -324,7 +341,7 @@ Detail: [Project Outcomes](../project-outcomes/index.md)
 
 ---
 
-## 12 · Poučenia
+## 13 · Poučenia
 
 1. **Prototypy tlačiť skôr** – až tlač ukáže skutočné vlastnosti dielu.
 2. **Dobre vytlačené ≠ vodotesné** – stena raz tesnila, raz nie.
@@ -337,7 +354,7 @@ Detail: [Project Outcomes](../project-outcomes/index.md)
 
 ---
 
-## 13 · Stav vázy a výzva
+## 14 · Stav vázy a výzva
 
 - dokumentácia je hotová – podľa nej sa dá váza vytlačiť a zložiť,
 - **váza nefunguje** – spoje aj stena presakujú, náter a golierik
@@ -350,12 +367,11 @@ stačí pridať ako KNIFE.
 
 ---
 
-## 14 · Demo a otázky
+## 15 · Ďakujem za pozornosť
 
-- prototyp naživo – vysunutie, zaskrutkovanie goliera **ruka-tesno**,
-  zloženie,
-- golierik ukázať na nákrese (slajd 9),
-- otázky.
+**Vojtech Babinský** · STHDF 2026 · projekt 863
+
+[github.com/Vojtoo/2026_ST-54](https://github.com/Vojtoo/2026_ST-54)
 
 ---
 
@@ -364,10 +380,10 @@ stačí pridať ako KNIFE.
 | Slajdy | Obsah | Čas |
 |---|---|---|
 | 1–2 | úvod, problém | ~1,5 min |
-| 3–7 | prvotný návrh a zmeny (K863001, K863003–K863006) | ~3 min |
-| 8–9 | druhý prototyp a golierik (K863008, K863009) | ~2,5 min |
-| 10 | výsledný návrh – váza v5.2 | ~1 min |
-| 11–14 | výsledok, poučenia, stav vázy, demo | ~2,5 min |
+| 3–8 | prvotný návrh, prvý prototyp a v5 (K863001, K863003–K863006) | ~3,5 min |
+| 9–10 | druhý prototyp a golierik (K863008, K863009) | ~2,5 min |
+| 11 | výsledný návrh – váza v5.2 | ~1 min |
+| 12–15 | výsledok, poučenia, stav vázy, poďakovanie | ~2 min |
 | **spolu** | | **~10,5 min** |
 
 ## 🧩 Príloha – výstupy podľa V-modelu
