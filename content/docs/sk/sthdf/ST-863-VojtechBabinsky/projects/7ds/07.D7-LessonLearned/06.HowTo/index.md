@@ -152,12 +152,18 @@ je v [D6 – Verification & Testing](../../06.D6-Verification-Testing/index.md).
    závitu je 0,35 mm, hrot výstupku 0,5 mm.
 5. Nechať vyschnúť a test tesnosti zopakovať (T21–T23).
 
+## 🏺 Zložiť celú vázu
+
+Návod krok za krokom – diely, smer otáčania, zostavenie, vysunutie,
+zloženie, rozobratie a problémy – je v
+[D5 – Implementation](../../05.D5-Implementation/index.md), sekcia Montáž.
+
 ## 🔩 Zložiť prototyp spoja v5.1 a v5.2
 
 1. Spodný diel položiť pätkou dole, horný diel nasunúť zhora.
-2. Na čap krúžku namotať teflónovú pásku v smere doťahovania (čap je
-   ľavotočivý – opačne ako zvyčajne), krúžok vložiť cez otvor
-   a zaskrutkovať do spodného dielu **proti smeru hodinových ručičiek**.
+2. Krúžok vložiť cez otvor a zaskrutkovať do spodného dielu **proti
+   smeru hodinových ručičiek** (čap je ľavotočivý), len ruka-tesno.
+   Teflónová páska na čape je voliteľná – na prototypoch nebola.
 3. **Vysunuté:** horný diel vytiahnuť hore a naskrutkovať na krúžok
    (2–3 otáčky, **len ruka-tesno** – doťahuje aj ľavotočivý čap).
 4. **Zložené:** horný diel odskrutkovať, zasunúť dole a naskrutkovať na

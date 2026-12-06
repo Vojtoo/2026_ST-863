@@ -137,6 +137,21 @@ fm_reserved2: ""
 
 Stavové správy – najnovšia hore.
 
+## 📅 Stav k 6. 12. 2026
+
+### ✅ Hotovo
+
+- návod na montáž krok za krokom v [D5](../../05.D5-Implementation/index.md) –
+  diely, smer otáčania, zostavenie, vysunutie, zloženie, rozobratie,
+- kritériá úspechu dokumentácie splnené, prvé čiastočne
+  ([Goals](../01.Goals-Expectation/index.md)).
+
+### ⚠️ Stav vázy
+
+- váza **nie je funkčná** – prototyp v5.1 presakoval spojmi aj stenou,
+  riešenie v5.2 (náter, golierik) nebolo vyskúšané,
+- vývoj vázy sa uzatvára dokumentáciou v5.2, výroba sa neplánuje.
+
 ## 📅 Stav k 5. 12. 2026
 
 ### ✅ Hotovo
@@ -155,13 +170,6 @@ Stavové správy – najnovšia hore.
 - **spoje vodu neudržali** (T17),
 - **stena presakovala** (T12) – na prvom prototype bola tesná,
 - ľavotočivý čap sa zakrútil až príliš (T18).
-
-### ⏭️ Ďalej
-
-- náter dielov, tlač spodného dielu prototypu v5.2,
-- testy T21–T24, potom celá váza (T14),
-- fotky prototypu v5.1 do K863008, Project Outcomes a Final Presentation
-  (slajd 10).
 
 ## 📅 Stav k 1. 12. 2026
 

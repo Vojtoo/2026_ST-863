@@ -148,9 +148,9 @@ a následne vyrábať.
 | ---------- | ------- | ---------------- |
 | Konštrukcia | teleskopická, 3 segmenty | ✅ |
 | Zaistenie | segmenty pevne spojené vo vysunutej polohe | ✅ závit – golier sa naskrutkuje na krúžok |
-| Tesnenie | spoj nepresakuje | ❌ prototyp v5.1: spoje vodu neudržali ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) – náter, overí T22 |
-| Vodotesnosť steny | stena nepresakuje | ❌ prototyp v5.1: stena presakovala – náter, overí T21 |
-| Ochrana stola | voda, ktorá pretečie, sa nedostane na stôl | ✅ návrh v5.2: golierik na pätke ([K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)), overí T23 |
+| Tesnenie | spoj nepresakuje | ❌ prototyp v5.1: spoje vodu neudržali ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) – navrhnutý náter, neoverený (T22) |
+| Vodotesnosť steny | stena nepresakuje | ❌ prototyp v5.1: stena presakovala – navrhnutý náter, neoverený (T21) |
+| Ochrana stola | voda, ktorá pretečie, sa nedostane na stôl | ✅ návrh v5.2: golierik na pätke ([K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)), na tlači neoverený (T23) |
 | Výška vysunutá | najviac 20 cm | ✅ 197 mm |
 | Vnútorný priemer najväčšieho segmentu | najviac 10 cm | ✅ 92,8 mm |
 | Architektúra | najväčší segment hore | ✅ |
@@ -166,8 +166,10 @@ pätke. Dôvody sú v [Decisions](../04.Decisions/index.md).
 
 ## ✅ Kritériá úspechu
 
-- [ ] podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez ďalších
-  otázok na autora,
+- <span title="čiastočne splnené" style={{display: 'inline-block', width: '0.85em', height: '0.85em', lineHeight: '0.85em', marginRight: '0.3em', borderRadius: '3px', background: '#e6a700', color: '#fff', fontWeight: 700, textAlign: 'center', verticalAlign: '-0.1em'}}>−</span>podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez
+  ďalších otázok na autora – **čiastočne**: montáž je jednoduchá a návod
+  krok za krokom je v [D5](../../05.D5-Implementation/index.md), podľa
+  dokumentácie však vázu nikto iný nezostavoval,
 - [x] dokumentácia obsahuje všetky súbory na tlač (STL, `.scad`)
   a kompletný kusovník ([D5](../../05.D5-Implementation/index.md)),
 - [x] je popísaný postup testovania tesnosti a spoja
@@ -175,6 +177,13 @@ pätke. Dôvody sú v [Decisions](../04.Decisions/index.md).
 - [x] sú zmapované riziká a možnosti utesnenia pre výrobu
   ([Risks](../04.Decisions/04.Risks/index.md),
   [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md)).
+
+Kritériá sa týkajú dokumentácie – tri sú splnené, prvé čiastočne. **Samotná váza však
+funkčná nie je** – prototyp v5.1 presakoval spojmi aj stenou
+([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) a riešenie vo v5.2 (náter, golierik)
+nebolo vyskúšané. Funkčný produkt by potreboval ďalší vývoj, projekt
+sa však uzatvára dokumentáciou v5.2. Možné kroky pre nasledovníka sú
+v [Next Steps](../../07.D7-LessonLearned/05.NextSteps/index.md).
 
 Merateľné ciele: [Measures](../04.Decisions/05.Measures/index.md)
 

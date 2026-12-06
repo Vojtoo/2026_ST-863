@@ -172,13 +172,13 @@ tesnenia nie.
 | ID | Čo sa overuje | Metóda | Očakávaný výsledok | Výsledok |
 | -- | ------------- | ------ | ------------------ | -------- |
 | T15 | Limity v5 a v5.1 – vnútorný Ø, výška, zloženie, dosah goliera k výstupku | `assert` v modeli | model sa vygeneruje bez chyby | ✅ 92,8 mm, 197 mm |
-| T16 | Golier sa dá naskrutkovať na krúžok rukou (vôľa `tc` 0,35 mm) | prototyp v5.1 | 2–3 otáčky bez drhnutia | ⏳ |
+| T16 | Golier sa dá naskrutkovať na krúžok rukou (vôľa `tc` 0,35 mm) | prototyp v5.1 | 2–3 otáčky bez drhnutia | ➖ nezaznamenané |
 | T17 | Tesnosť spoja s tesniacim výstupkom | prototyp v5.1, voda | suchá utierka | ❌ spoje vodu neudržali ([K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)) |
 | T18 | Krúžok sa pri dotiahnutí ani odskrutkovaní goliera neuvoľní (ľavotočivý čap) | prototyp v5.1 | krúžok zostane pevne v spodnom diele | ⚠️ nepovolil sa, ale ľavotočivý čap sa zakrútil až príliš |
-| T19 | Zložená poloha drží na závitovom páse | prototyp v5.1 | diely nie sú rozhegané | ⏳ |
-| T20 | Opakované skladanie | prototyp v5.1, opakovane zaskrutkovať a odskrutkovať | závit bez poškodenia, spoj stále tesní | ⏳ |
+| T19 | Zložená poloha drží na závitovom páse | prototyp v5.1 | diely nie sú rozhegané | ➖ nezaznamenané |
+| T20 | Opakované skladanie | prototyp v5.1, opakovane zaskrutkovať a odskrutkovať | závit bez poškodenia, spoj stále tesní | ➖ nezaznamenané |
 | T12 | Tesnosť steny | prototyp v5.1, voda na utierke | suchá utierka | ❌ stena presakovala – zhoršenie oproti prvému prototypu (T09) |
-| T14 | Celá váza: vysunutie, zloženie, stabilita s vodou | celá váza v5.2, natretá | nepreteká mimo golierika, neprevráti sa | ⏳ |
+| T14 | Celá váza: vysunutie, zloženie, stabilita s vodou | celá váza v5.2, natretá | nepreteká mimo golierika, neprevráti sa | ➖ netestované |
 
 Druhý prototyp: tlač vizuálne dobrá, závity po zakrútení veľmi pevné.
 Výsledky T17 a T12 viedli k náteru a golieriku na pätke (v5.2).
@@ -187,10 +187,13 @@ Výsledky T17 a T12 viedli k náteru a golieriku na pätke (v5.2).
 
 | ID | Čo sa overuje | Metóda | Očakávaný výsledok | Výsledok |
 | -- | ------------- | ------ | ------------------ | -------- |
-| T21 | Tesnosť steny po nátere | natretý prototyp, cez noc na utierke | suchá stena | ⏳ |
-| T22 | Tesnosť spojov po nátere | natretý prototyp, golier ruka-tesno, cez noc | suchý spoj | ⏳ |
-| T23 | Golierik zachytí presak | prototyp v5.2 s vodou na utierke | mimo golierika sucho | ⏳ |
-| T24 | Golierik neprekáža pri skladaní | prototyp v5.2, zložená poloha; `assert` v modeli | horný diel sa zmestí, dá sa uchopiť | ⏳ (model: medzera 4,7 mm) |
+| T21 | Tesnosť steny po nátere | natretý prototyp, cez noc na utierke | suchá stena | ➖ netestované |
+| T22 | Tesnosť spojov po nátere | natretý prototyp, golier ruka-tesno, cez noc | suchý spoj | ➖ netestované |
+| T23 | Golierik zachytí presak | prototyp v5.2 s vodou na utierke | mimo golierika sucho | ➖ netestované |
+| T24 | Golierik neprekáža pri skladaní | prototyp v5.2, zložená poloha; `assert` v modeli | horný diel sa zmestí, dá sa uchopiť | ➖ netestované (model: medzera 4,7 mm) |
+
+Prototyp v5.2 ani celá váza neboli vytlačené – testy T14 a T21–T24
+neprebehli.
 
 ## 🧪 Postup testu tesnosti (v5.1)
 

@@ -157,12 +157,12 @@ prototypov nie je zapísaný.
 | Položka | Stav |
 | ------- | ---- |
 | Filament (návrh: PETG) | ✅ oba prototypy |
-| dichtol AM Hydro (náter) | ⏳ navrhnutý po prototype v5.1, zatiaľ nevyskúšaný – od 24,94 € / 0,25 l |
-| Teflónová páska | ⏳ v návode na čap krúžku, na prototypoch nepoužitá |
+| dichtol AM Hydro (náter) | ➖ navrhnutý po prototype v5.1, nevyskúšaný – od 24,94 € / 0,25 l |
+| Teflónová páska | ➖ voliteľná na čap krúžku, na prototypoch nepoužitá |
 
 Od v5 netreba žiadnu gumu ani O-krúžky. Vrch je od v5.1 bez srdiečok,
 takže odpadá natieranie srdiečok. Po druhom prototype sa náter javí ako
-nutný – stena aj spoje presakovali –, zatiaľ však nebol vyskúšaný.
+nutný – stena aj spoje presakovali –, nebol však vyskúšaný.
 
 ### Materiál v návrhoch predchádzajúcich verzií
 

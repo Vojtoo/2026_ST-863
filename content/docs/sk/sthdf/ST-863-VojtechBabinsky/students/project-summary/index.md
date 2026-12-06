@@ -213,8 +213,9 @@ návrhu.
 
 **Ako spoznáme, že je projekt úspešný:**
 
-- [ ] podľa dokumentácie sa dá **vytlačiť a zložiť prototyp** bez
-  ďalších otázok na autora,
+- <span title="čiastočne splnené" style={{display: 'inline-block', width: '0.85em', height: '0.85em', lineHeight: '0.85em', marginRight: '0.3em', borderRadius: '3px', background: '#e6a700', color: '#fff', fontWeight: 700, textAlign: 'center', verticalAlign: '-0.1em'}}>−</span>podľa dokumentácie sa dá **vytlačiť a zložiť prototyp** bez
+  ďalších otázok na autora – čiastočne, návod na montáž je
+  v [D5](../../projects/7ds/05.D5-Implementation/index.md), nikto iný ho však nevyskúšal,
 - [x] dokumentácia obsahuje **všetky súbory** na tlač (STL, `.scad`)
   a **kompletný kusovník**,
 - [x] je popísaný **postup testovania** tesnosti a spoja,
@@ -228,7 +229,7 @@ návrhu.
 | Spoj         | závit – golier sa naskrutkuje na krúžok, čap krúžku ľavotočivý (v5.1); prvotné riešenie: bajonet s pootočením o 30° |
 | Tesnenie     | tesniaci výstupok pod prírubou, plast na plast, bez gumy; na prototype v5.1 netesnil → náter |
 | Zložená poloha | golier sa zaskrutkuje na závitový pás nad pätkou                 |
-| Vodotesnosť  | PETG; stena prototypu v5.1 presakovala → navrhnutý náter (napr. dichtol AM Hydro), zatiaľ nevyskúšaný |
+| Vodotesnosť  | PETG; stena prototypu v5.1 presakovala → navrhnutý náter (napr. dichtol AM Hydro), nevyskúšaný |
 | Ochrana stola | golierik na pätke Ø 107 / 113 mm zachytí vodu, ktorá pretečie (v5.2) |
 | Rozmery      | 197 mm vysunutá, 85 mm zložená, pätka 116 mm s golierikom          |
 | Dekorácia    | vo v5.1 bez srdiečok (v4–v5: 9 srdiečok na natretie), v modeli voliteľné |
@@ -261,9 +262,6 @@ návrhu.
   - [x] Tlač a test prototypu v5.1 – vodu neudržal (K863008)
   - [x] Návrh v5.2 – golierik na pätke (K863009)
   - [x] Export STL v5.2 – spodok a spodný diel prototypu s golierikom
-  - [ ] Náter a test natretého prototypu v5.2 (T21–T24)
-  - [ ] Tlač a náter celej vázy
-  - [ ] Kontrola – prejsť dokumentáciu očami niekoho, kto vázu nevidel
   - [x] Pitch a Final Presentation – markdown slajdy
   - [ ] Prednesenie prezentácie (január 2027)
 
@@ -323,10 +321,10 @@ nadväzujú.
 | Krúžok sa uvoľní pri doťahovaní goliera  | spoj netesní                  | ľavotočivý čap krúžku (v5.1), teflónová páska       |
 | Naplnená váza je ťažká hore              | prevrátenie                   | pätka Ø 116 mm s vysokou výplňou                    |
 
-**Závislosti:** prístup k 3D tlačiarni, filament PETG; na ďalší test
-tesniaci náter (impregnácia).
+**Závislosti:** prístup k 3D tlačiarni, filament PETG, tesniaci
+náter (impregnácia).
 
-## 9️⃣ Reflexia a ďalšie kroky
+## 9️⃣ Reflexia
 
 **Čo sa očakáva naučiť:**
 
@@ -338,12 +336,6 @@ tesniaci náter (impregnácia).
 - testovanie na malom prototype pred tlačou celého výrobku,
 - vodotesnosť FDM výtlačkov v praxi – náter a zachytenie presaku
   (golierik, v5.2).
-
-**Ako by sa projekt mohol rozvíjať ďalej:**
-
-- predaj cez **e-shop** s tlačou na objednávku,
-- personalizácia – vlastný motív, farba, rozmer,
-- ďalšie veľkosti a varianty (napr. čisto stojan na ceruzky).
 
 ## Navigácia
 - [↩️ Späť](../index.md)

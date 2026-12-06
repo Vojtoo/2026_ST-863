@@ -150,17 +150,17 @@ výsledky z druhého prototypu (v5.1).
 | Tlač bez podpier | áno | áno (model) | ✅ návrh |
 | Krúžok pri doťahovaní goliera | dotiahnutie goliera krúžok doťahuje | prototyp v5.1: nepovolil sa, ale zakrútil sa až príliš | ⚠️ T18 |
 | Tesnosť závitu krúžok ↔ spodný diel | suchá utierka | prvý prototyp: bez presaku (krátkodobo) | ✅ |
-| Tesnosť spoja s výstupkom | suchá utierka po teste cez noc | prototyp v5.1: vodu neudržal | ❌ T17 → náter, ⏳ T22 |
-| Tesnosť steny | suchá utierka po teste cez noc | prvý prototyp: bez presaku (krátkodobo); prototyp v5.1: presakovala | ❌ T12 → náter, ⏳ T21 |
-| Voda mimo golierika | žiadna | – | ⏳ T23 |
-| Skladanie | rukou, bez náradia, 2–3 otáčky | – | ⏳ T16 |
-| Zložená poloha | váza nie je rozheganá | – | ⏳ T19 |
+| Tesnosť spoja s výstupkom | suchá utierka po teste cez noc | prototyp v5.1: vodu neudržal | ❌ T17 → náter, neoverený (T22) |
+| Tesnosť steny | suchá utierka po teste cez noc | prvý prototyp: bez presaku (krátkodobo); prototyp v5.1: presakovala | ❌ T12 → náter, neoverený (T21) |
+| Voda mimo golierika | žiadna | – | ➖ netestované (T23) |
+| Skladanie | rukou, bez náradia, 2–3 otáčky | – | ➖ nezaznamenané (T16) |
+| Zložená poloha | váza nie je rozheganá | – | ➖ nezaznamenané (T19) |
 
 ## 📝 Dokumentácia
 
 | Kritérium ([Goals](../../01.Goals-Expectation/index.md)) | Stav |
 | --------- | ---- |
-| Podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez otázok na autora | ⏳ overí kontrola niekým, kto vázu nevidel |
+| Podľa dokumentácie sa dá vytlačiť a zložiť prototyp bez otázok na autora | ⚠️ čiastočne – návod krok za krokom v [D5](../../../05.D5-Implementation/index.md), podľa dokumentácie vázu nikto iný nezostavoval |
 | Všetky súbory na tlač a kompletný kusovník | ✅ v5.2: model a STL spodku a spodného dielu prototypu v `prototyp-v5.2/`, ostatné STL z v5.1; kusovník v [D5](../../../05.D5-Implementation/index.md) |
 | Postup testovania tesnosti a spoja | ✅ [D6](../../../06.D6-Verification-Testing/index.md) |
 | Riziká a možnosti utesnenia | ✅ [Risks](../04.Risks/index.md), [K863003](../../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) |

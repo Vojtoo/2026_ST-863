@@ -26,7 +26,7 @@ dao: "sthdf"
 title: "05.NextSteps"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "Ďalšie kroky projektu a ich stav."
+description: "Možné ďalšie kroky pre nasledovníka – náter, dvojstenná stena, teflónová páska, golierik."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
@@ -135,26 +135,22 @@ fm_reserved2: ""
 
 # Next Steps
 
-| # | Krok | Výstup | Stav |
-| - | ---- | ------ | ---- |
-| 1 | Návrh v5 – závitové spoje bez gumy | [K863006](../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md) | ✅ |
-| 2 | Revízia v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok | [K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | ✅ |
-| 3 | STL všetkých dielov v5.1 a prototypu | `prototyp-v5.1/stl/` | ✅ |
-| 4 | Aktualizovať D3, D4, D5 a študentské výstupy na v5.1 | dokumentácia | ✅ |
-| 5 | Vytlačiť prototyp spoja v5.1 v plnej veľkosti (bez podpier) | 3 diely, [K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) | ✅ |
-| 6 | Testy T12, T17, T18 | spoje aj stena presakovali, čap sa zakrútil až príliš | ✅ |
-| 6.1 | Golierik na pätke v modeli (v5.2) | `prototyp-v5.2/vaza_v5_zavit.scad`, [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md) | ✅ |
-| 6.2 | Fotky prototypu v5.1 do K863008 | `img/` | ⏳ |
-| 6.3 | Export STL v5.2 – spodok a spodný diel prototypu | `prototyp-v5.2/stl/` | ✅ |
-| 6.4 | Náter (dichtol AM Hydro), tlač spodného dielu prototypu v5.2 | natretý prototyp | ⏳ |
-| 6.5 | Testy T21–T24, T16, T19, T20 | výsledky v [D6](../../06.D6-Verification-Testing/index.md) | ⏳ |
-| 7 | Podľa testu doladiť `tc`, prípadne `bead_h` | upravený `vaza_v5_zavit.scad` | ⏳ |
-| 8 | Vytlačiť a natrieť celú vázu v5.2 | hotová váza, test T14 | ⏳ |
-| 9 | Prejsť dokumentáciu očami niekoho, kto vázu nevidel | spätná väzba | ⏳ |
-| 10 | Project Outcomes, Final Presentation (slajdy), Reflexia | študentské výstupy | ✅ – fotky prototypu v5.1 doplniť (6.2) |
-| 11 | Prezentácia – prednesenie | slajdy hotové, prednesenie do januára | ⏳ |
+Vývoj vázy sa uzatvára návrhom v5.2. Váza vodu neudrží – prototyp v5.1
+presakoval spojmi aj stenou ([K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)). Kto chce
+na projekt nadviazať, môže skúsiť tieto kroky. Súbory na tlač sú
+v [D5](../../05.D5-Implementation/index.md), postupy testov v [D6](../../06.D6-Verification-Testing/index.md).
 
-Plán v čase: [Plans & Roadmaps](../../01.D1-Management/03.Plans-Roadmaps/index.md)
+| # | Krok | Čo rieši | Ako začať | Test |
+| - | ---- | -------- | --------- | ---- |
+| 1 | **Náter dichtol AM Hydro** | presak stenou aj spojmi | natrieť prototyp spoja – vnútro a stenu, závity a tesniaci výstupok len opatrne; postup v [How To](../06.HowTo/index.md), o prípravku [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md) | T21, T22 |
+| 2 | **Dvojstenná stena** | presak stenou bez chémie | v modeli navrhnúť stenu z dvoch samostatných stien; stena zhrubne, treba strážiť vnútorný priemer vrchu (limit 10 cm) – [K863003](../../../../../../knifes/K863003-vodotesnost-3d-tlace/index.md), možnosť B | ako T12 |
+| 3 | **Teflónová páska na závity** | presak závitom, povoľovanie krúžku | navinúť na ľavotočivý čap krúžku v smere doťahovania (opačne ako zvyčajne); vyskúšať aj na pravotočivý závit goliera – golier sa skrutkuje pri každom vysunutí, páska sa môže posúvať | T17, T18 |
+| 4 | **Golierik na pätke** | voda, ktorá pretečie, sa nedostane na stôl | vytlačiť spodný diel prototypu v5.2 – STL je hotové (`prototyp-v5.2/stl/prototyp/v5_plny_prototyp_1_spodok.stl`), návrh v [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md) | T23, T24 |
 
----
+Golierik vodu iba zachytí, presak nezastaví – má zmysel spolu
+s náterom, páskou alebo dvojstennou stenou.
+
+História projektu: [Plans & Milestones](../../01.D1-Management/02.Plans-Milestones/index.md) ·
+[Plans & Roadmaps](../../01.D1-Management/03.Plans-Roadmaps/index.md)
+
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../../index.md)

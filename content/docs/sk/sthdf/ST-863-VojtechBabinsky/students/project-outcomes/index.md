@@ -137,23 +137,23 @@ fm_reserved2: ""
 
 ## 🔖 Stav projektu
 
-Stav k 5. 12. 2026 – aktuálny návrh **v5.2**.
+Stav k 6. 12. 2026 – posledný návrh **v5.2**, vývoj vázy je uzavretý.
 
 | Oblasť | Stav |
 |---|---|
 | Teleskopická konštrukcia – 3 segmenty, 197 / 85 mm | ✅ návrh hotový, overený v modeli |
 | Závitové spoje, ľavotočivý čap krúžku | ✅ prototyp v5.1: tlač kvalitná, závity po zakrútení veľmi pevné |
 | Tlač bez podpier | ✅ návrh (model) |
-| Tesnosť spojov | ❌ prototyp v5.1 vodu neudržal → náter, ⏳ test T22 |
-| Tesnosť steny | ❌ stena prototypu v5.1 presakovala → náter, ⏳ test T21 |
-| Ochrana stola | ✅ návrh v5.2: golierik na pätke, ⏳ test T23 |
+| Tesnosť spojov | ❌ prototyp v5.1 vodu neudržal → náter, neoverený (T22) |
+| Tesnosť steny | ❌ stena prototypu v5.1 presakovala → náter, neoverený (T21) |
+| Ochrana stola | ✅ návrh v5.2: golierik na pätke, neoverený (T23) |
 | Súbory na tlač | ✅ model a STL v5.2 (spodok, spodný diel prototypu), ostatné STL z v5.1 |
-| Celá váza | ⏳ tlač a náter po úspešnom teste prototypu (T14) |
+| Celá váza | ➖ v5.2 nevytlačená |
 
 **Čo funguje:** konštrukcia, rozmery, závity, parametrický model s kontrolami a dokumentácia.
 
 **Čo nefunguje:** vodotesnosť. Tesnenie plast na plast ani FDM stena
-samy vodu neudržia – ako riešenie sa javí náter (zatiaľ nevyskúšaný),
+samy vodu neudržia – ako riešenie sa javí náter (nevyskúšaný),
 vodu, ktorá aj tak pretečie, zachytí golierik na pätke.
 
 ## 🧩 Výstupy podľa SDLC / V-modelu
@@ -192,10 +192,6 @@ vytlačiť, zložiť, otestovať a vyrábať.
 
 ![Golierik na pätke (v5.2) – zachytenie vody, ktorá pretečie](../../../../knifes/K863008-druhy-prototyp-v5-1/img/02-golierik-na-patke.png)
 
-> 📷 Fotografie druhého prototypu a hotovej vázy budú doplnené.
-
-<!-- TODO: doplniť fotky druhého prototypu (K863008/img) a hotovej vázy -->
-
 ## 🧭 Porovnanie s Project Summary
 
 | Plán ([Project Summary](../project-summary/index.md)) | Skutočnosť |
@@ -205,11 +201,11 @@ vytlačiť, zložiť, otestovať a vyrábať.
 | kusovník, postup tlače a montáže | ✅ [D5](../../projects/7ds/05.D5-Implementation/index.md) |
 | postup testovania tesnosti | ✅ [D6](../../projects/7ds/06.D6-Verification-Testing/index.md) – postup po častiach, testy T01–T24 |
 | zmapované riziká a možnosti utesnenia | ✅ [Risks](../../projects/7ds/01.D1-Management/04.Decisions/04.Risks/index.md) – tri riziká sa naplnili |
-| vodotesná váza | ❌ zatiaľ nie – náter a golierik čakajú na test |
+| vodotesná váza | ❌ nie – náter a golierik navrhnuté, neoverené |
 | teleskopická váza, výška ≤ 20 cm, vnútorný Ø ≤ 10 cm | ✅ 197 mm, 92,8 mm |
 | spojenie segmentov (pôvodne bajonet s O-krúžkami) | ✅ závitové spoje bez gumy – bajonet sa na prototype neosvedčil |
 | dekorácia | ➖ od v5.1 bez srdiečok, v modeli voliteľná |
-| vytlačiť a zložiť prototyp podľa dokumentácie bez otázok na autora | ⏳ kontrola niekým, kto vázu nevidel |
+| vytlačiť a zložiť prototyp podľa dokumentácie bez otázok na autora | ⚠️ čiastočne – návod krok za krokom v [D5](../../projects/7ds/05.D5-Implementation/index.md), podľa dokumentácie vázu nikto iný nezostavoval |
 | prezentácia | ✅ [Pitch](../pitch-presentation/index.md) a [Final Presentation](../final-presentation/index.md) – markdown slajdy; prednesenie v januári |
 
 **Najväčší rozdiel oproti plánu:** vodotesnosť. Plán počítal s tým, že

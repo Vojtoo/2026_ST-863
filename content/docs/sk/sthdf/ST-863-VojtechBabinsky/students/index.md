@@ -156,7 +156,7 @@ Toto je rozcestník k tvojim povinným výstupom pre tento predmet.
 - [ ] Project Summary schválené vyučujúcim
 - [x] Project Outcomes doplnené o odkazy (repo; video a demo zatiaľ nie sú)
 - [x] Pitch hotový (5–7 min) – markdown slajdy
-- [x] Finálna prezentácia hotová (10–12 min) – markdown slajdy, jeden slajd na KNIFE
+- [x] Finálna prezentácia hotová (10–12 min) – markdown slajdy
 - [x] Reflexia pridaná
 
 ## Ako pracovať (mini-návod)

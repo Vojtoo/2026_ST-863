@@ -151,10 +151,7 @@ fm_reserved2: ""
 | 11 | Tlač a test prototypu v5.1 v plnej veľkosti | ✅ hotovo – vodu neudržal | [K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md), [D6](../../06.D6-Verification-Testing/index.md) – T12, T17, T18 |
 | 11.1 | Návrh v5.2 – golierik na pätke (model) | ✅ hotovo | [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md) |
 | 11.2 | Export STL v5.2 (spodok, spodný diel prototypu) | ✅ hotovo | `prototyp-v5.2/stl/` |
-| 11.3 | Náter, tlač spodného dielu prototypu v5.2 a test | ⏳ čaká | [D6](../../06.D6-Verification-Testing/index.md) – T21–T24 |
-| 12 | Tlač celej vázy v5.2 a náter | ⏳ čaká | [D6](../../06.D6-Verification-Testing/index.md) – T14 |
-| 13 | Kontrola dokumentácie očami niekoho, kto vázu nevidel | ⏳ čaká | – |
-| 14 | Prezentácia | 🔄 slajdy hotové, prednesenie v januári | [Pitch](../../../../students/pitch-presentation/index.md), [Final Presentation](../../../../students/final-presentation/index.md) |
+| 12 | Prezentácia | 🔄 slajdy hotové, prednesenie v januári | [Pitch](../../../../students/pitch-presentation/index.md), [Final Presentation](../../../../students/final-presentation/index.md) |
 
 **Do januára:** dokumentácia ako launchpad na prototyp a výrobu, súbory
 na tlač (STL, `.scad`), prezentácia.

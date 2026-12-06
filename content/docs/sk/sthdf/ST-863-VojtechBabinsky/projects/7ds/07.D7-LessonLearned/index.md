@@ -174,7 +174,7 @@ Poznatky z návrhu (v1 → v5.2) a z dvoch vytlačených prototypov
 | [Bad Practice](./02.BadPractice/index.md) | chyby a slepé uličky |
 | [Questions](./03.Questions/index.md) | otvorené otázky |
 | [Proposals](./04.Proposals/index.md) | návrhy na zlepšenie |
-| [Next Steps](./05.NextSteps/index.md) | ďalšie kroky |
+| [Next Steps](./05.NextSteps/index.md) | možné kroky pre nasledovníka |
 | [How To](./06.HowTo/index.md) | krátke návody |
 | [Troubleshooting](./07.TroubleShooting/index.md) | problém → príčina → riešenie |
 

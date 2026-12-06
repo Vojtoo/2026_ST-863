@@ -147,4 +147,4 @@ fm_reserved2: ""
   v bežnom texte rozbijú build – písať „menej ako“, „najviac“, alebo
   ich dať do `kódu`.
 - **Stav v tabuľkách:** ✅ hotovo · ❌ zlyhalo · ⚠️ s výhradou ·
-  ⏳ čaká · 🔄 prebieha.
+  ⏳ čaká · 🔄 prebieha · ➖ zrušené alebo netestované.

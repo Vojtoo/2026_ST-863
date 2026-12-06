@@ -264,7 +264,7 @@ zostávajú póry. Tri úrovne riešenia (detail v
 **Výsledok v praxi:** stena prvého, zmenšeného prototypu pri krátkom
 teste tesnila, stena druhého prototypu v plnej veľkosti presakovala.
 Nastavenia tlače samy nestačia – **impregnácia sa javí ako nutná**
-(zatiaľ nevyskúšaná) a test steny treba robiť cez noc, nie pár minút.
+(nevyskúšaná) a test steny treba robiť cez noc, nie pár minút.
 
 **Pozor na súvislosť so spojom:** akýkoľvek náter alebo impregnácia môže
 zmeniť rozmer tesniacej plochy (drážka O-krúžku, tesniaci výstupok) aj

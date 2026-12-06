@@ -140,7 +140,6 @@ návrh – zapísané sú preto, aby sa neopakovali.
 
 | Čo sa stalo | Dôsledok | Ako sa tomu vyhnúť |
 | ----------- | -------- | ------------------ |
-| Tesnenie sa riešilo pridávaním dielov (O-krúžok → podložka) namiesto zmeny princípu spoja | dve verzie (v3, v4) s gumou; v5 prešla na plast na plast, na prototype v5.1 však ani ten netesnil (T17) | skôr sa pýtať, či sa dá tesniť bez ďalšieho dielu |
 | Tesnenie navrhnuté pre pohyb (O-krúžok trúci o stenu), hoci tesnosť treba len po dotiahnutí | od konceptu po v3 sa riešili O-krúžky | na začiatku si ujasniť, **kedy** má spoj tesniť |
 | Diel, ktorý sa nedá vyrobiť dostupnými prostriedkami | druhá podložka pod krúžkom (šírka 2,3 mm) by sa rukou vyrezať nedala | myslieť aj na výrobu mimo tlačiarne |
 | Kontrola modelu len pohľadom | dve chyby v4 (poistka, previs) by sa ukázali až na výtlačku | kolízny test a `assert` v modeli |

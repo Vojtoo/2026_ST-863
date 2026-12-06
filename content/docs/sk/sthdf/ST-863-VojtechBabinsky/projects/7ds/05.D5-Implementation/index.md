@@ -138,6 +138,10 @@ fm_reserved2: ""
 Všetko potrebné na **tlač a zostavenie** vázy v5.2 – v5.1 s golierikom
 na pätke ([K863009](../../../../../knifes/K863009-vaza-v5-2-golierik/index.md)).
 
+> ⚠️ **Váza nie je vodotesná.** Prototyp v5.1 presakoval spojmi aj
+> stenou ([K863008](../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md)). Náter a golierik vo v5.2 sú
+> navrhnuté, nevyskúšané.
+
 ## 📁 Súbory
 
 Model a zmenené diely: `content/docs/assets/project/prototyp-v5.2/`,
@@ -170,7 +174,7 @@ v `prototyp-v5/`, v5.1 (bez golierika) v `prototyp-v5.1/`.
 | 4 | krúžok stred / vrch | 1 | PETG, čap ľavotočivý |
 | 5 | vrch | 1 | PETG, bez srdiečok |
 | 6 | teflónová páska | – | voliteľná, na čapy krúžkov – na prototypoch nepoužitá |
-| 7 | dichtol AM Hydro | – | navrhnutý náter, zatiaľ nevyskúšaný – vnútro, stena aj miska golierika; závity a výstupok opatrne |
+| 7 | dichtol AM Hydro | – | navrhnutý náter, nevyskúšaný – vnútro, stena aj miska golierika; závity a výstupok opatrne |
 
 **Prototyp spoja:** prototyp 1 + 2 + 3. Žiadna guma; prototyp v5.1 bol aj
 bez pásky.
@@ -188,28 +192,101 @@ bez pásky.
 | Vôľa závitu `tc` | 0,35 mm – doladiť podľa prototypu |
 | Záznam | filament a nastavenia tlače zapísať k testu |
 
-## 🔧 Montáž
+## 🔧 Montáž – návod krok za krokom
 
-Čap krúžku je **ľavotočivý** – krúžok sa do segmentu zaskrutkuje
-**proti smeru hodinových ručičiek** (pohľad zhora). Golier sa na krúžok
-aj na pás skrutkuje bežným smerom.
+Montáž nepotrebuje náradie. Krúžky sa zaskrutkujú raz, potom sa váza
+už len vysúva a skladá.
 
-0. Diely **natrieť impregnáciou** a nechať vyschnúť (závity a tesniaci
-   výstupok len opatrne) – navrhnuté po prototype v5.1, zatiaľ
-   nevyskúšané.
-1. Stred nasunúť zhora na spodok.
-2. Voliteľne na čap krúžku spodok / stred navinúť teflónovú pásku v smere
-   doťahovania (pri ľavotočivom závite opačne ako zvyčajne), krúžok
-   vložiť cez otvor stredu a zaskrutkovať do spodku.
-3. Vrch nasunúť zhora na stred.
-4. Rovnako zaskrutkovať krúžok stred / vrch do stredu.
-5. **Vysunutie:** stred vytiahnuť hore a naskrutkovať na krúžok
-   (ruka-tesno), potom rovnako vrch. Dotiahnutie goliera krúžok
-   dotiahne, nepovolí – preto golier **len ruka-tesno**, inak sa
-   ľavotočivý čap zakrúti až príliš.
-6. **Zloženie:** vrch odskrutkovať, zasunúť dole a naskrutkovať na pás
-   na spodku stredu; stred odskrutkovať, zasunúť dole a naskrutkovať na
-   pás nad pätkou.
+![Diely zdola nahor, vysunutá a zložená váza a rezy spojmi – obrázok je z v5 (vrch so srdiečkami, pätka bez golierika), postup montáže je rovnaký](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/01-v5-kompletny-navrh.png)
+
+### 1. Diely
+
+| Diel | Ako ho spoznať | Kam patrí |
+| ---- | -------------- | --------- |
+| spodok | najužší segment (Ø 72 mm), pätka s golierikom | dole, stojí na stole |
+| krúžok spodok / stred | menší krúžok | do vrchu spodku |
+| stred | Ø 84,8 mm, golier na spodnom okraji | nasúva sa na spodok |
+| krúžok stred / vrch | väčší krúžok | do vrchu stredu |
+| vrch | najširší segment (Ø 97,6 mm), golier na spodnom okraji | nasúva sa na stred |
+
+Krúžky sa montujú **prírubou hore** – na tlač sú otočené naopak.
+
+### 2. Príprava
+
+1. Odstrániť zvyšky tlače (vlásky, brim), hlavne zo závitov a z hrotu
+   tesniaceho výstupku pod prírubou krúžku.
+2. Vázu **nasucho zostaviť a vysunúť** (kroky 4 a 5) – všetky závity
+   majú ísť rukou, bez drhnutia. Ak drhnú, pozri Problémy (krok 8).
+3. Vázu rozobrať (krok 7), diely natrieť podľa
+   [How To](../07.D7-LessonLearned/06.HowTo/index.md) a nechať vyschnúť.
+   Náter je navrhnutý po prototype v5.1, nevyskúšaný.
+
+### 3. Smer otáčania
+
+Váza stojí na pätke, smer je **pri pohľade zhora**:
+
+| Pohyb | Závit | Dotiahnuť | Povoliť |
+| ----- | ----- | --------- | ------- |
+| krúžok do segmentu | ľavotočivý | proti smeru hodinových ručičiek | v smere |
+| golier na krúžok (vysunutie) | pravotočivý, golier prichádza zdola | proti smeru hodinových ručičiek | v smere |
+| golier na pás (zloženie) | pravotočivý, golier prichádza zhora | v smere hodinových ručičiek | proti smeru |
+
+Jednoduché pravidlo: **vysúva sa proti smeru hodinových ručičiek,
+skladá v smere.** Golier sa na krúžok doťahuje rovnakým smerom ako
+krúžok do segmentu, takže dotiahnutie goliera krúžok dotiahne, nepovolí
+([K863007](../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md)).
+
+### 4. Zostavenie (raz)
+
+1. Spodok postaviť pätkou na stôl.
+2. Stred nasunúť zhora na spodok, golierom dole.
+3. Menší krúžok vložiť cez otvor stredu, prírubou hore, a zaskrutkovať
+   do vrchu spodku proti smeru hodinových ručičiek – **len ruka-tesno**,
+   na prototype v5.1 sa čap zakrútil až príliš (T18).
+4. Vrch nasunúť zhora na stred, golierom dole.
+5. Väčší krúžok rovnako zaskrutkovať cez otvor vrchu do vrchu stredu.
+
+Teflónová páska na čapy krúžkov je voliteľná – na prototypoch nebola.
+Navíja sa v smere doťahovania, pri ľavotočivom čape teda opačne ako
+zvyčajne.
+
+### 5. Vysunutie
+
+1. Spodok pridržať za pätku.
+2. Vrch odskrutkovať z pásu (proti smeru hodinových ručičiek), vytiahnuť
+   hore a naskrutkovať na horný krúžok – 2–3 otáčky, **len ruka-tesno**.
+3. Stred rovnako odskrutkovať z pásu nad pätkou, vytiahnuť hore
+   a naskrutkovať na dolný krúžok.
+
+Pri prvej montáži golier na páse nie je – segment sa len vytiahne
+a naskrutkuje. Vysunutá váza má 197 mm.
+
+### 6. Zloženie
+
+1. Vrch odskrutkovať z krúžku (v smere hodinových ručičiek), zasunúť
+   dole a naskrutkovať na pás na spodku stredu – 1–2 otáčky.
+2. Stred rovnako odskrutkovať z dolného krúžku, zasunúť dole
+   a naskrutkovať na pás nad pätkou. Stred je zakrytý vrchom, otáča sa
+   preto za vrch.
+
+Zložená váza má 85 mm, krúžky zostanú schované vnútri.
+
+### 7. Rozobratie
+
+1. Vrch a stred odskrutkovať z krúžkov aj z pásov a nechať voľne
+   zasunuté.
+2. Väčší krúžok vyskrutkovať v smere hodinových ručičiek, vybrať cez
+   otvor vrchu a vrch zdvihnúť zo stredu.
+3. Rovnako menší krúžok a stred.
+
+### 8. Problémy
+
+| Problém | Čo s tým |
+| ------- | -------- |
+| závit drhne alebo nejde rukou | očistiť zvyšky tlače; ak nepomôže, zväčšiť vôľu `tc` (Úprava rozmerov nižšie) a diel vytlačiť znova |
+| krúžok sa zakrúti hlbšie, než treba | krúžok aj golier doťahovať len rukou (T18) |
+| krúžok sa pri odskrutkovaní goliera povolí | zaskrutkovať ho späť, na čap navinúť teflónovú pásku |
+| spoj alebo stena presakuje | nie je to chyba montáže – návrh vodu neudrží (upozornenie hore) |
 
 ## 🔀 Postup od súborov k váze
 
