@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 16:10"
+modified: "2026-12-07 11:15"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -147,6 +147,7 @@ Záznam práce podľa commitov v repozitári a vytvorených KNIFE.
 | 1. 12. 2026 | návrh v5 – závitové spoje bez gumy, STL vázy a prototypu v plnej veľkosti; aktualizácia dokumentácie na v5 | [K863006](../../../../../../knifes/K863006-vaza-v5-zavitove-spoje/index.md), `prototyp-v5/` |
 | 1. 12. 2026 | revízia v5.1 – ľavotočivý čap krúžku, vrch bez srdiečok, upravený prototyp; aktualizácia dokumentácie na v5.1 | [K863007](../../../../../../knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md), `prototyp-v5.1/` |
 | 5. 12. 2026 | druhý vytlačený prototyp (v5.1) – výsledky testu tesnosti, nákres prototypu a golierika; revízia v5.2 s golierikom a jej STL; Reflexia, Project Outcomes, Final Presentation (slajdy), odhad času; aktualizácia 7Ds a študentských výstupov | [K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md), [K863009](../../../../../../knifes/K863009-vaza-v5-2-golierik/index.md), `prototyp-v5.2/` |
+| 7. 12. 2026 | fotografie druhého prototypu (v5.1) – zložená a vysunutá poloha, zmenšené a bez metadát; doplnené do K863008, D6, Project Outcomes a Final Presentation (slajd 9 a nový slajd 10 „Druhý prototyp zblízka“, markdown aj .pptx) | [K863008](../../../../../../knifes/K863008-druhy-prototyp-v5-1/index.md) |
 
 Časový odhad práce – 1–2 h týždenne, v týždňoch s 20. 10., 23. 11.
 a 1.–5. 12. 2026 približne 4 h, spolu ≈ 19–26 h – je v

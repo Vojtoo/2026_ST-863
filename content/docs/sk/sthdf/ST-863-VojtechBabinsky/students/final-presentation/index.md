@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 17:00"
+modified: "2026-12-07 11:15"
 
 # Stav dokumentu – default "backlog"
 status: "done"
@@ -287,11 +287,31 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 **Riešenie:** náter. **Čiastočná mitigácia:** golierik na pätke.
 
-![Model druhého prototypu – spodný diel, krúžok a horný diel; spoj vysunutý a zložený](./img/prototyp-2-model.png)
+![Druhý vytlačený prototyp – vysunutá poloha, v plnej veľkosti Ø 72 / 84,8 mm](../../../../knifes/K863008-druhy-prototyp-v5-1/img/04-foto-vysunuty-z-boku.jpg)
 
 ---
 
-## 10 · K863009 – v5.2: golierik na pätke
+## 10 · K863008 – Druhý prototyp zblízka
+
+- **Zložený** – horný diel je zaskrutkovaný na závitovom páse nad
+  doskou, výška 38 mm. Krúžok pri zložení zostáva v spodnom diele.
+- **Zložený zhora** – príruba krúžku je tesne pod okrajom horného
+  dielu; zrnitý povrch je strana, ktorá pri tlači ležala na podložke.
+- **Vysunutý zhora** – na dne horného dielu je príruba krúžku, cez jej
+  otvor je vidieť dno spodného dielu.
+
+Fotky sú urobené po teste, na suchom prototype – presak na nich nie je
+vidieť.
+
+![Zložený prototyp z boku – horný diel na závitovom páse nad doskou](../../../../knifes/K863008-druhy-prototyp-v5-1/img/03-foto-zlozeny-z-boku.jpg)
+
+![Zložený prototyp zhora – príruba krúžku tesne pod okrajom horného dielu](../../../../knifes/K863008-druhy-prototyp-v5-1/img/05-foto-zlozeny-zhora.jpg)
+
+![Vysunutý prototyp zhora – príruba krúžku na dne horného dielu](../../../../knifes/K863008-druhy-prototyp-v5-1/img/06-foto-vysunuty-zhora.jpg)
+
+---
+
+## 11 · K863009 – v5.2: golierik na pätke
 
 [K863009 – Teleskopická váza v5.2](../../../../knifes/K863009-vaza-v5-2-golierik/index.md)
 
@@ -307,7 +327,7 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 11 · Výsledný návrh – váza v5.2
+## 12 · Výsledný návrh – váza v5.2
 
 | Čo | Hodnota |
 |---|---|
@@ -323,7 +343,7 @@ Zmenšená mierka, jeden filament, bajonet bez tesnenia.
 
 ---
 
-## 12 · Výsledok – plán vs. dodané
+## 13 · Výsledok – plán vs. dodané
 
 Vývoj spoja: **bajonet + O-krúžky (v1–v3)** → ploché podložky (v4) →
 *prototyp 1* → **závit bez gumy (v5, v5.1)** →
@@ -341,7 +361,7 @@ Detail: [Project Outcomes](../project-outcomes/index.md)
 
 ---
 
-## 13 · Poučenia
+## 14 · Poučenia
 
 1. **Prototypy tlačiť skôr** – až tlač ukáže skutočné vlastnosti dielu.
 2. **Dobre vytlačené ≠ vodotesné** – stena raz tesnila, raz nie.
@@ -354,7 +374,7 @@ Detail: [Project Outcomes](../project-outcomes/index.md)
 
 ---
 
-## 14 · Stav vázy a výzva
+## 15 · Stav vázy a výzva
 
 - dokumentácia je hotová – podľa nej sa dá váza vytlačiť a zložiť,
 - **váza nefunguje** – spoje aj stena presakujú, náter a golierik
@@ -367,7 +387,7 @@ stačí pridať ako KNIFE.
 
 ---
 
-## 15 · Ďakujem za pozornosť
+## 16 · Ďakujem za pozornosť
 
 **Vojtech Babinský** · STHDF 2026 · projekt 863
 
@@ -381,10 +401,10 @@ stačí pridať ako KNIFE.
 |---|---|---|
 | 1–2 | úvod, problém | ~1,5 min |
 | 3–8 | prvotný návrh, prvý prototyp a v5 (K863001, K863003–K863006) | ~3,5 min |
-| 9–10 | druhý prototyp a golierik (K863008, K863009) | ~2,5 min |
-| 11 | výsledný návrh – váza v5.2 | ~1 min |
-| 12–15 | výsledok, poučenia, stav vázy, poďakovanie | ~2 min |
-| **spolu** | | **~10,5 min** |
+| 9–11 | druhý prototyp, fotky zblízka a golierik (K863008, K863009) | ~3 min |
+| 12 | výsledný návrh – váza v5.2 | ~1 min |
+| 13–16 | výsledok, poučenia, stav vázy, poďakovanie | ~2 min |
+| **spolu** | | **~11 min** |
 
 ## 🧩 Príloha – výstupy podľa V-modelu
 

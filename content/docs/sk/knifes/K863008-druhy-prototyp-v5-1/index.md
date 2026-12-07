@@ -6,7 +6,7 @@ fm_version: "1.0.1"
 fm_build: "2026-12-05T09:50:53.819851+00:00"
 
 # Poznámka k verzii – voliteľné
-fm_version_comment: "Druhý fyzický prototyp spoja (v5.1) – výsledky testu tesnosti, návrh golierika na pätke"
+fm_version_comment: "Druhý fyzický prototyp spoja (v5.1) – výsledky testu tesnosti, fotografie prototypu, návrh golierika na pätke"
 
 
 # 🆔 IDENTITY --------------------------------------------------------
@@ -78,7 +78,7 @@ locale: "sk"
 created: "2026-12-05 10:50"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 15:56"
+modified: "2026-12-07 11:15"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -153,9 +153,9 @@ nepovoľovalo. Druhý vytlačený prototyp mal v plnej veľkosti overiť:
   prototyp ([K863005](../K863005-prvy-prototyp-spoja/index.md)) na stene
   pri krátkom teste tesnil.
 
-> 📷 Fotografie vytlačeného prototypu budú doplnené.
+![Druhý vytlačený prototyp (v5.1) vo vysunutej polohe – hore horný diel naskrutkovaný golierom na krúžok, dole spodný diel so závitovým pásom a doskou](./img/04-foto-vysunuty-z-boku.jpg)
 
-<!-- TODO: doplniť fotky prototypu, napr. img/03-prototyp-v5-1-diely.jpg, img/04-prototyp-v5-1-presak.jpg -->
+Ďalšie fotografie prototypu sú nižšie v kapitole 1 Detailného článku.
 
 ## 🧩 Ako to rieši (princíp)
 
@@ -222,6 +222,35 @@ Nákres vyššie ukazuje:
 - **rez spojom** v mierke podľa modelu – čiarkovane cesty, ktorými voda
   môže prejsť spojom, kvapky = presak stenou,
 - **pohľad zhora** – prečo dotiahnutie goliera doťahuje aj čap.
+
+#### Vytlačený prototyp – fotografie
+
+Spodný aj horný diel sú vytlačené dvojfarebne – dolná časť je červená,
+horná zelená. Krúžok je červený. V oboch polohách je krúžok skrytý vo
+vnútri horného dielu, zvonka je vidieť len jeho prírubu pri pohľade
+zhora. Fotografie sú urobené po teste tesnosti, na suchom prototype –
+presak na nich preto nie je vidieť.
+
+| Poloha | Výška (model) | Čo je na fotke vidieť |
+|---|---|---|
+| zložená | 38 mm | horný diel naskrutkovaný na závitový pás nad doskou, príruba krúžku 2 mm pod okrajom horného dielu |
+| vysunutá | 60 mm | horný diel naskrutkovaný golierom na krúžok, pod ním spodný diel Ø 72 mm, závitový pás a doska Ø 88,8 mm |
+
+**Zložená poloha.** Horný diel (Ø 84,8 mm) je zaskrutkovaný na
+závitovom páse nad doskou spodného dielu a prekrýva celý spodný diel.
+Krúžok zostáva zaskrutkovaný v spodnom diele – pri zložení sa
+nevyberá.
+
+![Zložená poloha z boku – horný diel je zaskrutkovaný na závitový pás nad doskou spodného dielu, vo vnútri je vidieť červenú prírubu krúžku](./img/03-foto-zlozeny-z-boku.jpg)
+
+![Zložená poloha zhora – príruba krúžku je takmer zarovno s okrajom horného dielu; zrnitý povrch príruby je strana, ktorá pri tlači ležala na podložke (krúžok sa tlačí prírubou dole)](./img/05-foto-zlozeny-zhora.jpg)
+
+**Vysunutá poloha.** Horný diel je vytiahnutý hore a golierom
+naskrutkovaný na krúžok, kým golier nedosadne na tesniaci výstupok pod
+prírubou. Pás so závitmi nad doskou zostáva voľný – slúži len na
+zloženú polohu (fotka vysunutej polohy je na začiatku článku).
+
+![Vysunutá poloha zhora – zelená stena horného dielu, na jeho dne príruba krúžku a cez otvor krúžku (Ø 62,5 mm) dno spodného dielu](./img/06-foto-vysunuty-zhora.jpg)
 
 ### 2. Výsledky testu
 
@@ -362,9 +391,8 @@ až príliš.
 Ako riešenie sa preto javí už len **náter** a ako čiastočná mitigácia
 **golierik na pätke**, ktorý zachytí vodu, ktorá aj tak pretečie.
 
-**Ďalšie kroky:** doplniť fotografie prototypu, natrieť diely a test
-zopakovať, vytlačiť spodný diel prototypu v5.2 s golierikom (STL už
-sú v `prototyp-v5.2/stl/`).
+**Ďalšie kroky:** natrieť diely a test zopakovať, vytlačiť spodný diel
+prototypu v5.2 s golierikom (STL už sú v `prototyp-v5.2/stl/`).
 
 **Ďalší vývoj:** golierik zapracovaný do modelu ako revízia v5.2 –
 [K863009](../K863009-vaza-v5-2-golierik/index.md).

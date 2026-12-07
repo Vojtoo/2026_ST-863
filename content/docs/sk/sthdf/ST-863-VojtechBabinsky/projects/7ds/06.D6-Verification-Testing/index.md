@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 17:00"
+modified: "2026-12-07 11:15"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -217,6 +217,8 @@ Test prebieha v dvoch krokoch, aby sa dalo určiť, **ktorá časť** tečie.
 ![Prototyp v5 v plnej veľkosti – poloha na tlač, skladanie, rez spoja](../../../../../knifes/K863006-vaza-v5-zavitove-spoje/img/03-prototyp-v5-plna-velkost.png)
 
 ## 📊 Výsledky druhého prototypu (v5.1)
+
+![Druhý prototyp (v5.1) vo vysunutej polohe – horný diel naskrutkovaný golierom na krúžok, dole spodný diel so závitovým pásom a doskou](../../../../../knifes/K863008-druhy-prototyp-v5-1/img/04-foto-vysunuty-z-boku.jpg)
 
 ![Nákres prototypu v5.1 – ľavotočivý čap, rez spojom s cestami úniku vody a výsledok testu](../../../../../knifes/K863008-druhy-prototyp-v5-1/img/01-prototyp-v5-1-nakres.png)
 

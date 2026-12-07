@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-05 17:00"
+modified: "2026-12-07 11:15"
 
 # Stav dokumentu – default "backlog"
 status: "in-progress"
@@ -187,6 +187,8 @@ vytlačiť, zložiť, otestovať a vyrábať.
   veľkosti (v5.1).
 
 ![Prvý prototyp – spodný diel so zaskrutkovaným krúžkom a horný diel s golierom](../../../../knifes/K863005-prvy-prototyp-spoja/img/01-prototyp-diely.jpg)
+
+![Druhý prototyp (v5.1) v plnej veľkosti – vysunutá poloha](../../../../knifes/K863008-druhy-prototyp-v5-1/img/04-foto-vysunuty-z-boku.jpg)
 
 ![Nákres druhého prototypu (v5.1) – ľavotočivý čap, rez spojom a výsledok testu](../../../../knifes/K863008-druhy-prototyp-v5-1/img/01-prototyp-v5-1-nakres.png)
 
