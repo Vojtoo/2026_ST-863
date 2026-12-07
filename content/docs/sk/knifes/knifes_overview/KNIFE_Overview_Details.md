@@ -15,7 +15,7 @@ fm_version_comment: ""
 id: "KNIFE_OVERVIEW_DETAILS"
 
 # Unikátne UUID – generuje skript
-guid: "f83b8420-a621-4c5c-9823-404d18707c37"
+guid: "3a620035-9535-403d-a4cd-f8a1f2a47816"
 
 
 # 🧭 CONTEXT ---------------------------------------------------------
@@ -135,7 +135,7 @@ fm_reserved2: ""
 # 📊 KNIFE Overview – Details
 
 <!-- fm-visible: start -->
-> **GUID:** `f83b8420-a621-4c5c-9823-404d18707c37`
+> **GUID:** `3a620035-9535-403d-a4cd-f8a1f2a47816`
 > **Status:** `backlog` · **Author:** Roman Kazička · **License:** CC-BY-NC-SA-4.0
 <!-- fm-visible: end -->
 
@@ -151,5 +151,5 @@ fm_reserved2: ""
 | K863005 | [K863005 – Prvý vytlačený prototyp spoja – test tesnosti](../K863005-prvy-prototyp-spoja/) | 2026-12-01 11:24 | in-progress |  |
 | K863004 | [K863004 – Teleskopická váza – od nápadu k prototypu spoja](../K863004-vaza-prototyp/) | 2026-11-23 18:30 | in-progress |  |
 | K863003 | [K863003 – Vodotesnosť 3D tlače](../K863003-vodotesnost-3d-tlace/) | 2026-11-23 16:09 | in-progress |  |
-| K863002 | [K863002 – Drone lab](../K863002-drone-lab/) | 2026-10-20 16:02 | backlog |  |
+| K863002 | [K863002 – Drone lab](../K863002-drone-lab/) | 2026-10-20 16:02 | done |  |
 | K863001 | [K863001 – Teleskopická váza](../K863001-projekt/) | 2026-10-20 17:30 | in-progress |  |

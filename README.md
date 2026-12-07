@@ -1,110 +1,112 @@
-# STHDF class template 2026-2027
+# Teleskopická váza z 3D tlačiarne – ST-863
 
-Toto je šablóna repozitára pre predmet **Systémové myslenie v IT a digitálna
-fabrikácia** (FIIT STU). Neklonuje sa cez GitHub Classroom — každý študent si
-z nej urobí **vlastný, čistý klon bez histórie** a pracuje vo svojom repozitári.
+Projekt predmetu **Systémové myslenie v IT a digitálna fabrikácia (STHDF)**,
+FIIT STU, 2026/2027 · **Vojtech Babinský** · projekt 863
 
-## 1. Predpoklady
+Bežná váza má jednu pevnú výšku a keď sa nepoužíva, zaberá miesto.
+Teleskopická váza má tri segmenty, ktoré sa dajú zasunúť do seba – zložená
+má menej ako polovicu výšky a poslúži aj ako stojan na ceruzky. Výstupom
+projektu je **dokumentácia, podľa ktorej sa dá váza vytlačiť, zložiť
+a otestovať** bez ďalšieho návrhu: parametrický model, súbory na tlač,
+kusovník, postup montáže a testy.
 
-- nainštalovaný [Git](https://git-scm.com/downloads)
-- vlastný GitHub účet
+<img src="content/docs/sk/knifes/K863008-druhy-prototyp-v5-1/img/04-foto-vysunuty-z-boku.jpg" alt="Druhý vytlačený prototyp spoja (v5.1) vo vysunutej polohe" width="420">
 
-## 2. Vytvor si vlastný klon (bez histórie)
+*Druhý vytlačený prototyp spoja v plnej veľkosti (v5.1), vysunutá poloha.*
 
-Klonovanie tejto šablóny normálnym `git clone` by ti do repozitára prenieslo
-aj celú jej históriu — to nechceme. Postav sa v termináli do priečinka,
-**v ktorom** má vzniknúť tvoj projekt (napr. `~/Skola/STHDF/`) — príkaz nižšie
-si `ST-042-MojeMeno` vytvorí sám ako podpriečinok. Potom spusti:
+## 📌 Stav projektu (december 2026)
+
+| Čo | Stav |
+|---|---|
+| Aktuálny návrh | **v5.2** – závitové spoje bez gumy, golierik na pätke |
+| Výška vysunutá / zložená | 197 / 85 mm |
+| Segmenty | Ø 72 / 84,8 / 97,6 mm, najširší hore, vnútri Ø 92,8 mm |
+| Tlač | PETG, 4 perimetre, bez podpier |
+| Prototypy | 2 vytlačené – prvý zmenšený (bajonet), druhý v plnej veľkosti (v5.1) |
+| Dokumentácia | ✅ 7Ds D1–D7, 9 KNIFE, kusovník, montáž, testy T01–T24 |
+| Vodotesnosť | ❌ druhý prototyp presakoval spojmi aj stenou – náter a golierik na pätke (v5.2) sú navrhnuté, zatiaľ neoverené |
+
+Vývoj spoja: bajonet s O-krúžkami (v1–v3) → ploché podložky (v4) →
+*prototyp 1* → závit bez gumy (v5, v5.1) → *prototyp 2* → náter +
+golierik (v5.2).
+
+## 🎓 Povinné výstupy
+
+Rozcestník s checklistom:
+[students/index.md](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/index.md)
+
+| # | Výstup | Odkaz |
+|---|---|---|
+| 1 | About Me | [about-me](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/about-me/index.md) |
+| 2 | Knowledge Contribution | [knowledge-contribution](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/knowledge-contribution/index.md) – vodotesný rozoberateľný spoj z 3D tlače |
+| 3 | Project Summary | [project-summary](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/project-summary/index.md) |
+| 4 | Project Outcomes | [project-outcomes](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/project-outcomes/index.md) |
+| 5 | Pitch Presentation | [pitch-presentation](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/pitch-presentation/index.md) |
+| 6 | Final Presentation | [final-presentation](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/final-presentation/index.md) · [.pptx](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/final-presentation/final-presentation-teleskopicka-vaza.pptx) |
+| 7 | Reflexia | [reflexia](content/docs/sk/sthdf/ST-863-VojtechBabinsky/students/reflexia/index.md) |
+
+## 🧭 Projektová dokumentácia (7Ds)
+
+Projekt je vedený cez 7Ds –
+[rozcestník](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/index.md).
+SDLC a Q12 sa nepoužili.
+
+| Disciplína | Obsah |
+|---|---|
+| [D1 – Management](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/01.D1-Management/index.md) | ciele, plány, rozhodnutia, riziká, SWOT, evidencia práce |
+| [D2 – Motivation](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/02.D2-Motivation/index.md) | problém, riešenie, stakeholderi |
+| [D3 – Analysis](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/03.D3-Analysis/index.md) | vodotesnosť 3D tlače, materiál, smer závitov, výsledky prototypov, zdroje |
+| [D4 – Design](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/04.D4-Design/index.md) | architektúra, rozmery, spoj segmentov, golierik na pätke, vývoj návrhu |
+| [D5 – Implementation](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/05.D5-Implementation/index.md) | súbory na tlač, kusovník, nastavenia tlače, montáž, náter |
+| [D6 – Verification & Testing](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/06.D6-Verification-Testing/index.md) | testy T01–T24, výsledky oboch prototypov |
+| [D7 – Lessons Learned](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/07.D7-LessonLearned/index.md) | poučenia, návrhy, ďalšie kroky, návody |
+
+## 🔪 KNIFE
+
+| ID | Téma |
+|---|---|
+| [K863001](content/docs/sk/knifes/K863001-projekt/index.md) | Teleskopická váza – prvotný návrh (v1–v3) |
+| [K863002](content/docs/sk/knifes/K863002-drone-lab/index.md) | Drone lab |
+| [K863003](content/docs/sk/knifes/K863003-vodotesnost-3d-tlace/index.md) | Vodotesnosť 3D tlače |
+| [K863004](content/docs/sk/knifes/K863004-vaza-prototyp/index.md) | Od nápadu k prototypu spoja (v4, testovacia sada) |
+| [K863005](content/docs/sk/knifes/K863005-prvy-prototyp-spoja/index.md) | Prvý vytlačený prototyp spoja – test tesnosti |
+| [K863006](content/docs/sk/knifes/K863006-vaza-v5-zavitove-spoje/index.md) | v5 – závitové spoje bez gumy |
+| [K863007](content/docs/sk/knifes/K863007-vaza-v5-1-lavotocivy-cap/index.md) | v5.1 – ľavotočivý čap krúžku |
+| [K863008](content/docs/sk/knifes/K863008-druhy-prototyp-v5-1/index.md) | Druhý vytlačený prototyp spoja (v5.1) – test tesnosti |
+| [K863009](content/docs/sk/knifes/K863009-vaza-v5-2-golierik/index.md) | v5.2 – golierik na pätke |
+
+## 🖨️ Súbory na tlač
+
+- Parametrický model (OpenSCAD):
+  [`prototyp-v5.2/vaza_v5_zavit.scad`](content/docs/assets/project/prototyp-v5.2/vaza_v5_zavit.scad)
+- STL dielov zmenených vo v5.2 (spodok vázy a spodný diel prototypu):
+  [`prototyp-v5.2/stl/`](content/docs/assets/project/prototyp-v5.2/stl/)
+- Ostatné STL: [`prototyp-v5.1/stl/`](content/docs/assets/project/prototyp-v5.1/stl/)
+- Kusovník, nastavenia tlače a postup montáže:
+  [D5 – Implementation](content/docs/sk/sthdf/ST-863-VojtechBabinsky/projects/7ds/05.D5-Implementation/index.md)
+
+## 💻 Dokumentácia lokálne (Docusaurus)
+
+Dokumentácia sa dá čítať priamo na GitHube. Ako web sa zobrazí takto
+(treba Node.js, verzia v `.nvmrc`):
 
 ```bash
-git clone --depth 1 https://github.com/06-STH-Projects/2026_sthdf_class_template.git ST-042-MojeMeno
-cd ST-042-MojeMeno
-rm -rf .git
-git init
-git add -A
-git commit -m "Initial commit"
+cd publishing/docusaurus && npm install && cd ../..   # len prvýkrát
+make SY01-sync-content   # skopíruje content/docs do Docusaurusu
+make dev                 # http://localhost:3000
 ```
-
-Výsledok: priečinok `ST-042-MojeMeno/` obsahuje celý obsah šablóny, ale ako
-**nový, samostatný git repozitár s jedným commitom** — žiadna história
-šablóny sa neprenáša.
-
-> Skript, ktorý spraví presne toto isté jedným príkazom, je v
-> [`tools/clone-student-template.sh`](tools/clone-student-template.sh):
-> `./clone-student-template.sh ST-042-MojeMeno`
-
-### Pomenovanie priečinka
-
-- **Individuálna práca:** `ST-XXX-MojeMeno` (napr. `ST-042-JanNovak`)
-- **Tímový projekt:** `PRJ-YYY-NazovProjektu` (napr. `PRJ-017-SmartClock`)
-
-Toto pomenovanie (`ST-XXX` / `PRJ-YYY`) sa používa aj neskôr, keď budeš svoje
-výstupy publikovať do triedneho repozitára — drž sa ho od začiatku.
-
-## 3. Založ si vlastný repozitár na GitHube
-
-1. Na [github.com/new](https://github.com/new) si založ **prázdny** repozitár
-   (bez README, bez `.gitignore` — tie už máš z klonu).
-2. Pripoj ho ako remote a pushni:
-
-```bash
-git remote add origin <URL-tvojho-noveho-repozitara>
-git branch -M main
-git push -u origin main
-```
-
-Odteraz pracuješ vo svojom vlastnom repozitári, nezávisle od šablóny.
-
-> **Žiadny osobitný "školský server" neexistuje.** Repozitár z kroku 3 je
-> obyčajný osobný GitHub účet — nič iné netreba zakladať. Ak GitHub účet
-> ešte nemáš, založ si ho zadarmo na [github.com/join](https://github.com/join).
-
-## 4. Vytvor si svojich 7 povinných sekcií
-
-Klon zatiaľ neobsahuje hotové súbory na vyplnenie — vytvoríš si ich
-jedným príkazom:
-
-```bash
-make S31-sthdf-new STHDF_NAME=ST-042-MojeMeno STHDF_TITLE="ST-042 Moje Meno" LOCALE=sk
-```
-
-Výsledok: `content/docs/sk/sthdf/ST-042-MojeMeno/students/` — priečinok
-so 7 sekciami (About Me, Knowledge Contribution, Project Summary,
-Project Outcomes, Pitch Presentation, Final Presentation, Reflexia),
-každá ako samostatný podpriečinok s `index.md` na vyplnenie. Začni od
-`students/index.md` — je to rozcestník s checklistom.
-
-> `STHDF_NAME` použi rovnaké ako názov priečinka z kroku 2 (`ST-XXX-...`
-> / `PRJ-YYY-...`).
-
-## 5. Tvoj výstup a triedny repozitár
-
-Tento predmet nepoužíva GitHub Classroom sync — tvoj repozitár je od
-šablóny aj od triedneho repozitára úplne nezávislý a **taký aj
-zostáva**. Prenos do triedneho dashboardu (`students/ST0XX/`) rieši
-vyučujúci na svojej strane — nie je to tvoja úloha.
-
-Tvoja jediná úloha:
-1. Vyplň si vo vlastnom repozitári všetkých 7 sekcií z kroku 4.
-2. Zisti si svoje pridelené číslo `ST0XX` (roster u vyučujúceho).
-3. Zdieľaj odkaz na svoj hotový repozitár tam, kde ti povie vyučujúci.
-
-Podrobnejšie vysvetlenie (aj prečo takto a nie inak) je v
-[K000119 – Ako si vytvoriť čistý klon triedneho repozitára](https://knifes.systemthinking.sk/sk/knifes/K000119-klon-triedneho-repozitara)
-(krok 6).
-
-## 6. Čo je vnútri
 
 | Priečinok | Obsah |
 |---|---|
-| `content/docs/sk/` (`en/`) | tvoj obsah — 7Ds, SDLC, Q12, STHDF, KNIFE |
-| `core/` | zdieľané nástroje a automatizácia (Makefile targets, generátory) |
-| `config/` | konfigurácia jednotlivých metodík |
-| `publishing/docusaurus/` | Docusaurus stránka, ak si obsah chceš publikovať |
+| `content/docs/sk/` | obsah – STHDF výstupy, 7Ds, KNIFE |
+| `content/docs/assets/project/` | modely a STL |
+| `publishing/docusaurus/` | Docusaurus stránka |
+| `core/`, `config/` | nástroje a konfigurácia zo šablóny predmetu |
 
-Rýchly prehľad dostupných príkazov: `make help`
+## 🧩 Pôvod repozitára
 
-## 7. Odkazy
+Repozitár vznikol ako čistý klon šablóny predmetu
+[2026_sthdf_class_template](https://github.com/06-STH-Projects/2026_sthdf_class_template).
 
 - 🧭 Portál predmetu: [sthdf.systemthinking.sk](https://sthdf.systemthinking.sk)
 - 📚 KNIFE dokumentácia: [knifes.systemthinking.sk](https://knifes.systemthinking.sk)

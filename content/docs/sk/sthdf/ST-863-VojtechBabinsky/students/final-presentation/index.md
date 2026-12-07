@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-20 15:28"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-12-07 11:15"
+modified: "2026-12-07 12:00"
 
 # Stav dokumentu – default "backlog"
 status: "done"
@@ -138,6 +138,9 @@ fm_reserved2: ""
 Slajdy sú v markdowne – **každý slajd je jedna sekcia** oddelená čiarou.
 Poradie je chronologické: problém → prvotný návrh → zmeny po jednotlivých
 KNIFE → výsledný návrh v5.2 → výsledok. Časový plán je na konci stránky.
+
+📥 Prezentácia na premietanie (PowerPoint, rovnaké slajdy):
+[final-presentation-teleskopicka-vaza.pptx](./final-presentation-teleskopicka-vaza.pptx)
 
 ---
 

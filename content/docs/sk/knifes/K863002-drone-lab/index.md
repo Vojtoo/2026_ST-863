@@ -77,10 +77,10 @@ locale: "sk"
 created: "2026-10-20 16:02"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-20 16:02"
+modified: "2026-12-07 12:00"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "done"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -179,7 +179,7 @@ v podcastovom štúdiu.
 
 ## 📜 Detailný článok
 
-Navštívili sme Drone Lab, ktorý funguje pod záštitou Fakulty elektrotechniky
+Drone Lab funguje pod záštitou Fakulty elektrotechniky
 a informatiky (FEI) a Fakulty chemickej a potravinárskej technológie (FCHPT)
 STU. Lab slúži ako otvorený pracovný priestor. Študenti v ňom môžu pracovať
 na vlastných projektoch, ako aj navrhovať, stavať a testovať drony.
@@ -188,10 +188,9 @@ na vlastných projektoch, ako aj navrhovať, stavať a testovať drony.
 
 ### Vybavenie
 
-Počas návštevy sme si prezreli vybavenie labu. K dispozícii sú drony
-a inteligentné okuliare Meta. Z výpočtovej techniky je tam kompaktný mini
-server a pracovná stanica s grafickou kartou NVIDIA RTX 5090, ktorá sa
-používa na simulácie.
+Lab má k dispozícii drony a inteligentné okuliare Meta. Z výpočtovej
+techniky je tam kompaktný mini server a pracovná stanica s grafickou
+kartou NVIDIA RTX 5090, ktorá sa používa na simulácie.
 
 ![Pracovné stoly s dronom, náradím a súčiastkami](./img/02-pracovny-stol.jpg)
 
